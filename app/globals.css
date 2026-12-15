@@ -1,0 +1,162 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-inter), 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-manrope), 'Manrope', ui-sans-serif, system-ui, sans-serif;
+
+  --color-stage: var(--stage);
+  --color-stage-top: #0b0c3a;
+  --color-signal: #6bff6b;
+  --color-stage-foreground: var(--stage-foreground);
+  --color-stage-muted: var(--stage-muted);
+  --color-surface: var(--surface);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Light theme — white primary canvas (brief §3.1). Accent #5365D7 is the brief's placeholder. */
+:root {
+  color-scheme: light;
+  --background: #ffffff;
+  --foreground: #111827;
+  --surface: #f7f8fa;
+  --card: #ffffff;
+  --card-foreground: #111827;
+  --popover: #ffffff;
+  --popover-foreground: #111827;
+  --primary: #5365d7;
+  --primary-foreground: #ffffff;
+  --secondary: #f7f8fa;
+  --secondary-foreground: #111827;
+  --muted: #f7f8fa;
+  --muted-foreground: #667085;
+  --accent: #eef0fb;
+  --accent-foreground: #3b4bb8;
+  --destructive: #d92d20;
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #5365d7;
+  --radius: 0.75rem;
+
+  /* Native backdrop of the existing hero Lottie animation (live site --primary / --secondary). */
+  --stage: #090a30;
+  --stage-foreground: #ffffff;
+  --stage-muted: #b4b8d6;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #0b0f14;
+  --foreground: #f3f4f6;
+  --surface: #10151c;
+  --card: #151b24;
+  --card-foreground: #f3f4f6;
+  --popover: #151b24;
+  --popover-foreground: #f3f4f6;
+  --primary: #7383e6;
+  --primary-foreground: #0b0f14;
+  --secondary: #151b24;
+  --secondary-foreground: #f3f4f6;
+  --muted: #151b24;
+  --muted-foreground: #a0a8b6;
+  --accent: #1c2333;
+  --accent-foreground: #b9c2f5;
+  --destructive: #f97066;
+  --border: #232b38;
+  --input: #232b38;
+  --ring: #7383e6;
+
+  --stage: #090a30;
+  --stage-foreground: #ffffff;
+  --stage-muted: #b4b8d6;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-padding-top: 6rem;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@keyframes orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@utility animate-orbit-slow {
+  animation: orbit 48s linear infinite;
+}
+@utility animate-orbit {
+  animation: orbit 32s linear infinite reverse;
+}
+@utility animate-orbit-fast {
+  animation: orbit 20s linear infinite;
+}
+@utility animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-orbit-slow,
+  .animate-orbit,
+  .animate-orbit-fast,
+  .animate-float {
+    animation: none;
+  }
+}
