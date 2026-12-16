@@ -1,0 +1,66 @@
+{
+  "slug": "pianome",
+  "client": "PianoMe",
+  "sector": "Entertainment & Media",
+  "category": "Web",
+  "badge": "Consumer product",
+  "title": "Music & artist EPK platform for global creators",
+  "headline": "A polished digital platform helping musicians showcase releases and connect worldwide.",
+  "summary": "A consumer-grade digital platform helping musicians showcase releases, manage press kits, and connect with audiences worldwide.",
+  "overview": "PianoMe and its companion EPK (Electronic Press Kit) solution empower musicians, pianists, and emerging artists to present their music, manage release materials, and connect with listeners, venues, and media — engineered by Syftet for crisp media performance and effortless creator self-service.",
+  "image": "/work/music.png",
+  "imageAlt": "PianoMe music and artist EPK platform showcase",
+  "outcomeTag": "Web & media platform",
+  "liveUrl": "https://piano.me/",
+  "featured": false,
+  "seo": {
+    "title": "PianoMe Case Study — Music & Artist EPK Platform | Syftet",
+    "description": "How Syftet Limited engineered PianoMe, a consumer-grade music and artist electronic press kit (EPK) web platform for global creators."
+  },
+  "metadata": [
+    { "label": "Client", "value": "PianoMe" },
+    { "label": "Sector", "value": "Entertainment & Media" },
+    { "label": "Scope", "value": "Web Application Development, UI/UX & Media Streaming" },
+    { "label": "Audience", "value": "Global musicians, creators, and music listeners" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Independent artists and musicians often struggle to maintain cohesive press kits, high-quality audio previews, and release pages across fragmented tools. PianoMe needed a fast, visually refined web platform where creators could publish rich media effortlessly while visitors experienced smooth playback on any device.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet delivered a responsive, media-optimised web application combining intuitive creator dashboards with fast CDN-backed audio and image delivery. We prioritised clean UI/UX flows so artists can assemble and share release press kits in minutes without technical overhead.",
+  "keyFeatures": [
+    {
+      "title": "Self-service artist EPK builder",
+      "body": "Guided creator workflows for publishing biographies, track previews, high-resolution press photos, and release links."
+    },
+    {
+      "title": "Smooth cross-device media playback",
+      "body": "Optimised audio streaming and responsive layouts delivering consistent playback across desktop and mobile browsers."
+    },
+    {
+      "title": "Discovery & shareable artist profiles",
+      "body": "SEO-friendly public pages designed for instant sharing with promoters, journalists, and fans."
+    },
+    {
+      "title": "Scalable cloud media pipeline",
+      "body": "Reliable asset storage and caching built to handle new-artist release launches smoothly."
+    }
+  ],
+  "outcomes": [
+    { "label": "Creator UX", "value": "Streamlined publishing flow for artist profiles and new-release EPKs" },
+    { "label": "Performance", "value": "Fast, responsive media playback across desktop and mobile devices" },
+    { "label": "Global reach", "value": "Production consumer platform serving international music communities" }
+  ],
+  "technologies": ["Ruby on Rails", "React", "JavaScript", "PostgreSQL", "Cloud Media CDN", "Responsive UI/UX"],
+  "cta": {
+    "title": "Building a consumer media or creator platform?",
+    "description": "Tell us about your audience and product vision — we'll help you design and ship a polished experience.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Media%20Platform%20Project%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "View all work",
+      "href": "/work"
+    }
+  }
+}

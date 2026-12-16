@@ -1,0 +1,65 @@
+{
+  "slug": "lienex-pos",
+  "client": "Lienex POS",
+  "sector": "E-Commerce & Rentals",
+  "category": "Products",
+  "badge": "Syftet product",
+  "title": "Multi-outlet retail POS & e-commerce inventory system",
+  "headline": "Unified Point of Sale, multi-branch inventory, and online retail operations in one system.",
+  "summary": "Syftet's retail POS and commerce platform helping multi-outlet businesses sell faster, sync inventory in real time, and automate daily reporting.",
+  "overview": "Lienex POS is a flagship Syftet software product engineered for retail and omnichannel businesses that need fast counter checkout, accurate multi-branch stock management, supplier purchasing, and real-time financial reporting without disconnected spreadsheets.",
+  "image": "/work/lienex-pos.jpg",
+  "imageAlt": "Lienex POS multi-outlet retail and inventory software",
+  "outcomeTag": "Omnichannel POS & inventory",
+  "featured": false,
+  "seo": {
+    "title": "Lienex POS Case Study — Multi-Outlet Retail POS & Inventory | Syftet",
+    "description": "Discover Lienex POS, Syftet Limited's multi-outlet Point of Sale, inventory management, and e-commerce software platform."
+  },
+  "metadata": [
+    { "label": "Product", "value": "Lienex POS (Syftet Product)" },
+    { "label": "Sector", "value": "Retail, FinTech & E-Commerce" },
+    { "label": "Scope", "value": "Product Engineering, POS UI, Inventory & Reporting" },
+    { "label": "Deployment", "value": "Multi-outlet retail counters & cloud back-office" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Growing retail businesses with multiple outlets struggle when store checkout, warehouse stock, supplier purchases, and online orders live in separate systems — leading to stockouts, pricing mismatches, and hours of manual end-of-day reconciliation.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet engineered Lienex POS around a fast, keyboard- and touch-friendly checkout interface paired with a real-time central inventory ledger. Every sale, return, stock transfer, and purchase order updates branch-level stock and profit dashboards instantaneously.",
+  "keyFeatures": [
+    {
+      "title": "High-speed POS checkout & receipts",
+      "body": "Barcode scanning, split payments, discounts, returns, and instant thermal receipt printing for busy retail counters."
+    },
+    {
+      "title": "Multi-outlet inventory & stock transfers",
+      "body": "Real-time SKU visibility across stores and warehouses with low-stock alerts and inter-branch transfer tracking."
+    },
+    {
+      "title": "Supplier purchasing & customer loyalty",
+      "body": "Purchase orders, supplier balances, customer profiles, and repeat-buyer promotions in one workspace."
+    },
+    {
+      "title": "Live sales, tax & margin dashboards",
+      "body": "Automated daily shift summaries, branch comparisons, and exportable accounting reports."
+    }
+  ],
+  "outcomes": [
+    { "label": "Unified stock", "value": "Real-time inventory accuracy across physical outlets and online channels" },
+    { "label": "Faster checkout", "value": "Streamlined counter workflow built for peak retail hours" },
+    { "label": "Owner visibility", "value": "Instant branch-by-branch sales, stock, and profit reporting" }
+  ],
+  "technologies": ["Ruby on Rails", "React", ".NET", "PostgreSQL", "Barcode & Receipt Hardware", "REST APIs"],
+  "cta": {
+    "title": "Looking for a retail POS or custom commerce platform?",
+    "description": "Ask us about Lienex POS or a tailored omnichannel retail system built for your stores.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Lienex%20POS%20%26%20Retail%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "View all work",
+      "href": "/work"
+    }
+  }
+}

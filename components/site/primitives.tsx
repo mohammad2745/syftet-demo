@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { cn } from '@/lib/utils'
 
@@ -5,22 +6,25 @@ export function Container({ className, children }: { className?: string; childre
   return <div className={cn('mx-auto w-full max-w-7xl px-5 sm:px-8', className)}>{children}</div>
 }
 
-export function LogoMark({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 36 28" aria-hidden="true" className={cn('h-7 w-auto', className)}>
-      <path d="M11 0H36L27 11H2Z" className="fill-primary" />
-      <path d="M9 17H34L25 28H0Z" className="fill-foreground" />
-    </svg>
-  )
-}
-
 export function Logo({ className }: { className?: string }) {
   return (
-    <Link href="/" aria-label="Syftet home" className={cn('inline-flex shrink-0 items-center gap-3', className)}>
-      <LogoMark />
-      <span className="font-heading text-xl font-semibold tracking-[0.3em] text-foreground" aria-hidden="true">
-        SYFTET
-      </span>
+    <Link href="/" aria-label="Syftet home" className={cn('inline-flex shrink-0 items-center', className)}>
+      <Image
+        src="/brand/logo-light.png"
+        alt="Syftet"
+        width={182}
+        height={78}
+        priority
+        className="h-9 w-auto dark:hidden"
+      />
+      <Image
+        src="/brand/logo-dark.webp"
+        alt="Syftet"
+        width={731}
+        height={322}
+        priority
+        className="hidden h-9 w-auto dark:block"
+      />
     </Link>
   )
 }

@@ -1,0 +1,47 @@
+{
+  "slug": "beeprentals",
+  "client": "Beeprentals",
+  "sector": "E-Commerce & Rentals",
+  "category": "Web",
+  "badge": "Rental marketplace",
+  "title": "Peer-to-peer rental marketplace & booking platform",
+  "headline": "Date-based availability, verified bookings, and seamless payouts for rental marketplaces.",
+  "summary": "Two-sided rental marketplace platform featuring real-time availability calendars, secure booking checkout, and host management dashboards.",
+  "overview": "Beeprentals connects item owners with renters through a structured online booking platform. Syftet engineered the availability calendar engine, listing management, and reservation checkout so hosts and renters can transact with confidence.",
+  "image": "/industries/ecommerce-rentals.jpg",
+  "imageAlt": "Beeprentals peer-to-peer rental marketplace",
+  "outcomeTag": "Rental booking marketplace",
+  "featured": false,
+  "seo": {
+    "title": "Beeprentals Case Study — Rental Marketplace Platform | Syftet",
+    "description": "How Syftet Limited built Beeprentals, a peer-to-peer rental marketplace with availability calendars, booking flows, and host dashboards."
+  },
+  "metadata": [
+    { "label": "Client", "value": "Beeprentals" },
+    { "label": "Sector", "value": "E-Commerce & Rentals" },
+    { "label": "Category", "value": "Web" },
+    { "label": "Scope", "value": "Rental Booking Engine, Payments & Marketplace UX" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Rental marketplaces must prevent double bookings, handle flexible daily/weekly pricing rules, and give both hosts and renters transparent reservation status from request to return.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet engineered a transactional booking and calendar-locking backend paired with intuitive host listing tools, automated pricing calculations, and secure payment flows.",
+  "keyFeatures": [
+    { "title": "Real-time availability calendars", "body": "Date-range locking and instant conflict prevention for every listed rental item." },
+    { "title": "Flexible rental pricing rules", "body": "Support for daily, weekend, and weekly rates alongside security deposits." },
+    { "title": "Host & renter dashboards", "body": "Track active bookings, pickup/return schedules, reviews, and payout history." },
+    { "title": "Integrated payment checkout", "body": "Secure card processing with automated booking confirmations and receipts." }
+  ],
+  "outcomes": [
+    { "label": "Booking accuracy", "value": "Zero double bookings via transactional calendar availability checks" },
+    { "label": "Host efficiency", "value": "Self-service listing, calendar, and reservation management" },
+    { "label": "Trust", "value": "Transparent pricing and booking workflows for both sides of the marketplace" }
+  ],
+  "technologies": ["Ruby on Rails", "React", "PostgreSQL", "Stripe", "Calendar Booking Engine"],
+  "cta": {
+    "title": "Building a rental or booking marketplace?",
+    "description": "Share your marketplace model — we'll help you architect calendars, deposits, and multi-party payouts.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=Rental%20Marketplace%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

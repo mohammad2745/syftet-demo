@@ -1,0 +1,100 @@
+{
+  "slug": "saas-enterprise",
+  "icon": "Layers",
+  "name": "SaaS & Enterprise",
+  "eyebrow": "Industry · SaaS & Enterprise",
+  "headline": "Multi-tenant SaaS products and enterprise systems built for operational clarity.",
+  "description": "From tender and contract management platforms to publishing SaaS and internal workflow engines, Syftet partners with product founders and enterprise leaders to ship software that scales cleanly.",
+  "image": "/industries/saas-enterprise.jpg",
+  "imageAlt": "SaaS and Enterprise cloud platform visualization",
+  "seo": {
+    "title": "SaaS & Enterprise Software Development | Syftet",
+    "description": "Multi-tenant SaaS platforms, contract management systems, and enterprise workflow software built by Syftet Limited for TRACPro, FileTracker, and Silvrback."
+  },
+  "highlights": [
+    { "label": "Delivered for", "value": "TRACPro, FileTracker, Silvrback, Rank Up & One Touch" },
+    { "label": "Architecture", "value": "Multi-tenant SaaS, RBAC, billing & audit-ready APIs" },
+    { "label": "Products", "value": "Proven with Syftet's own Bequent HRM & enterprise tools" }
+  ],
+  "challengesTitle": "SaaS & enterprise challenges we solve",
+  "challengesDescription": "B2B platforms must balance rapid feature iteration with enterprise-grade permissions, data isolation, and predictable uptime.",
+  "challenges": [
+    {
+      "title": "Fragmented workflows & spreadsheet sprawl",
+      "body": "Consolidating contracts, documents, approvals, and supplier tracking into one structured system of record."
+    },
+    {
+      "title": "Multi-tenant security & complex permissions",
+      "body": "Isolating customer data cleanly while supporting custom organisation roles, teams, and approval hierarchies."
+    },
+    {
+      "title": "Scaling legacy SaaS codebases",
+      "body": "Eliminating performance bottlenecks, upgrading frameworks, and introducing automated QA so releases stay fast."
+    },
+    {
+      "title": "Third-party ecosystem integrations",
+      "body": "Connecting accounting, CRM, SSO, and cloud storage APIs reliably with clear error handling and webhooks."
+    }
+  ],
+  "solutionsTitle": "What we build for SaaS & Enterprise",
+  "solutions": [
+    {
+      "title": "Contract, tender & supplier management",
+      "body": "Structured B2B platforms (like TRACPro) for recording contract terms, tracking milestones, and overseeing vendor financials."
+    },
+    {
+      "title": "Document & workflow tracking platforms",
+      "body": "Auditable tracking systems (like FileTracker) that keep operational teams aligned across departments and sites."
+    },
+    {
+      "title": "Subscription SaaS & publishing products",
+      "body": "Clean, reliable multi-tenant web applications (like Silvrback) with billing, analytics, and self-service onboarding."
+    },
+    {
+      "title": "HR, inventory & back-office suites",
+      "body": "Enterprise resource tools built on the same engineering discipline behind Syftet's Bequent HRM platform."
+    }
+  ],
+  "deliveredTitle": "Delivered projects & clients",
+  "delivered": [
+    {
+      "name": "TRACPro",
+      "summary": "Tender and Contract Management System managing contract details, project milestones, suppliers, and financial transactions."
+    },
+    {
+      "name": "FileTracker",
+      "summary": "Operational file and logistics tracking platform providing real-time visibility and accountability across teams."
+    },
+    {
+      "name": "Silvrback",
+      "summary": "Clean, distraction-free SaaS publishing platform engineered for performance and long-term reliability."
+    },
+    {
+      "name": "Rank Up & One Touch",
+      "summary": "Custom B2B web applications streamlining performance workflows and daily business operations."
+    }
+  ],
+  "technologies": ["Ruby on Rails", "React", "Angular", "Node.js", ".NET", "PostgreSQL", "Redis", "Docker", "AWS / Azure"],
+  "faqs": [
+    {
+      "question": "Can Syftet act as a dedicated engineering team for our growing SaaS roadmap?",
+      "answer": "Yes. Many SaaS clients work with a dedicated Syftet squad of full-stack engineers, UX designers, and SQA specialists who integrate directly into their sprint cadence."
+    },
+    {
+      "question": "Do you help take an existing MVP and harden it for enterprise customers?",
+      "answer": "Yes. We regularly add multi-tenancy, SSO, audit logging, automated testing, and performance optimization to prepare products for enterprise adoption."
+    }
+  ],
+  "cta": {
+    "title": "Scaling a SaaS product or enterprise platform?",
+    "description": "Share your roadmap and technical goals — we'll help you plan a clean, maintainable path forward.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=SaaS%20%26%20Enterprise%20Project%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "Explore all industries",
+      "href": "/industries"
+    }
+  }
+}

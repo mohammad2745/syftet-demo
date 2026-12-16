@@ -1,0 +1,100 @@
+{
+  "slug": "banking-fintech",
+  "icon": "Landmark",
+  "name": "Banking & FinTech",
+  "eyebrow": "Industry · Banking & FinTech",
+  "headline": "Secure digital banking, payments, and financial software engineered for high availability.",
+  "description": "Financial institutions cannot afford downtime, data inconsistencies, or fragile integrations. Syftet builds compliant web portals, enterprise banking tools, and retail payment systems trusted by leading banks.",
+  "image": "/industries/banking-fintech.jpg",
+  "imageAlt": "Banking and FinTech digital platform visualization",
+  "seo": {
+    "title": "Banking & FinTech Software Development | Syftet",
+    "description": "Digital banking portals, payment integrations, POS systems, and enterprise financial software delivered by Syftet Limited for Islami Bank, Modhumoti Bank, and Lienex POS."
+  },
+  "highlights": [
+    { "label": "Delivered for", "value": "Islami Bank Bangladesh, Modhumoti Bank & Lienex POS" },
+    { "label": "Security focus", "value": "Role-based access, audit trails & encrypted transactions" },
+    { "label": "Core systems", "value": "Clean API bridges to legacy banking & payment gateways" }
+  ],
+  "challengesTitle": "Sector challenges we solve",
+  "challengesDescription": "Modern financial teams balance strict regulatory oversight with customer expectations for fast, frictionless digital experiences.",
+  "challenges": [
+    {
+      "title": "Legacy core system integration",
+      "body": "Connecting modern web and mobile customer channels to established core banking databases without disrupting daily operations."
+    },
+    {
+      "title": "Security, compliance & auditability",
+      "body": "Enforcing strict authentication, maker-checker approval flows, and complete transaction audit logs across every user action."
+    },
+    {
+      "title": "High-availability transaction workflows",
+      "body": "Eliminating race conditions, duplicate entries, and slow reconciliation across branch, online, and POS channels."
+    },
+    {
+      "title": "Multi-channel customer onboarding",
+      "body": "Simplifying account, securities, and merchant workflows while keeping KYC and verification steps accurate."
+    }
+  ],
+  "solutionsTitle": "What we build for Banking & FinTech",
+  "solutions": [
+    {
+      "title": "Digital banking & customer portals",
+      "body": "Responsive web and mobile experiences for account management, service requests, and secure customer communications."
+    },
+    {
+      "title": "Enterprise internal & securities platforms",
+      "body": "Back-office operational portals, approval queues, and reporting dashboards built for banking and brokerage teams."
+    },
+    {
+      "title": "Point of Sale (POS) & payment systems",
+      "body": "Multi-outlet retail checkout, real-time sales reconciliation, and multi-currency gateway integrations like Lienex POS."
+    },
+    {
+      "title": "Automated compliance & financial reporting",
+      "body": "Scheduled operational summaries, anomaly checks, and exportable audit records that cut manual spreadsheet work."
+    }
+  ],
+  "deliveredTitle": "Delivered projects & clients",
+  "delivered": [
+    {
+      "name": "Islami Bank Bangladesh PLC (IBBPLC)",
+      "summary": "Enterprise web and digital software solutions engineered for high-volume regulated banking operations."
+    },
+    {
+      "name": "Modhumoti Bank",
+      "summary": "Reliable digital banking and enterprise platform engineering aligned with institutional security standards."
+    },
+    {
+      "name": "Islami Bank Securities Limited (IBSL)",
+      "summary": "Financial and securities workflow software designed for accuracy, speed, and operational transparency."
+    },
+    {
+      "name": "Lienex POS",
+      "summary": "Syftet's multi-outlet retail POS and commerce platform combining checkout, inventory, and real-time reporting."
+    }
+  ],
+  "technologies": [".NET", "ASP.NET", "C#", "Ruby on Rails", "React", "Angular", "Java", "SQL Server", "PostgreSQL", "Flutter"],
+  "faqs": [
+    {
+      "question": "Can Syftet integrate with our existing core banking or payment gateway APIs?",
+      "answer": "Yes. We build secure middleware and API adapters that connect modern web and mobile interfaces to existing core banking, ERP, and payment systems safely."
+    },
+    {
+      "question": "How do you handle security and confidentiality on financial engagements?",
+      "answer": "Every engagement starts under NDA, follows least-privilege access and encrypted transport/storage practices, and includes structured code reviews and QA security checks."
+    }
+  ],
+  "cta": {
+    "title": "Building digital banking or FinTech software?",
+    "description": "Talk with our engineers about your architecture, security boundaries, and delivery roadmap.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Banking%20%26%20FinTech%20Project%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "Explore all industries",
+      "href": "/industries"
+    }
+  }
+}

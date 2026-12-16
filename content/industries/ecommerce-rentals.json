@@ -1,0 +1,100 @@
+{
+  "slug": "ecommerce-rentals",
+  "icon": "ShoppingBag",
+  "name": "E-Commerce & Rentals",
+  "eyebrow": "Industry · E-Commerce & Rentals",
+  "headline": "High-converting storefronts, rental marketplaces, and omnichannel commerce systems.",
+  "description": "From specialty retail and food commerce to peer-to-peer rental marketplaces and multi-outlet POS, Syftet engineers fast shopping experiences backed by automated inventory and fulfilment.",
+  "image": "/industries/ecommerce-rentals.jpg",
+  "imageAlt": "E-Commerce and Rentals storefront and logistics visualization",
+  "seo": {
+    "title": "E-Commerce & Rentals Platform Development | Syftet",
+    "description": "Custom e-commerce stores, rental marketplaces, payment gateways, and inventory automation delivered by Syftet Limited for Boxgiver, Armoiar, Beeprentals, and Lobster Tail Seafood."
+  },
+  "highlights": [
+    { "label": "Delivered for", "value": "Boxgiver, Armoiar, Beeprentals, Lobster Tail Seafood & Myoldtimer" },
+    { "label": "Capabilities", "value": "Storefronts, booking calendars, multi-currency checkout & POS" },
+    { "label": "Operations", "value": "Real-time inventory sync, shipping & order automation" }
+  ],
+  "challengesTitle": "Commerce & rental challenges we solve",
+  "challengesDescription": "Digital retail and rental businesses lose revenue to slow checkouts, double bookings, and disconnected stock records.",
+  "challenges": [
+    {
+      "title": "Booking availability & inventory accuracy",
+      "body": "Preventing double-booked rentals and oversold SKUs across online storefronts, warehouses, and retail counters."
+    },
+    {
+      "title": "Mobile checkout friction",
+      "body": "Streamlining search, filtering, cart, and local/international payment steps so mobile shoppers complete orders."
+    },
+    {
+      "title": "Multi-party & specialty fulfilment",
+      "body": "Supporting perishable delivery windows, peer-to-peer handovers, shipping carriers, and automated order notifications."
+    },
+    {
+      "title": "Fragmented POS, ERP & online catalogues",
+      "body": "Keeping pricing, promotions, stock counts, and invoices unified across physical stores and online channels."
+    }
+  ],
+  "solutionsTitle": "What we build for E-Commerce & Rentals",
+  "solutions": [
+    {
+      "title": "Custom online storefronts & D2C commerce",
+      "body": "Responsive, SEO-optimised stores tailored to specialty catalogues, bundles, subscriptions, and delivery schedules."
+    },
+    {
+      "title": "Rental & peer-to-peer marketplaces",
+      "body": "Availability calendars, deposit handling, host/renter messaging, and automated payouts built for two-sided platforms."
+    },
+    {
+      "title": "Inventory, order & POS integration",
+      "body": "Real-time stock management and multi-outlet retail checkout backed by our Lienex POS engineering experience."
+    },
+    {
+      "title": "Multi-currency payment & shipping workflows",
+      "body": "Secure payment gateway integrations, automated tax/shipping calculations, and live order tracking."
+    }
+  ],
+  "deliveredTitle": "Delivered projects & clients",
+  "delivered": [
+    {
+      "name": "Boxgiver",
+      "summary": "Community and e-commerce marketplace connecting buyers, donors, and listings with streamlined discovery."
+    },
+    {
+      "name": "Beeprentals & Myoldtimer",
+      "summary": "Rental and specialty vehicle marketplace platforms featuring availability management, listings, and booking flows."
+    },
+    {
+      "name": "Armoiar",
+      "summary": "Modern online retail storefront engineered for fast catalogue browsing and smooth mobile checkout."
+    },
+    {
+      "name": "Lobster Tail Seafood",
+      "summary": "Specialty food e-commerce platform built around fresh-order fulfilment and customer convenience."
+    }
+  ],
+  "technologies": ["Ruby on Rails", "React", "Next.js", "Node.js", "PHP / Laravel", "Stripe / PayPal", "Lienex POS", "PostgreSQL"],
+  "faqs": [
+    {
+      "question": "Can you build a custom rental marketplace with date-based availability and host payouts?",
+      "answer": "Yes. We engineer booking engines with real-time calendar locking, deposits, cancellation policies, and automated multi-party payment splits."
+    },
+    {
+      "question": "Can our online store sync stock directly with physical retail outlets?",
+      "answer": "Yes. We connect your online storefront to POS terminals, warehouse inventory systems, and accounting tools so stock stays accurate in real time."
+    }
+  ],
+  "cta": {
+    "title": "Launching a storefront or rental marketplace?",
+    "description": "Tell us about your catalogue and fulfilment model — we'll help you architect a fast, scalable commerce platform.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=E-Commerce%20%26%20Rentals%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "Explore all industries",
+      "href": "/industries"
+    }
+  }
+}

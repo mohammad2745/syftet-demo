@@ -14,6 +14,7 @@ export function Portfolio() {
           <SectionHeading id="work-title" eyebrow={eyebrow} title={title} description={description} />
           <Link
             href={cta.href}
+            scroll={true}
             className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-primary hover:underline underline-offset-4"
           >
             {cta.label}
@@ -49,7 +50,7 @@ export function Portfolio() {
                   </div>
                   <div className="flex flex-col gap-2">
                     <h3 className="text-xl font-bold text-card-foreground sm:text-2xl">
-                      <Link href={project.href} className="after:absolute after:inset-0 focus-visible:outline-none">
+                      <Link href={project.href} scroll={true} className="after:absolute after:inset-0 focus-visible:outline-none">
                         {project.title}
                       </Link>
                     </h3>
@@ -70,6 +71,17 @@ export function Portfolio() {
             </li>
           ))}
         </ul>
+
+        <div className="flex justify-center">
+          <Link
+            href={cta.href}
+            scroll={true}
+            className="inline-flex h-12 items-center gap-2 rounded-full border border-border bg-card px-7 text-sm font-semibold text-foreground transition-colors hover:border-primary/40 hover:bg-surface hover:text-primary"
+          >
+            {cta.label}
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </Link>
+        </div>
       </Container>
     </section>
   )

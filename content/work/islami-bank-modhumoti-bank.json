@@ -1,0 +1,65 @@
+{
+  "slug": "islami-bank-modhumoti-bank",
+  "client": "Islami Bank & Modhumoti Bank",
+  "sector": "Banking & FinTech",
+  "category": "Web",
+  "badge": "FinTech delivery",
+  "title": "Secure digital banking & enterprise financial software",
+  "headline": "Enterprise financial platforms engineered for regulated banking operations.",
+  "summary": "Mission-critical web and enterprise solutions built for regulated banking workflows, core integrations, and high-availability operations.",
+  "overview": "Leading financial institutions including Islami Bank Bangladesh PLC (IBBPLC), Islami Bank Securities Limited (IBSL), and Modhumoti Bank partnered with Syftet to engineer dependable digital portals and internal financial workflows that uphold strict security, auditability, and uptime requirements.",
+  "image": "/work/banking.png",
+  "imageAlt": "Digital banking and enterprise financial software showcase",
+  "outcomeTag": "Enterprise banking platforms",
+  "featured": true,
+  "seo": {
+    "title": "Islami Bank & Modhumoti Bank Case Study | Syftet",
+    "description": "How Syftet Limited engineered secure digital banking portals, securities workflows, and enterprise financial software for leading banks."
+  },
+  "metadata": [
+    { "label": "Clients", "value": "Islami Bank Bangladesh PLC, Modhumoti Bank & IBSL" },
+    { "label": "Sector", "value": "Banking & FinTech" },
+    { "label": "Scope", "value": "Custom Software, Web Platforms, Integrations & QA" },
+    { "label": "Architecture", "value": "High-availability enterprise web & secure APIs" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Regulated banking institutions operate across complex branch networks, securities divisions, and legacy core databases. Delivering modern web portals and streamlined internal tools required bridging established back-office infrastructure with strict role-based security, maker-checker approval flows, and zero disruption to daily financial operations.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet assembled dedicated engineering and SQA teams working under strict NDA and institutional compliance guidelines. We designed modular web architectures with clean API integration layers, granular access permissions, complete transaction audit logging, and rigorous acceptance testing prior to every controlled release.",
+  "keyFeatures": [
+    {
+      "title": "Role-based access & approval workflows",
+      "body": "Granular multi-tier permissions and maker-checker verification ensuring every sensitive operation is reviewed and logged."
+    },
+    {
+      "title": "Core system & gateway integration",
+      "body": "Resilient API adapters connecting modern customer and staff interfaces safely to existing financial systems."
+    },
+    {
+      "title": "Audit-ready operational reporting",
+      "body": "Structured dashboards and exportable logs giving leadership and compliance teams real-time visibility."
+    },
+    {
+      "title": "Security-first QA & handover",
+      "body": "Comprehensive manual, automated, and security validation backed by clear documentation and ongoing support."
+    }
+  ],
+  "outcomes": [
+    { "label": "Reliability", "value": "High-availability production portals serving institutional & customer workflows" },
+    { "label": "Compliance", "value": "Full audit trails, encrypted transport, and role-governed data boundaries" },
+    { "label": "Partnership", "value": "Multi-year engineering trust across banking and securities entities" }
+  ],
+  "technologies": [".NET", "ASP.NET", "C#", "Ruby on Rails", "React", "Angular", "SQL Server", "PostgreSQL", "REST APIs"],
+  "cta": {
+    "title": "Building software for a bank or financial institution?",
+    "description": "Speak with our engineers under NDA to discuss security architecture, core integrations, and delivery milestones.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Banking%20%26%20FinTech%20Case%20Study%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "View all work",
+      "href": "/work"
+    }
+  }
+}

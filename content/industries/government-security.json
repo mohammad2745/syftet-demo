@@ -1,0 +1,96 @@
+{
+  "slug": "government-security",
+  "icon": "Shield",
+  "name": "Government & Security",
+  "eyebrow": "Industry · Government & Security",
+  "headline": "Secure institutional portals, records digitisation, and mission-critical workflows.",
+  "description": "Public-sector and security organisations demand uncompromising reliability, strict access control, and clear auditability. Syftet engineers dependable web, desktop, and enterprise systems for government and security teams.",
+  "image": "/industries/government-security.jpg",
+  "imageAlt": "Government and Security institutional portal visualization",
+  "seo": {
+    "title": "Government & Security Software Development | Syftet",
+    "description": "Secure public-sector portals, offline-capable systems, and institutional software delivered by Syftet Limited for Bangladesh Navy (BNV) and Essential Intelligence Services."
+  },
+  "highlights": [
+    { "label": "Delivered for", "value": "Bangladesh Navy (BNV) & Essential Intelligence Services" },
+    { "label": "Security", "value": "Strict RBAC, encryption, audit logs & NDA-protected delivery" },
+    { "label": "Deployment", "value": "On-premise, private cloud & offline-capable architectures" }
+  ],
+  "challengesTitle": "Public-sector & security challenges we solve",
+  "challengesDescription": "Institutional software must protect sensitive records, support strict hierarchy approvals, and operate reliably in controlled networks.",
+  "challenges": [
+    {
+      "title": "Strict data sovereignty & network isolation",
+      "body": "Supporting on-premise hosting, private clouds, and offline-capable desktop systems where public cloud access is restricted."
+    },
+    {
+      "title": "Paper-to-digital records modernization",
+      "body": "Digitising member directories, service records, and administrative requests without losing historical accuracy."
+    },
+    {
+      "title": "Multi-tier permissions & accountability",
+      "body": "Enforcing granular role-based access, approval chains, and tamper-evident activity logs for every record update."
+    },
+    {
+      "title": "Long-term maintainability & handover",
+      "body": "Delivering clean documentation, staff training, and predictable maintenance plans for multi-year institutional lifecycles."
+    }
+  ],
+  "solutionsTitle": "What we build for Government & Security",
+  "solutions": [
+    {
+      "title": "Institutional & veteran member portals",
+      "body": "Secure web platforms (such as BNV Navy) for member registries, communications, welfare services, and administrative workflows."
+    },
+    {
+      "title": "Intelligence & case management systems",
+      "body": "Structured data collection, review workflows, and secure reporting tools built for security and intelligence teams."
+    },
+    {
+      "title": "Offline-capable & on-premise desktop software",
+      "body": "Dependable .NET and enterprise desktop applications engineered for air-gapped or restricted network environments."
+    },
+    {
+      "title": "Secure document & workflow automation",
+      "body": "Digital approval queues, encrypted document storage, and automated compliance reporting."
+    }
+  ],
+  "deliveredTitle": "Delivered projects & clients",
+  "delivered": [
+    {
+      "name": "Bangladesh Navy / BNV Navy",
+      "summary": "Secure institutional digital portal supporting organization workflows, member services, and reliable operations."
+    },
+    {
+      "name": "Essential Intelligence Services",
+      "summary": "Security-focused software platform engineered with strict access boundaries, reliability, and operational clarity."
+    },
+    {
+      "name": "Welcome2Australia & Migration Portals",
+      "summary": "Citizen and newcomer service platforms simplifying structured information access and community support."
+    }
+  ],
+  "technologies": [".NET", "ASP.NET", "C#", "Ruby on Rails", "Java", "PostgreSQL", "SQL Server", "On-Premise & Private Cloud"],
+  "faqs": [
+    {
+      "question": "Can Syftet deploy software on our own on-premise servers or private government cloud?",
+      "answer": "Yes. We routinely architect applications for on-premise infrastructure, private VPCs, and offline-capable environments with full deployment runbooks."
+    },
+    {
+      "question": "Do you support Waterfall or fixed-specification procurement alongside Agile?",
+      "answer": "Yes. While we default to Agile sprints for flexibility, we also support structured Waterfall milestones, formal SRS documentation, and UAT sign-off when institutional procurement requires it."
+    }
+  ],
+  "cta": {
+    "title": "Modernising a public-sector or security system?",
+    "description": "Speak with our engineering leads under NDA to discuss architecture, hosting boundaries, and delivery milestones.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Government%20%26%20Security%20Project%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "Explore all industries",
+      "href": "/industries"
+    }
+  }
+}

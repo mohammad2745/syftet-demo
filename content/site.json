@@ -126,39 +126,119 @@
   ],
   "clients": [
     {
-      "name": "Daily Islam",
-      "src": "/brand/clients/daily-islam.png",
-      "href": "https://bit.ly/40Pnf51",
-      "w": 251,
-      "h": 190
+      "name": "Islami Bank Bangladesh",
+      "sector": "Banking & FinTech",
+      "src": "/brand/clients/islami-bank.webp",
+      "href": "/work/islami-bank-modhumoti-bank",
+      "w": 862,
+      "h": 272
     },
     {
-      "name": "Islami Bank Bangladesh",
-      "src": "/brand/clients/islami-bank.webp",
-      "href": "https://www.islamibankbd.com",
-      "w": 400,
-      "h": 120
+      "name": "Modhumoti Bank",
+      "sector": "Banking & FinTech",
+      "src": "/brand/clients/modhumoti.webp",
+      "href": "/work/islami-bank-modhumoti-bank",
+      "w": 800,
+      "h": 312
     },
     {
       "name": "PianoMe",
+      "sector": "Entertainment & Media",
       "src": "/brand/clients/pianome.png",
-      "href": "https://piano.me/",
-      "w": 407,
-      "h": 186
-    },
-    {
-      "name": "inWe",
-      "src": "/brand/clients/inwe.png",
-      "href": "https://inweapp.com/",
+      "href": "/work/pianome",
       "w": 700,
       "h": 200
     },
     {
-      "name": "Modhumoti Bank",
-      "src": "/brand/clients/modhumoti.webp",
-      "href": "https://www.modhumotibankplc.com/",
-      "w": 400,
-      "h": 120
+      "name": "Daily Islam",
+      "sector": "Consumer Platform",
+      "src": "/brand/clients/daily-islam.png",
+      "href": "/work/daily-islam",
+      "w": 251,
+      "h": 190
+    },
+    {
+      "name": "inWe",
+      "sector": "Mobile & Web App",
+      "src": "/brand/clients/inwe.png",
+      "href": "/work/inwe",
+      "w": 407,
+      "h": 186
+    },
+    {
+      "name": "TRACPro",
+      "sector": "SaaS & Enterprise",
+      "href": "/work/tracpro"
+    },
+    {
+      "name": "Instructory",
+      "sector": "EdTech & Learning",
+      "href": "/work/instructory"
+    },
+    {
+      "name": "BNV NAVY",
+      "sector": "Government & Security",
+      "href": "/work/bnv-navy"
+    },
+    {
+      "name": "Silvrback",
+      "sector": "Publishing SaaS",
+      "href": "/work/silvrback"
+    },
+    {
+      "name": "Welcome to Australia",
+      "sector": "Community Platform",
+      "href": "/work/welcome-to-australia"
+    },
+    {
+      "name": "My Welcome App",
+      "sector": "Mobile App",
+      "href": "/work/my-welcome-app"
+    },
+    {
+      "name": "Lienex POS",
+      "sector": "Retail & FinTech",
+      "href": "/work/lienex-pos"
+    },
+    {
+      "name": "Bequent",
+      "sector": "HRM Software",
+      "href": "/work/bequent"
+    },
+    {
+      "name": "Trip Ticket",
+      "sector": "Travel & Ticketing",
+      "href": "/work/trip-ticket"
+    },
+    {
+      "name": "Lobster Tail Seafood",
+      "sector": "E-Commerce",
+      "href": "/work/lobster-tail-seafood"
+    },
+    {
+      "name": "Armoiar",
+      "sector": "E-Commerce",
+      "href": "/work/armoiar"
+    },
+    {
+      "name": "Boxgiver",
+      "sector": "Marketplace",
+      "href": "/work/boxgiver"
+    },
+    {
+      "name": "Beeprentals",
+      "sector": "Rental Marketplace",
+      "href": "/work/beeprentals"
+    },
+    {
+      "name": "Myoldtimer",
+      "sector": "Automotive Marketplace",
+      "href": "/work/myoldtimer"
+    },
+    {
+      "name": "One Touch",
+      "sector": "Enterprise Software",
+      "href": "/work/one-touch"
     }
   ]
 }

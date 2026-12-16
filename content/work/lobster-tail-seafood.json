@@ -1,0 +1,47 @@
+{
+  "slug": "lobster-tail-seafood",
+  "client": "Lobster Tail Seafood",
+  "sector": "E-Commerce & Rentals",
+  "category": "Web",
+  "badge": "E-Commerce",
+  "title": "Specialty seafood online storefront & order fulfilment",
+  "headline": "A fast, conversion-focused online store tailored for fresh specialty seafood ordering.",
+  "summary": "Custom e-commerce storefront enabling customers to browse specialty seafood cuts, select delivery windows, and complete frictionless online orders.",
+  "overview": "Lobster Tail Seafood partnered with Syftet to build a reliable direct-to-consumer seafood e-commerce platform designed around fresh-item merchandising, clear weight/pack options, and dependable cold-chain order fulfilment.",
+  "image": "/industries/ecommerce-rentals.jpg",
+  "imageAlt": "Lobster Tail Seafood e-commerce storefront visualization",
+  "outcomeTag": "Specialty food e-commerce",
+  "featured": false,
+  "seo": {
+    "title": "Lobster Tail Seafood Case Study — Specialty E-Commerce | Syftet",
+    "description": "How Syftet Limited built a custom online storefront and order fulfilment platform for Lobster Tail Seafood."
+  },
+  "metadata": [
+    { "label": "Client", "value": "Lobster Tail Seafood" },
+    { "label": "Sector", "value": "E-Commerce & Rentals" },
+    { "label": "Category", "value": "Web" },
+    { "label": "Scope", "value": "E-Commerce Engineering, Payments & Order Management" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Selling fresh, perishable seafood online requires more than a generic shopping cart — customers need clear pack sizes, shipping-zone rules, and fast mobile checkout so orders are packed and dispatched accurately.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet engineered a responsive storefront with structured product variants, secure payment gateway integration, and streamlined back-office order dispatch dashboards.",
+  "keyFeatures": [
+    { "title": "Rich specialty product catalogue", "body": "Clear pack weights, bundle options, and high-impact merchandising designed to build buyer confidence." },
+    { "title": "Mobile-optimised checkout", "body": "Fast, low-friction cart and payment flows tailored for repeat shoppers." },
+    { "title": "Fulfilment & shipping zone rules", "body": "Automated shipping calculations and order status notifications from packing to doorstep." },
+    { "title": "Inventory & promotion controls", "body": "Simple admin tools for seasonal stock updates, bundles, and discount codes." }
+  ],
+  "outcomes": [
+    { "label": "Conversion", "value": "Streamlined browsing and mobile checkout for specialty food shoppers" },
+    { "label": "Fulfilment accuracy", "value": "Clear order tracking connecting storefront sales with dispatch teams" },
+    { "label": "Reliability", "value": "Fast, SEO-friendly storefront built to scale through seasonal peaks" }
+  ],
+  "technologies": ["Ruby on Rails", "React", "PostgreSQL", "Payment Gateways", "Responsive E-Commerce UI"],
+  "cta": {
+    "title": "Launching a specialty e-commerce storefront?",
+    "description": "Tell us about your catalogue and fulfilment workflow — we'll help you build a store that converts.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=E-Commerce%20Storefront%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

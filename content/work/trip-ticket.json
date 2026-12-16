@@ -1,0 +1,47 @@
+{
+  "slug": "trip-ticket",
+  "client": "Trip Ticket",
+  "sector": "Entertainment & Media",
+  "category": "Web",
+  "badge": "Ticketing platform",
+  "title": "Travel & event booking and digital ticketing platform",
+  "headline": "End-to-end search, seat booking, and instant digital ticket delivery.",
+  "summary": "Online travel and ticketing platform streamlining route discovery, seat selection, secure payment processing, and instant digital ticket confirmation.",
+  "overview": "Trip Ticket was engineered by Syftet to make booking travel and event tickets fast, transparent, and mobile-friendly — connecting real-time availability, payment gateways, and automated digital confirmations in one reliable platform.",
+  "image": "/work/trip-ticket.jpg",
+  "imageAlt": "Trip Ticket booking and digital ticketing platform",
+  "outcomeTag": "Online booking & ticketing",
+  "featured": false,
+  "seo": {
+    "title": "Trip Ticket Case Study — Travel & Ticketing Platform | Syftet",
+    "description": "How Syftet Limited engineered Trip Ticket, an online travel and event ticketing platform with real-time availability and instant digital tickets."
+  },
+  "metadata": [
+    { "label": "Client", "value": "Trip Ticket" },
+    { "label": "Sector", "value": "Travel, Entertainment & Media" },
+    { "label": "Category", "value": "Web · Apps & iOS" },
+    { "label": "Scope", "value": "Booking Engine, Payment Integration & Responsive Web UI" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Ticketing platforms face sudden concurrency spikes and zero tolerance for double bookings — requiring atomic inventory locking, clear pricing, and instant e-ticket generation after payment.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "We built a fast search and reservation engine with transactional seat locking, multi-gateway checkout, and automated email/SMS digital ticket delivery.",
+  "keyFeatures": [
+    { "title": "Fast route & schedule search", "body": "Instant filtering by date, destination, operator, and price tier across desktop and mobile." },
+    { "title": "Real-time seat locking & booking", "body": "Transactional reservation holds preventing double-booked seats during checkout." },
+    { "title": "Instant digital ticket delivery", "body": "Automated booking confirmations, downloadable e-tickets, and traveller lookup." },
+    { "title": "Operator & sales dashboard", "body": "Back-office schedule management, refund handling, and daily revenue reporting." }
+  ],
+  "outcomes": [
+    { "label": "Booking speed", "value": "Reduced checkout steps from search to confirmed e-ticket" },
+    { "label": "Data integrity", "value": "Atomic seat locking prevents overselling during peak demand" },
+    { "label": "Convenience", "value": "Mobile-ready booking and instant digital ticket access" }
+  ],
+  "technologies": ["Ruby on Rails", "React", "PostgreSQL", "Payment Gateways", "REST APIs"],
+  "cta": {
+    "title": "Building a travel, booking, or ticketing platform?",
+    "description": "Talk with our engineers about real-time availability, payments, and high-concurrency booking flows.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=Booking%20Platform%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

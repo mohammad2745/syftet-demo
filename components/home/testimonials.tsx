@@ -1,5 +1,5 @@
 import { Quote } from 'lucide-react'
-import Image from 'next/image'
+import { ClientLogoSlider } from '@/components/site/client-logo-slider'
 import { Container, PendingBadge, SectionHeading } from '@/components/site/primitives'
 import { homeContent, siteContent } from '@/lib/content'
 
@@ -18,34 +18,7 @@ export function Testimonials() {
           align="center"
         />
 
-        {clients.length > 0 && (
-          <div className="flex flex-col items-center gap-6">
-            {clientsLabel && (
-              <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground">{clientsLabel}</p>
-            )}
-            <ul className="grid w-full grid-cols-2 items-center gap-4 sm:grid-cols-3 lg:grid-cols-5">
-              {clients.map((client) => (
-                <li key={client.name}>
-                  <a
-                    href={client.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={client.name}
-                    className="flex h-20 items-center justify-center rounded-2xl border border-border bg-card px-5 py-3 transition-colors hover:border-primary/40"
-                  >
-                    <Image
-                      src={client.src}
-                      alt={client.name}
-                      width={client.w}
-                      height={client.h}
-                      className="max-h-10 w-auto object-contain opacity-85 transition-opacity hover:opacity-100"
-                    />
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
+        {clients.length > 0 && <ClientLogoSlider clients={clients} label={clientsLabel} />}
 
         <ul className="grid gap-5 md:grid-cols-3">
           {items.map((item, index) =>

@@ -1,0 +1,48 @@
+{
+  "slug": "inwe",
+  "client": "inWe",
+  "sector": "Entertainment & Media",
+  "category": "Apps & iOS",
+  "badge": "Mobile app",
+  "title": "Consumer mobile & web connection platform",
+  "headline": "A sleek mobile-first experience built for effortless everyday user engagement.",
+  "summary": "Cross-platform mobile application and cloud backend engineered for fast onboarding, real-time interactions, and polished consumer UX.",
+  "overview": "inWe partnered with Syftet to engineer a responsive consumer mobile and web product focused on intuitive user journeys, real-time notifications, and reliable backend scalability.",
+  "image": "/industries/entertainment-media.jpg",
+  "imageAlt": "inWe consumer mobile application showcase",
+  "outcomeTag": "Consumer mobile & web app",
+  "liveUrl": "https://inweapp.com/",
+  "featured": false,
+  "seo": {
+    "title": "inWe Case Study — Consumer Mobile App | Syftet",
+    "description": "How Syftet Limited engineered inWe, a mobile-first consumer application with fast onboarding and scalable cloud APIs."
+  },
+  "metadata": [
+    { "label": "Client", "value": "inWe" },
+    { "label": "Sector", "value": "Consumer & Social Platform" },
+    { "label": "Category", "value": "Apps & iOS" },
+    { "label": "Scope", "value": "Mobile App Development, UI/UX & Cloud APIs" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Consumer mobile products have only seconds to earn user trust — requiring crisp visual polish, snappy transitions, and resilient backend APIs that perform smoothly across diverse devices.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet delivered a clean mobile front-end paired with a scalable REST API backend, push notification pipelines, and thorough real-device QA across iOS and Android.",
+  "keyFeatures": [
+    { "title": "Frictionless mobile onboarding", "body": "Streamlined account creation and profile setup minimising drop-off on first launch." },
+    { "title": "Real-time notifications & updates", "body": "Timely push alerts and responsive feeds keeping users engaged effortlessly." },
+    { "title": "Cross-platform consistency", "body": "Polished native-feeling interactions tailored for both iOS and Android users." },
+    { "title": "Scalable cloud API backend", "body": "Clean, documented backend services designed for rapid feature iteration." }
+  ],
+  "outcomes": [
+    { "label": "Mobile polish", "value": "Smooth, responsive user experience across iOS and Android" },
+    { "label": "Velocity", "value": "Modular codebase ready for continuous consumer feature releases" },
+    { "label": "Reliability", "value": "Stable cloud infrastructure supporting daily active sessions" }
+  ],
+  "technologies": ["Flutter", "React Native", "iOS", "Android", "Node.js", "REST APIs"],
+  "cta": {
+    "title": "Building a consumer mobile product?",
+    "description": "Share your product idea — our mobile and UX teams will help you move from concept to app store.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=inWe%20Similar%20Mobile%20App%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

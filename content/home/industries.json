@@ -8,37 +8,43 @@
       "icon": "Landmark",
       "name": "Banking & FinTech",
       "note": "Digital banking portals, payments, and POS systems — delivered for Islami Bank, Modhumoti Bank, and Lienex POS.",
-      "href": "#work"
+      "image": "/industries/banking-fintech.jpg",
+      "href": "/industries/banking-fintech"
     },
     {
       "icon": "GraduationCap",
       "name": "EdTech & Learning",
       "note": "Online course marketplaces, digital classrooms, and learning apps — powering Instructory, Khude Coder, and Digital School.",
-      "href": "#contact"
+      "image": "/industries/edtech-learning.jpg",
+      "href": "/industries/edtech-learning"
     },
     {
       "icon": "Layers",
       "name": "SaaS & Enterprise",
       "note": "Contract management, workflow tracking, and B2B platforms — including TRACPro, FileTracker, and Silvrback.",
-      "href": "#work"
+      "image": "/industries/saas-enterprise.jpg",
+      "href": "/industries/saas-enterprise"
     },
     {
       "icon": "ShoppingBag",
       "name": "E-Commerce & Rentals",
       "note": "Scalable storefronts, rental marketplaces, and inventory automation — built for Boxgiver, Armoiar, and Beeprentals.",
-      "href": "#contact"
+      "image": "/industries/ecommerce-rentals.jpg",
+      "href": "/industries/ecommerce-rentals"
     },
     {
       "icon": "Headphones",
       "name": "Entertainment & Media",
       "note": "Artist EPK tools, ticketing, and high-engagement consumer apps — including PianoMe, Daily Islam, and Trip Ticket.",
-      "href": "#work"
+      "image": "/industries/entertainment-media.jpg",
+      "href": "/industries/entertainment-media"
     },
     {
       "icon": "Shield",
       "name": "Government & Security",
       "note": "Secure organizational portals and intelligence workflows — delivered for Bangladesh Navy (BNV) and Essential Intelligence Services.",
-      "href": "#contact"
+      "image": "/industries/government-security.jpg",
+      "href": "/industries/government-security"
     }
   ]
 }

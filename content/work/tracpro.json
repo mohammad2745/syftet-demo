@@ -1,0 +1,65 @@
+{
+  "slug": "tracpro",
+  "client": "TRACPro",
+  "sector": "SaaS & Enterprise",
+  "category": "Web",
+  "badge": "Enterprise SaaS",
+  "title": "Tender & contract management system for enterprise teams",
+  "headline": "End-to-end SaaS platform for managing contracts, suppliers, and financial milestones.",
+  "summary": "End-to-end SaaS platform for recording contract details, tracking milestones, and managing supplier and financial workflows.",
+  "overview": "TRACPro is a dedicated Tender and Contract Management System engineered by Syftet to replace scattered spreadsheets and email threads with a single structured platform for recording contract terms, tracking delivery progress, managing suppliers, and overseeing financial transactions.",
+  "image": "/work/platform.png",
+  "imageAlt": "TRACPro tender and contract management SaaS dashboard",
+  "outcomeTag": "Contract & supplier operations",
+  "featured": false,
+  "seo": {
+    "title": "TRACPro Case Study — Tender & Contract Management SaaS | Syftet",
+    "description": "How Syftet Limited built TRACPro, an enterprise SaaS platform for tender management, contract tracking, supplier records, and financial oversight."
+  },
+  "metadata": [
+    { "label": "Client", "value": "TRACPro" },
+    { "label": "Sector", "value": "SaaS & Enterprise" },
+    { "label": "Scope", "value": "SaaS Architecture, Full-Stack Engineering, UX & QA" },
+    { "label": "Core domain", "value": "Tender, contract, supplier & financial lifecycle" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Organisations managing dozens or hundreds of active tenders and supplier contracts often lose visibility across disconnected spreadsheets, missing renewal dates, milestone approvals, and payment reconciliations. TRACPro needed a structured, auditable SaaS platform that procurement, project, and finance teams could trust daily.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "We architected TRACPro with clean multi-tenant data isolation, configurable contract lifecycles, and role-based approval queues. Every contract links directly to its supplier profile, deliverables, variation records, and financial transactions — giving executives instant portfolio oversight.",
+  "keyFeatures": [
+    {
+      "title": "Centralised tender & contract register",
+      "body": "Structured records for contract scope, key dates, attached documents, variations, and responsible owners."
+    },
+    {
+      "title": "Progress & milestone tracking",
+      "body": "Live visibility into deliverables, upcoming deadlines, and automated alerts before critical dates slip."
+    },
+    {
+      "title": "Supplier & financial transaction ledger",
+      "body": "Track supplier performance, payment schedules, invoices, and budget utilization against each contract."
+    },
+    {
+      "title": "Role-based reporting & audit trail",
+      "body": "Executive dashboards and complete change histories supporting internal governance and external audits."
+    }
+  ],
+  "outcomes": [
+    { "label": "Operational clarity", "value": "Single source of truth for contracts, suppliers, and financial schedules" },
+    { "label": "Governance", "value": "Structured approval workflows with full historical audit logs" },
+    { "label": "Scalability", "value": "Multi-tenant SaaS foundation ready for growing enterprise portfolios" }
+  ],
+  "technologies": ["Ruby on Rails", "React", "PostgreSQL", "REST APIs", "Role-Based Access Control", "Automated QA"],
+  "cta": {
+    "title": "Building a B2B SaaS or enterprise workflow platform?",
+    "description": "Share your workflow bottlenecks — we'll help you scope a clean, maintainable SaaS architecture.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=SaaS%20Platform%20Project%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "View all work",
+      "href": "/work"
+    }
+  }
+}

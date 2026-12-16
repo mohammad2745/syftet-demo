@@ -1,0 +1,21 @@
+{
+  "seo": {
+    "title": "Work & Case Studies | Syftet Limited",
+    "description": "Explore Syftet Limited's delivered software projects across Banking & FinTech, Entertainment & Media, SaaS & Enterprise, EdTech, Retail POS, and consumer platforms."
+  },
+  "eyebrow": "Featured work",
+  "headline": "Production software delivered across banking, SaaS, EdTech, and consumer platforms.",
+  "description": "Every project in our portfolio reflects end-to-end engineering ownership — from discovery and UX design to resilient architecture, QA, and ongoing support.",
+  "cta": {
+    "title": "Want to build something with this level of engineering discipline?",
+    "description": "Tell us about your product or platform. Our engineers will share honest advice on scope, architecture, and next steps.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Project%20Consultation%20from%20Portfolio"
+    },
+    "secondaryCta": {
+      "label": "Explore our services",
+      "href": "/services"
+    }
+  }
+}

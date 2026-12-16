@@ -20,6 +20,10 @@ All website copy, navigation, portfolio items, services, industries, tech stack,
 | `content/home/final-cta.json` | Bottom call-to-action banner and email/consultation links |
 | `content/services/index.json` | `/services` overview page heading, categories, and CTA |
 | `content/services/<slug>.json` | Individual `/services/<slug>` detail pages (12 services) |
+| `content/industries/index.json` | `/industries` overview page heading and CTA |
+| `content/industries/<slug>.json` | Individual `/industries/<slug>` detail pages (6 industries) |
+| `content/work/index.json` | `/work` overview page heading and CTA |
+| `content/work/<slug>.json` | Individual `/work/<slug>` case study pages (19 projects) |
 
 ## Publishing a Client Testimonial
 

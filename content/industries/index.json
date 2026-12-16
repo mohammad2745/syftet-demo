@@ -1,0 +1,21 @@
+{
+  "seo": {
+    "title": "Industries | Syftet Limited",
+    "description": "Explore the six industries where Syftet Limited delivers production software: Banking & FinTech, EdTech & Learning, SaaS & Enterprise, E-Commerce & Rentals, Entertainment & Media, and Government & Security."
+  },
+  "eyebrow": "Industries",
+  "headline": "Sector-tested software engineering across six core industries.",
+  "description": "Every industry brings distinct compliance rules, legacy systems, and user expectations. Explore how Syftet designs and builds reliable digital products across the sectors we serve.",
+  "cta": {
+    "title": "Working in a specialised or regulated sector?",
+    "description": "Share your domain requirements and technical landscape. Our engineers will help you scope a secure, scalable delivery plan.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Industry%20Project%20Consultation"
+    },
+    "secondaryCta": {
+      "label": "Explore all services",
+      "href": "/services"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "bequent",
+  "client": "Bequent",
+  "sector": "SaaS & Enterprise",
+  "category": "Products",
+  "badge": "Syftet product",
+  "title": "Comprehensive Human Resource Management (HRM) software",
+  "headline": "End-to-end HRM software covering recruitment, employee deployment, and workforce tracking.",
+  "summary": "Syftet's proprietary Human Resource Management platform streamlining recruitment, employee onboarding, attendance, and organization management.",
+  "overview": "Bequent is an in-house Syftet software product built to give growing organisations a unified HR backbone — managing recruitment pipelines, employee records, deployment schedules, leave approvals, and performance tracking from one clean workspace.",
+  "image": "/work/bequent.jpg",
+  "imageAlt": "Bequent Human Resource Management software platform",
+  "outcomeTag": "HRM & workforce suite",
+  "featured": false,
+  "seo": {
+    "title": "Bequent — Human Resource Management (HRM) Software | Syftet",
+    "description": "Discover Bequent, Syftet Limited's HRM software product for recruitment, employee deployment, attendance tracking, and organization management."
+  },
+  "metadata": [
+    { "label": "Product", "value": "Bequent (Syftet Product)" },
+    { "label": "Sector", "value": "SaaS & Enterprise" },
+    { "label": "Category", "value": "Products · Web" },
+    { "label": "Scope", "value": "Product Engineering, UX Design, Workflow Automation" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Fast-growing teams often track hiring in email, attendance in spreadsheets, and employee records across disconnected folders — creating onboarding delays, payroll errors, and poor visibility for managers.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet designed Bequent as a modular, role-based HRM suite connecting candidate recruitment, employee profiles, attendance, leave approvals, and department reporting in a single responsive platform.",
+  "keyFeatures": [
+    { "title": "Recruitment & onboarding pipelines", "body": "Track applicants, interview stages, offers, and structured new-hire checklists seamlessly." },
+    { "title": "Employee directory & deployment", "body": "Centralised staff profiles, department hierarchies, role assignments, and document storage." },
+    { "title": "Leave, attendance & approval workflows", "body": "Self-service leave requests with multi-tier manager approvals and automated balance tracking." },
+    { "title": "Executive HR reporting", "body": "Real-time headcount, attendance trends, and exportable payroll-ready summaries." }
+  ],
+  "outcomes": [
+    { "label": "Unified HR ops", "value": "Replaces fragmented HR spreadsheets with one structured platform" },
+    { "label": "Faster onboarding", "value": "Standardised employee lifecycle workflows across departments" },
+    { "label": "Configurability", "value": "Adaptable to startups, multi-branch companies, and enterprises" }
+  ],
+  "technologies": ["Ruby on Rails", "React", "PostgreSQL", "REST APIs", "Role-Based Access Control"],
+  "cta": {
+    "title": "Interested in Bequent or a custom HRM platform?",
+    "description": "Book a quick demo or discuss tailoring Bequent to your organisation's HR policies.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=Bequent%20HRM%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

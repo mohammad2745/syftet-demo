@@ -1,0 +1,47 @@
+{
+  "slug": "armoiar",
+  "client": "Armoiar",
+  "sector": "E-Commerce & Rentals",
+  "category": "Web",
+  "badge": "E-Commerce",
+  "title": "Modern fashion & lifestyle e-commerce storefront",
+  "headline": "A refined digital retail experience built for visual discovery and smooth checkout.",
+  "summary": "Custom e-commerce platform crafted for fashion and lifestyle retail with responsive lookbook browsing, variant filtering, and fast checkout.",
+  "overview": "Armoiar worked with Syftet to create a modern online shopping platform that pairs editorial product presentation with fast search, size/colour variant management, and dependable order fulfilment.",
+  "image": "/industries/ecommerce-rentals.jpg",
+  "imageAlt": "Armoiar fashion and lifestyle e-commerce platform",
+  "outcomeTag": "Fashion & lifestyle retail",
+  "featured": false,
+  "seo": {
+    "title": "Armoiar Case Study — Fashion & Lifestyle E-Commerce | Syftet",
+    "description": "How Syftet Limited built Armoiar, a responsive fashion and lifestyle e-commerce storefront with fast catalogue filtering and checkout."
+  },
+  "metadata": [
+    { "label": "Client", "value": "Armoiar" },
+    { "label": "Sector", "value": "E-Commerce & Rentals" },
+    { "label": "Category", "value": "Web" },
+    { "label": "Scope", "value": "E-Commerce Development, UI/UX & Catalogue Management" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Fashion and lifestyle shoppers expect crisp high-resolution imagery without sluggish page loads, intuitive size/style filtering, and an effortless checkout flow on mobile phones.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet built a responsive, image-optimised storefront with instant faceted filtering, clean variant stock tracking, and integrated payment and shipping workflows.",
+  "keyFeatures": [
+    { "title": "Editorial product & lookbook pages", "body": "Clean visual hierarchy showcasing collections, sizing guides, and related items." },
+    { "title": "Fast variant & attribute filtering", "body": "Filter smoothly by category, size, colour, and price range." },
+    { "title": "Mobile-first cart & checkout", "body": "Persistent cart, promo codes, and secure gateway payments." },
+    { "title": "Merchandising & order admin", "body": "Easy inventory updates, collection curation, and order status tracking." }
+  ],
+  "outcomes": [
+    { "label": "Brand polish", "value": "Elevated online retail presence aligned with modern lifestyle shoppers" },
+    { "label": "Performance", "value": "Fast-loading product galleries across mobile and desktop" },
+    { "label": "Agility", "value": "Simple back-office merchandising for rapid seasonal drops" }
+  ],
+  "technologies": ["Ruby on Rails", "React", "PostgreSQL", "Payment Gateways", "Cloud Image CDN"],
+  "cta": {
+    "title": "Building a fashion or D2C retail storefront?",
+    "description": "Share your brand vision — we'll engineer a fast, conversion-ready e-commerce experience.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=Retail%20Storefront%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

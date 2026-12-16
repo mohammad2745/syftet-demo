@@ -1,0 +1,47 @@
+{
+  "slug": "myoldtimer",
+  "client": "Myoldtimer",
+  "sector": "E-Commerce & Rentals",
+  "category": "Web",
+  "badge": "Classifieds & marketplace",
+  "title": "Classic & vintage vehicle marketplace platform",
+  "headline": "A specialist marketplace connecting classic car collectors, dealers, and enthusiasts.",
+  "summary": "Dedicated classic and vintage automotive marketplace with rich vehicle specification filters, high-resolution galleries, and dealer inquiry workflows.",
+  "overview": "Myoldtimer serves collectors and enthusiasts buying and selling classic vehicles. Syftet engineered the structured automotive catalogue, multi-attribute search, and seller listing tools tailored to the nuances of vintage car trading.",
+  "image": "/work/myoldtimer.jpg",
+  "imageAlt": "Myoldtimer classic vehicle marketplace showcase",
+  "outcomeTag": "Specialist automotive marketplace",
+  "featured": false,
+  "seo": {
+    "title": "Myoldtimer Case Study — Classic Vehicle Marketplace | Syftet",
+    "description": "How Syftet Limited built Myoldtimer, a specialist marketplace for classic and vintage vehicles with advanced filtering and galleries."
+  },
+  "metadata": [
+    { "label": "Client", "value": "Myoldtimer" },
+    { "label": "Sector", "value": "E-Commerce & Automotive" },
+    { "label": "Category", "value": "Web" },
+    { "label": "Scope", "value": "Marketplace Engineering, Search Indexing & Media Galleries" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Classic vehicle buyers search by highly specific makes, production years, restoration grades, and regional availability — requiring fast multi-facet filtering and crisp photo galleries without slowing down search pages.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet engineered a high-speed automotive search and listing platform with structured vehicle attributes, optimised multi-image galleries, and direct buyer-to-seller inquiry tracking.",
+  "keyFeatures": [
+    { "title": "Specialist automotive search", "body": "Filter by make, model, era, mileage, condition, and location in milliseconds." },
+    { "title": "High-resolution vehicle galleries", "body": "Fast-loading carousels showcasing exterior, interior, and restoration details." },
+    { "title": "Private & dealer listing tools", "body": "Guided listing creation with structured technical specs and featured placement options." },
+    { "title": "Direct buyer inquiry pipeline", "body": "Verified lead capture connecting serious collectors directly with sellers." }
+  ],
+  "outcomes": [
+    { "label": "Discovery", "value": "Fast multi-attribute search built for collector-grade vehicle specs" },
+    { "label": "Presentation", "value": "Clean visual showcase highlighting high-value classic automobiles" },
+    { "label": "Lead generation", "value": "Streamlined inquiry flow connecting enthusiasts and dealers" }
+  ],
+  "technologies": ["Ruby on Rails", "React", "PostgreSQL", "Search Indexing", "Cloud Image CDN"],
+  "cta": {
+    "title": "Building a niche marketplace or classifieds platform?",
+    "description": "Tell us about your category and search needs — we'll help you engineer a fast, high-trust marketplace.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=Niche%20Marketplace%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

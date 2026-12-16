@@ -1,0 +1,65 @@
+{
+  "slug": "instructory",
+  "client": "Instructory",
+  "sector": "EdTech & Learning",
+  "category": "Web",
+  "badge": "EdTech platform",
+  "title": "Online course creation & e-learning marketplace",
+  "headline": "A scalable e-learning marketplace empowering instructors to teach and learners to grow.",
+  "summary": "Online course creation and learning marketplace connecting thousands of learners with skill-based instructors, video lessons, and seamless enrollments.",
+  "overview": "Instructory is a flagship EdTech platform built to connect independent educators with eager learners. Syftet engineered the web marketplace, course authoring workflows, enrollment and payment flows, and learner progress experience to support rapid catalog and audience growth.",
+  "image": "/work/instructory.jpg",
+  "imageAlt": "Instructory online course marketplace and e-learning platform",
+  "outcomeTag": "E-learning marketplace",
+  "featured": false,
+  "seo": {
+    "title": "Instructory Case Study — Online Course Marketplace | Syftet",
+    "description": "How Syftet Limited built Instructory, an online course creation and e-learning marketplace with instructor dashboards, video lessons, and enrollments."
+  },
+  "metadata": [
+    { "label": "Client", "value": "Instructory" },
+    { "label": "Sector", "value": "EdTech & Learning" },
+    { "label": "Scope", "value": "Marketplace Engineering, Course LMS, Payments & UX" },
+    { "label": "Audience", "value": "Instructors, skill learners, and students" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Running a two-sided learning marketplace requires serving two distinct user journeys simultaneously: giving instructors intuitive tools to structure curricula, upload lessons, and track earnings, while giving learners fast discovery, reliable video playback, and frictionless checkout during promotional campaigns.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet engineered a modular marketplace architecture separating public course discovery, protected lesson streaming, instructor analytics, and payment reconciliation. Optimised caching and responsive interfaces ensure smooth browsing even during high-traffic enrollment peaks.",
+  "keyFeatures": [
+    {
+      "title": "Instructor course authoring studio",
+      "body": "Structured curriculum builder for sections, video lessons, downloadable resources, quizzes, and pricing controls."
+    },
+    {
+      "title": "Seamless enrollment & checkout",
+      "body": "Integrated local and digital payment gateways with coupon campaigns, instant access provisioning, and order history."
+    },
+    {
+      "title": "Learner dashboard & progress tracking",
+      "body": "Clean classroom experience tracking lesson completion, saved courses, ratings, and completion certificates."
+    },
+    {
+      "title": "Marketplace operations & payout reporting",
+      "body": "Admin moderation, instructor commission tracking, and sales analytics dashboards."
+    }
+  ],
+  "outcomes": [
+    { "label": "Two-sided UX", "value": "Streamlined workflows for both course creators and enrolled students" },
+    { "label": "Peak readiness", "value": "Resilient web architecture built to handle campaign enrollment spikes" },
+    { "label": "Commercial scale", "value": "End-to-end monetization with automated enrollment and payout tracking" }
+  ],
+  "technologies": ["Ruby on Rails", "React", "JavaScript", "PostgreSQL", "Payment Gateways", "Cloud CDN"],
+  "cta": {
+    "title": "Building an e-learning platform or course marketplace?",
+    "description": "Talk with our EdTech engineering team about LMS architecture, video delivery, and marketplace monetization.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=EdTech%20Case%20Study%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "View all work",
+      "href": "/work"
+    }
+  }
+}

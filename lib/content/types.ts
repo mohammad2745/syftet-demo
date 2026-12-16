@@ -45,10 +45,11 @@ export interface OfficeLocation {
 
 export interface ClientLogo {
   name: string
-  src: string
+  sector?: string
+  src?: string
   href: string
-  w: number
-  h: number
+  w?: number
+  h?: number
 }
 
 export interface SiteContent {
@@ -154,6 +155,7 @@ export interface IndustryItem {
   icon: IconName
   name: string
   note: string
+  image: string
   href: string
 }
 
@@ -325,6 +327,130 @@ export interface ServicesOverviewContent {
     description: string
     slugs: string[]
   }[]
+  cta: {
+    title: string
+    description: string
+    primaryCta: LinkItem
+    secondaryCta: LinkItem
+  }
+}
+
+export interface IndustryDetailContent {
+  slug: string
+  icon: IconName
+  name: string
+  eyebrow: string
+  headline: string
+  description: string
+  image: string
+  imageAlt: string
+  seo: {
+    title: string
+    description: string
+  }
+  highlights: {
+    label: string
+    value: string
+  }[]
+  challengesTitle: string
+  challengesDescription: string
+  challenges: {
+    title: string
+    body: string
+  }[]
+  solutionsTitle: string
+  solutions: {
+    title: string
+    body: string
+  }[]
+  deliveredTitle: string
+  delivered: {
+    name: string
+    summary: string
+  }[]
+  technologies: string[]
+  faqs: {
+    question: string
+    answer: string
+  }[]
+  cta: {
+    title: string
+    description: string
+    primaryCta: LinkItem
+    secondaryCta: LinkItem
+  }
+}
+
+export interface IndustriesOverviewContent {
+  seo: {
+    title: string
+    description: string
+  }
+  eyebrow: string
+  headline: string
+  description: string
+  cta: {
+    title: string
+    description: string
+    primaryCta: LinkItem
+    secondaryCta: LinkItem
+  }
+}
+
+export type WorkCategory = 'Web' | 'Apps & iOS' | 'Desktop' | 'Products'
+
+export interface WorkCaseStudyContent {
+  slug: string
+  client: string
+  sector: string
+  category?: WorkCategory
+  badge: string
+  title: string
+  headline: string
+  summary: string
+  overview: string
+  image: string
+  imageAlt: string
+  outcomeTag: string
+  liveUrl?: string
+  featured?: boolean
+  seo: {
+    title: string
+    description: string
+  }
+  metadata: {
+    label: string
+    value: string
+  }[]
+  challengeTitle: string
+  challenge: string
+  solutionTitle: string
+  solution: string
+  keyFeatures: {
+    title: string
+    body: string
+  }[]
+  outcomes: {
+    label: string
+    value: string
+  }[]
+  technologies: string[]
+  cta: {
+    title: string
+    description: string
+    primaryCta: LinkItem
+    secondaryCta: LinkItem
+  }
+}
+
+export interface WorkOverviewContent {
+  seo: {
+    title: string
+    description: string
+  }
+  eyebrow: string
+  headline: string
+  description: string
   cta: {
     title: string
     description: string

@@ -1,0 +1,47 @@
+{
+  "slug": "one-touch",
+  "client": "One Touch",
+  "sector": "SaaS & Enterprise",
+  "category": "Desktop",
+  "badge": "Enterprise software",
+  "title": "Streamlined business & enterprise workflow platform",
+  "headline": "Single-workspace operational software unifying daily business tasks and reporting.",
+  "summary": "Custom enterprise and desktop-connected software simplifying multi-step operational workflows, staff coordination, and management reporting into one cohesive interface.",
+  "overview": "One Touch was engineered by Syftet to eliminate multi-tool context switching for busy operational teams — consolidating recurring business actions, data entry, and executive reporting into a fast, reliable software suite.",
+  "image": "/industries/saas-enterprise.jpg",
+  "imageAlt": "One Touch enterprise workflow software showcase",
+  "outcomeTag": "Enterprise workflow automation",
+  "featured": false,
+  "seo": {
+    "title": "One Touch Case Study — Enterprise Workflow Software | Syftet",
+    "description": "How Syftet Limited built One Touch, a custom enterprise and desktop-ready workflow platform unifying daily operations and reporting."
+  },
+  "metadata": [
+    { "label": "Client", "value": "One Touch" },
+    { "label": "Sector", "value": "SaaS & Enterprise" },
+    { "label": "Category", "value": "Desktop · Web" },
+    { "label": "Scope", "value": "Custom Software, Desktop & Enterprise Workflow Engineering" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Operational staff were toggling between disconnected legacy tools and manual sheets to complete routine tasks, causing slow handoffs and inconsistent management data.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet engineered a unified, responsive workspace backed by clean enterprise APIs and offline-resilient desktop support so staff can execute daily workflows in fewer clicks with accurate real-time reporting.",
+  "keyFeatures": [
+    { "title": "Unified operational workspace", "body": "Consolidates core daily tasks, lookups, and approvals into a single low-friction interface." },
+    { "title": "Role-tailored views & permissions", "body": "Staff see only the actions and records relevant to their department and clearance." },
+    { "title": "Automated status & reporting", "body": "Live operational dashboards replacing manual end-of-day spreadsheet compilation." },
+    { "title": "Enterprise system connectivity", "body": "Clean integration bridges connecting existing databases and back-office tools." }
+  ],
+  "outcomes": [
+    { "label": "Productivity", "value": "Fewer clicks and faster execution across repetitive operational tasks" },
+    { "label": "Data accuracy", "value": "Eliminated duplicate manual entry across disconnected tools" },
+    { "label": "Reliability", "value": "Dependable enterprise architecture built for daily staff use" }
+  ],
+  "technologies": [".NET", "C#", "React", "SQL Server", "REST APIs", "Desktop & Web Architecture"],
+  "cta": {
+    "title": "Need custom software to unify internal operations?",
+    "description": "Tell us which manual processes slow your team down — we'll design a clean, dependable solution.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=Enterprise%20Workflow%20Software%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "boxgiver",
+  "client": "Boxgiver",
+  "sector": "E-Commerce & Rentals",
+  "category": "Web",
+  "badge": "Marketplace",
+  "title": "Community giving & local item-sharing marketplace",
+  "headline": "A peer-to-peer platform connecting donors, families, and local communities to share goods.",
+  "summary": "Community marketplace web application making it simple to list, discover, and coordinate local item donations with safe user messaging.",
+  "overview": "Boxgiver empowers local communities to give away and receive useful items effortlessly. Syftet engineered the listing workflows, location-based discovery, and member messaging so communities can connect safely and sustainably.",
+  "image": "/industries/ecommerce-rentals.jpg",
+  "imageAlt": "Boxgiver community marketplace platform",
+  "outcomeTag": "Community sharing marketplace",
+  "featured": false,
+  "seo": {
+    "title": "Boxgiver Case Study — Community Sharing Marketplace | Syftet",
+    "description": "How Syftet Limited built Boxgiver, a peer-to-peer community marketplace for listing, discovering, and sharing local items."
+  },
+  "metadata": [
+    { "label": "Client", "value": "Boxgiver" },
+    { "label": "Sector", "value": "E-Commerce & Rentals" },
+    { "label": "Category", "value": "Web" },
+    { "label": "Scope", "value": "Marketplace Engineering, Search & Community UX" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Peer-to-peer sharing platforms need effortless mobile listing creation, accurate local search, and trustworthy member communication to keep communities active and safe.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "We built a responsive marketplace with quick photo uploads, location-aware category filtering, in-platform messaging, and moderation controls.",
+  "keyFeatures": [
+    { "title": "Quick item listing flow", "body": "Post items in seconds with photos, condition tags, and pickup preferences." },
+    { "title": "Location & category discovery", "body": "Fast local search helping members find useful items nearby." },
+    { "title": "In-app member messaging", "body": "Coordinate pickups safely without exposing personal contact details." },
+    { "title": "Trust & moderation tools", "body": "Reporting workflows and admin review queues maintaining a welcoming community." }
+  ],
+  "outcomes": [
+    { "label": "Ease of use", "value": "Frictionless listing and local discovery for everyday community members" },
+    { "label": "Safety", "value": "Built-in messaging and moderation protecting peer-to-peer exchanges" },
+    { "label": "Scalability", "value": "Clean marketplace architecture supporting growing neighbourhoods" }
+  ],
+  "technologies": ["Ruby on Rails", "React", "PostgreSQL", "Geolocation Search", "Cloud Storage"],
+  "cta": {
+    "title": "Building a peer-to-peer or community marketplace?",
+    "description": "Talk with our marketplace engineers about search, messaging, and scalable two-sided workflows.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=Marketplace%20Project%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

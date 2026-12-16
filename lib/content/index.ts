@@ -9,6 +9,13 @@ import servicesJson from '@/content/home/services.json'
 import techStackJson from '@/content/home/tech-stack.json'
 import testimonialsJson from '@/content/home/testimonials.json'
 import whySyftetJson from '@/content/home/why-syftet.json'
+import bankingIndustryJson from '@/content/industries/banking-fintech.json'
+import ecommerceIndustryJson from '@/content/industries/ecommerce-rentals.json'
+import edtechIndustryJson from '@/content/industries/edtech-learning.json'
+import mediaIndustryJson from '@/content/industries/entertainment-media.json'
+import govIndustryJson from '@/content/industries/government-security.json'
+import industriesOverviewJson from '@/content/industries/index.json'
+import saasIndustryJson from '@/content/industries/saas-enterprise.json'
 import aiMlServiceJson from '@/content/services/ai-ml-solutions.json'
 import businessAutomationServiceJson from '@/content/services/business-automation.json'
 import customSoftwareServiceJson from '@/content/services/custom-software-development.json'
@@ -23,6 +30,26 @@ import testingQaServiceJson from '@/content/services/testing-and-qa.json'
 import uiUxServiceJson from '@/content/services/ui-ux-design.json'
 import webServiceJson from '@/content/services/web-development.json'
 import siteJson from '@/content/site.json'
+import armoiarWorkJson from '@/content/work/armoiar.json'
+import beeprentalsWorkJson from '@/content/work/beeprentals.json'
+import bequentWorkJson from '@/content/work/bequent.json'
+import bnvNavyWorkJson from '@/content/work/bnv-navy.json'
+import boxgiverWorkJson from '@/content/work/boxgiver.json'
+import dailyIslamWorkJson from '@/content/work/daily-islam.json'
+import workOverviewJson from '@/content/work/index.json'
+import instructoryWorkJson from '@/content/work/instructory.json'
+import inweWorkJson from '@/content/work/inwe.json'
+import bankingWorkJson from '@/content/work/islami-bank-modhumoti-bank.json'
+import lienexPosWorkJson from '@/content/work/lienex-pos.json'
+import lobsterWorkJson from '@/content/work/lobster-tail-seafood.json'
+import myWelcomeWorkJson from '@/content/work/my-welcome-app.json'
+import myoldtimerWorkJson from '@/content/work/myoldtimer.json'
+import oneTouchWorkJson from '@/content/work/one-touch.json'
+import pianomeWorkJson from '@/content/work/pianome.json'
+import silvrbackWorkJson from '@/content/work/silvrback.json'
+import tracproWorkJson from '@/content/work/tracpro.json'
+import tripTicketWorkJson from '@/content/work/trip-ticket.json'
+import welcomeAusWorkJson from '@/content/work/welcome-to-australia.json'
 import type {
   AiLabContent,
   AssistantContent,
@@ -30,6 +57,8 @@ import type {
   HeroContent,
   HomeContent,
   IndustriesContent,
+  IndustriesOverviewContent,
+  IndustryDetailContent,
   PortfolioContent,
   ProcessContent,
   ServiceDetailContent,
@@ -39,6 +68,8 @@ import type {
   TechStackContent,
   TestimonialsContent,
   WhySyftetContent,
+  WorkCaseStudyContent,
+  WorkOverviewContent,
 } from './types'
 
 export const siteContent = siteJson satisfies SiteContent
@@ -89,6 +120,71 @@ export function getRelatedServices(currentSlug: string, limit = 3): ServiceDetai
   const sameCategory = allServices.filter((s) => s.slug !== currentSlug && s.category === current?.category)
   const others = allServices.filter((s) => s.slug !== currentSlug && s.category !== current?.category)
   return [...sameCategory, ...others].slice(0, limit)
+}
+
+export const industriesOverviewContent = industriesOverviewJson satisfies IndustriesOverviewContent
+
+export const allIndustries: IndustryDetailContent[] = [
+  bankingIndustryJson as IndustryDetailContent,
+  edtechIndustryJson as IndustryDetailContent,
+  saasIndustryJson as IndustryDetailContent,
+  ecommerceIndustryJson as IndustryDetailContent,
+  mediaIndustryJson as IndustryDetailContent,
+  govIndustryJson as IndustryDetailContent,
+]
+
+const industryBySlugMap = new Map<string, IndustryDetailContent>(
+  allIndustries.map((industry) => [industry.slug, industry]),
+)
+
+export function getIndustryBySlug(slug: string): IndustryDetailContent | undefined {
+  return industryBySlugMap.get(slug)
+}
+
+export function getAllIndustrySlugs(): string[] {
+  return allIndustries.map((industry) => industry.slug)
+}
+
+export function getRelatedIndustries(currentSlug: string, limit = 3): IndustryDetailContent[] {
+  return allIndustries.filter((industry) => industry.slug !== currentSlug).slice(0, limit)
+}
+
+export const workOverviewContent = workOverviewJson satisfies WorkOverviewContent
+
+export const allWorkCaseStudies: WorkCaseStudyContent[] = [
+  bankingWorkJson as WorkCaseStudyContent,
+  pianomeWorkJson as WorkCaseStudyContent,
+  tracproWorkJson as WorkCaseStudyContent,
+  instructoryWorkJson as WorkCaseStudyContent,
+  dailyIslamWorkJson as WorkCaseStudyContent,
+  lienexPosWorkJson as WorkCaseStudyContent,
+  bequentWorkJson as WorkCaseStudyContent,
+  bnvNavyWorkJson as WorkCaseStudyContent,
+  myWelcomeWorkJson as WorkCaseStudyContent,
+  welcomeAusWorkJson as WorkCaseStudyContent,
+  lobsterWorkJson as WorkCaseStudyContent,
+  inweWorkJson as WorkCaseStudyContent,
+  tripTicketWorkJson as WorkCaseStudyContent,
+  armoiarWorkJson as WorkCaseStudyContent,
+  silvrbackWorkJson as WorkCaseStudyContent,
+  boxgiverWorkJson as WorkCaseStudyContent,
+  beeprentalsWorkJson as WorkCaseStudyContent,
+  myoldtimerWorkJson as WorkCaseStudyContent,
+  oneTouchWorkJson as WorkCaseStudyContent,
+]
+
+const workBySlugMap = new Map<string, WorkCaseStudyContent>(allWorkCaseStudies.map((work) => [work.slug, work]))
+
+export function getWorkBySlug(slug: string): WorkCaseStudyContent | undefined {
+  return workBySlugMap.get(slug)
+}
+
+export function getAllWorkSlugs(): string[] {
+  return allWorkCaseStudies.map((work) => work.slug)
+}
+
+export function getRelatedWork(currentSlug: string, limit = 3): WorkCaseStudyContent[] {
+  return allWorkCaseStudies.filter((work) => work.slug !== currentSlug).slice(0, limit)
 }
 
 export * from './icons'

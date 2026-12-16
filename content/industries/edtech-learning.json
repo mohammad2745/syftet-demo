@@ -1,0 +1,100 @@
+{
+  "slug": "edtech-learning",
+  "icon": "GraduationCap",
+  "name": "EdTech & Learning",
+  "eyebrow": "Industry · EdTech & Learning",
+  "headline": "Engaging online learning marketplaces, digital classrooms, and student platforms.",
+  "description": "Education platforms succeed when instructors can publish effortlessly and learners stay motivated on any device. Syftet builds scalable e-learning ecosystems for course marketplaces, coding academies, and schools.",
+  "image": "/industries/edtech-learning.jpg",
+  "imageAlt": "EdTech and online learning platform visualization",
+  "seo": {
+    "title": "EdTech & Learning Platform Development | Syftet",
+    "description": "Online course marketplaces, LMS platforms, and student apps engineered by Syftet Limited for Instructory, Khude Coder, and Digital School."
+  },
+  "highlights": [
+    { "label": "Delivered for", "value": "Instructory, Khude Coder, Digital School & My School Bag" },
+    { "label": "Experience", "value": "Course marketplaces, live classrooms & mobile learning" },
+    { "label": "Scale", "value": "Smooth video delivery, enrollments & automated payouts" }
+  ],
+  "challengesTitle": "EdTech challenges we solve",
+  "challengesDescription": "Growing learning platforms must handle traffic spikes during enrollments while keeping content protected and easy to navigate.",
+  "challenges": [
+    {
+      "title": "High-concurrency video & course access",
+      "body": "Delivering smooth lessons across desktop and mobile networks without buffering or unauthorized content sharing."
+    },
+    {
+      "title": "Instructor & marketplace operations",
+      "body": "Supporting course creation tools, student reviews, discount campaigns, and transparent instructor revenue sharing."
+    },
+    {
+      "title": "Learner engagement & completion",
+      "body": "Structuring progress tracking, quizzes, certificates, and notifications so students finish what they start."
+    },
+    {
+      "title": "School & parent administration",
+      "body": "Connecting attendance, assignments, fees, and academic updates in one simple portal for staff and families."
+    }
+  ],
+  "solutionsTitle": "What we build for EdTech & Learning",
+  "solutions": [
+    {
+      "title": "Online course marketplaces & LMS",
+      "body": "Full-featured platforms for course authoring, video streaming, enrollments, assessments, and automated certificates."
+    },
+    {
+      "title": "Interactive coding & youth learning portals",
+      "body": "Age-friendly interfaces, guided curricula, and project showcases designed for active, hands-on learning."
+    },
+    {
+      "title": "School & student management systems",
+      "body": "Centralised portals covering admissions, class schedules, grading, fee billing, and parent communication."
+    },
+    {
+      "title": "Mobile companion learning apps",
+      "body": "iOS and Android apps with offline lesson access, push reminders, and bite-sized progress tracking."
+    }
+  ],
+  "deliveredTitle": "Delivered projects & clients",
+  "delivered": [
+    {
+      "name": "Instructory",
+      "summary": "Online course creation and e-learning marketplace connecting instructors and learners across skills and disciplines."
+    },
+    {
+      "name": "Khude Coder",
+      "summary": "Structured digital learning platform introducing young learners to programming and computational thinking."
+    },
+    {
+      "name": "Digital School",
+      "summary": "Web-based school management and online education portal streamlining classroom and administrative workflows."
+    },
+    {
+      "name": "My School Bag",
+      "summary": "Student and parent-focused digital learning companion simplifying daily academic organization."
+    }
+  ],
+  "technologies": ["Ruby on Rails", "React", "Next.js", "Node.js", "PHP / Laravel", "Flutter", "Android / Kotlin", "AWS / Cloud CDN"],
+  "faqs": [
+    {
+      "question": "Can you build a multi-instructor marketplace with automated revenue splits?",
+      "answer": "Yes. We build complete instructor dashboards, coupon engines, payment gateway integrations, and automated payout reporting tailored to your business model."
+    },
+    {
+      "question": "Can our learning platform work on both web and mobile apps?",
+      "answer": "Yes. We design a shared API backend so student progress, enrollments, and quizzes stay synced seamlessly across web, iOS, and Android."
+    }
+  ],
+  "cta": {
+    "title": "Building an e-learning platform or EdTech product?",
+    "description": "Tell us about your learners and curriculum — we'll help you design a scalable, engaging platform.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=EdTech%20Project%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "Explore all industries",
+      "href": "/industries"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "welcome-to-australia",
+  "client": "Welcome to Australia",
+  "sector": "Government & Security",
+  "category": "Web",
+  "badge": "Community platform",
+  "title": "Migration, settlement & community engagement web platform",
+  "headline": "A nationwide community platform fostering inclusion, events, and newcomer support across Australia.",
+  "summary": "Web platform supporting Welcome to Australia's nationwide community programs, local events, storytelling, and newcomer engagement initiatives.",
+  "overview": "Welcome to Australia connects volunteers, community leaders, and newcomers across Australia. Syftet built and supported their web presence to make event discovery, volunteer participation, and community resources clear and accessible nationwide.",
+  "image": "/work/welcome-australia.jpg",
+  "imageAlt": "Welcome to Australia community web platform",
+  "outcomeTag": "National community platform",
+  "featured": false,
+  "seo": {
+    "title": "Welcome to Australia Case Study — Community Web Platform | Syftet",
+    "description": "How Syftet Limited engineered the web platform for Welcome to Australia, supporting community events, newcomer programs, and volunteer engagement."
+  },
+  "metadata": [
+    { "label": "Client", "value": "Welcome to Australia" },
+    { "label": "Sector", "value": "Migration & Community" },
+    { "label": "Category", "value": "Web" },
+    { "label": "Scope", "value": "Web Development, CMS & Community Engagement" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Coordinating grassroots community events, volunteer sign-ups, and newcomer stories across multiple Australian states required a reliable, easy-to-manage web platform that non-technical coordinators could update quickly.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet engineered a clean, responsive web platform with structured event management, accessible storytelling pages, and streamlined volunteer engagement forms.",
+  "keyFeatures": [
+    { "title": "Community events & registration", "body": "Easy publishing and discovery of local welcome walks, gatherings, and regional initiatives." },
+    { "title": "Volunteer & partner onboarding", "body": "Clear sign-up workflows connecting supporters with local chapters." },
+    { "title": "Accessible editorial publishing", "body": "Structured stories, campaigns, and resources optimised for search and sharing." },
+    { "title": "Mobile-ready performance", "body": "Fast, readable pages serving visitors across phones, tablets, and desktops." }
+  ],
+  "outcomes": [
+    { "label": "National reach", "value": "Unified web hub supporting community chapters across Australia" },
+    { "label": "Editorial ease", "value": "Streamlined publishing for non-technical program coordinators" },
+    { "label": "Accessibility", "value": "Clear, inclusive UX built for diverse public audiences" }
+  ],
+  "technologies": ["Ruby on Rails", "React", "JavaScript", "PostgreSQL", "Responsive Web UI"],
+  "cta": {
+    "title": "Building a community or public-engagement web platform?",
+    "description": "Tell us about your organisation's goals — we'll help you build an accessible, maintainable web hub.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=Community%20Platform%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

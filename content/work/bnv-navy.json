@@ -1,0 +1,47 @@
+{
+  "slug": "bnv-navy",
+  "client": "BNV NAVY",
+  "sector": "Government & Security",
+  "category": "Web",
+  "badge": "Public sector",
+  "title": "Bangladesh Navy Veterans institutional web portal",
+  "headline": "A secure digital portal connecting Bangladesh Navy Veterans with member services and records.",
+  "summary": "Institutional web platform built for Bangladesh Navy Veterans (BNV) to manage member directories, welfare communications, and organisational workflows.",
+  "overview": "Syftet engineered a dependable, role-governed institutional web portal for Bangladesh Navy Veterans (BNV NAVY), enabling streamlined member record management, official announcements, event coordination, and secure administrative operations.",
+  "image": "/work/bnv-navy.jpg",
+  "imageAlt": "BNV Navy institutional digital portal visualization",
+  "outcomeTag": "Institutional member portal",
+  "featured": false,
+  "seo": {
+    "title": "BNV NAVY Case Study — Institutional Web Portal | Syftet",
+    "description": "How Syftet Limited built a secure institutional web portal and member services platform for Bangladesh Navy Veterans (BNV NAVY)."
+  },
+  "metadata": [
+    { "label": "Client", "value": "Bangladesh Navy Veterans (BNV NAVY)" },
+    { "label": "Sector", "value": "Government & Security" },
+    { "label": "Category", "value": "Web" },
+    { "label": "Scope", "value": "Web Application Development, Security & Records Digitisation" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Managing a large institutional veteran community across paper registries and manual notices made member verification, event coordination, and timely welfare communication slow and error-prone.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "We delivered a structured, access-controlled web portal featuring verified member directories, administrative approval workflows, and clean publishing tools tailored to institutional governance standards.",
+  "keyFeatures": [
+    { "title": "Verified member registry", "body": "Structured digital records with role-based search, profile updates, and administrative verification." },
+    { "title": "Notices, events & community updates", "body": "Centralised publishing for official announcements, gatherings, and welfare programs." },
+    { "title": "Granular administrative controls", "body": "Tiered permissions and audit trails protecting sensitive organisational data." },
+    { "title": "Accessible responsive design", "body": "Clear, readable layouts designed for comfortable use across desktop and mobile devices." }
+  ],
+  "outcomes": [
+    { "label": "Digitised records", "value": "Replaced manual member tracking with a structured central database" },
+    { "label": "Security", "value": "Role-governed access and reliable institutional data handling" },
+    { "label": "Community reach", "value": "Faster communication across veteran members and leadership" }
+  ],
+  "technologies": ["Ruby on Rails", ".NET", "PostgreSQL", "Responsive Web UI", "Role-Based Access Control"],
+  "cta": {
+    "title": "Modernising an institutional or public-sector portal?",
+    "description": "Talk with our engineers under NDA about security, hosting, and records digitisation.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=Public%20Sector%20Portal%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

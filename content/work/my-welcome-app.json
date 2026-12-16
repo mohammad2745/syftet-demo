@@ -1,0 +1,47 @@
+{
+  "slug": "my-welcome-app",
+  "client": "My Welcome App",
+  "sector": "Entertainment & Media",
+  "category": "Apps & iOS",
+  "badge": "Mobile app",
+  "title": "Newcomer settlement & community companion app",
+  "headline": "A welcoming mobile companion guiding newcomers through local services and community life.",
+  "summary": "Cross-platform mobile application helping newcomers and travellers discover essential local guides, community connections, and practical settlement resources.",
+  "overview": "My Welcome App was engineered to make arriving in a new city or country less overwhelming — bringing curated local information, practical checklists, and community resources together in a friendly mobile experience.",
+  "image": "/work/welcome-australia.jpg",
+  "imageAlt": "My Welcome App mobile companion showcase",
+  "outcomeTag": "iOS & Android companion app",
+  "featured": false,
+  "seo": {
+    "title": "My Welcome App Case Study — Mobile Community App | Syftet",
+    "description": "How Syftet Limited developed My Welcome App, a cross-platform mobile companion helping newcomers navigate local services and community resources."
+  },
+  "metadata": [
+    { "label": "Client", "value": "My Welcome App" },
+    { "label": "Sector", "value": "Migration & Community" },
+    { "label": "Category", "value": "Apps & iOS" },
+    { "label": "Scope", "value": "Mobile App Development, UI/UX & Backend APIs" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Newcomers often face fragmented government websites, unfamiliar local terminology, and scattered community resources right when they need clear, mobile-accessible guidance most.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Syftet built a clean, approachable iOS and Android application backed by a flexible content API so local guides, service directories, and community updates stay current and easy to browse on the go.",
+  "keyFeatures": [
+    { "title": "Curated local settlement guides", "body": "Step-by-step mobile checklists covering essentials, services, and community orientation." },
+    { "title": "Location-aware resource directory", "body": "Quick filtering to find nearby support services, events, and community hubs." },
+    { "title": "Friendly mobile-first UX", "body": "Clear typography, intuitive navigation, and fast load times on mobile networks." },
+    { "title": "Centralised content management", "body": "Simple admin backend enabling teams to publish updates without app store delays." }
+  ],
+  "outcomes": [
+    { "label": "Mobile reach", "value": "Accessible settlement guidance across both iOS and Android devices" },
+    { "label": "Simplicity", "value": "Clear, stress-free onboarding designed for diverse audiences" },
+    { "label": "Maintainability", "value": "API-driven content updates keep local resources accurate" }
+  ],
+  "technologies": ["Flutter", "Android", "iOS", "Ruby on Rails", "REST APIs"],
+  "cta": {
+    "title": "Building a community or consumer mobile app?",
+    "description": "Share your concept — we'll help you design and ship a dependable iOS and Android product.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=Mobile%20App%20Case%20Study%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

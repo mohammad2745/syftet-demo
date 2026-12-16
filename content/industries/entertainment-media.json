@@ -1,0 +1,100 @@
+{
+  "slug": "entertainment-media",
+  "icon": "Headphones",
+  "name": "Entertainment & Media",
+  "eyebrow": "Industry · Entertainment & Media",
+  "headline": "High-engagement creator platforms, ticketing apps, and consumer media products.",
+  "description": "Consumer media and entertainment products live or die by speed, polish, and daily reliability. Syftet builds artist platforms, audio/content apps, and travel/event ticketing experiences loved by global audiences.",
+  "image": "/industries/entertainment-media.jpg",
+  "imageAlt": "Entertainment and Media digital platform visualization",
+  "seo": {
+    "title": "Entertainment & Media Software Development | Syftet",
+    "description": "Creator platforms, artist EPK tools, ticketing systems, and consumer mobile apps built by Syftet Limited for PianoMe, Daily Islam, and Trip Ticket."
+  },
+  "highlights": [
+    { "label": "Delivered for", "value": "PianoMe, EPK Solution, Trip Ticket & Daily Islam" },
+    { "label": "Focus", "value": "Fast media streaming, smooth UX & mobile-first polish" },
+    { "label": "Reach", "value": "Consumer web & mobile platforms serving global audiences" }
+  ],
+  "challengesTitle": "Media & consumer product challenges we solve",
+  "challengesDescription": "Audience-facing apps face sudden viral spikes, rich audio/video payloads, and high expectations for effortless UX.",
+  "challenges": [
+    {
+      "title": "Rich media performance across devices",
+      "body": "Delivering audio, high-res visuals, and press kits smoothly across desktop browsers and mobile networks."
+    },
+    {
+      "title": "Creator self-service & publishing tools",
+      "body": "Empowering artists and content teams to publish releases, update profiles, and share media without technical friction."
+    },
+    {
+      "title": "Daily habit & audience retention",
+      "body": "Designing clean mobile experiences with fast launch times, offline caching, and timely notifications."
+    },
+    {
+      "title": "Reliable ticketing & booking peaks",
+      "body": "Handling high-concurrency seat/ticket selections and instant payment confirmations without overselling."
+    }
+  ],
+  "solutionsTitle": "What we build for Entertainment & Media",
+  "solutions": [
+    {
+      "title": "Music & artist EPK platforms",
+      "body": "Digital press kits, release showcases, and creator hubs (like PianoMe and EPK Solution) built for musicians and labels."
+    },
+    {
+      "title": "High-engagement content & lifestyle apps",
+      "body": "Daily-use consumer platforms (like Daily Islam) with structured content libraries, audio playback, and mobile companions."
+    },
+    {
+      "title": "Event & travel ticketing platforms",
+      "body": "End-to-end discovery, reservation, payment, and digital ticket delivery systems (like Trip Ticket)."
+    },
+    {
+      "title": "Community & interactive media portals",
+      "body": "User profiles, sharing workflows, and real-time feeds engineered to scale smoothly as audiences grow."
+    }
+  ],
+  "deliveredTitle": "Delivered projects & clients",
+  "delivered": [
+    {
+      "name": "PianoMe & EPK Solution",
+      "summary": "Music and electronic press kit (EPK) platforms helping artists showcase new releases and connect with media and fans."
+    },
+    {
+      "name": "Daily Islam",
+      "summary": "High-engagement digital content and lifestyle platform serving daily users with fast, dependable web and mobile access."
+    },
+    {
+      "name": "Trip Ticket",
+      "summary": "Consumer booking and ticketing platform streamlining search, reservations, and digital confirmations."
+    },
+    {
+      "name": "inWe & My Welcome App",
+      "summary": "Community and consumer mobile applications focused on intuitive onboarding and everyday utility."
+    }
+  ],
+  "technologies": ["Ruby on Rails", "React", "Next.js", "Flutter", "React Native", "Android / Kotlin", "Node.js", "Cloud Media CDN"],
+  "faqs": [
+    {
+      "question": "Can you design both the consumer UX and the full-stack engineering?",
+      "answer": "Yes. Our UI/UX designers and web/mobile engineers work together so brand polish, micro-interactions, and media performance are built in from sprint one."
+    },
+    {
+      "question": "How do you ensure consumer apps stay fast during traffic spikes?",
+      "answer": "We pair CDN-backed media delivery, intelligent caching, and cloud auto-scaling with load testing before major launches."
+    }
+  ],
+  "cta": {
+    "title": "Building a consumer media, music, or ticketing product?",
+    "description": "Share your product vision — we'll help you bring a fast, polished experience to web and mobile.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Entertainment%20%26%20Media%20Project%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "Explore all industries",
+      "href": "/industries"
+    }
+  }
+}

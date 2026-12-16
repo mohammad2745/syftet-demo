@@ -1,0 +1,47 @@
+{
+  "slug": "silvrback",
+  "client": "Silvrback",
+  "sector": "SaaS & Enterprise",
+  "category": "Web",
+  "badge": "Publishing SaaS",
+  "title": "Distraction-free blogging & digital publishing SaaS",
+  "headline": "A minimalist publishing platform engineered for writers who value speed and craft.",
+  "summary": "Subscription SaaS blogging platform built with Ruby on Rails for clean Markdown writing, custom domains, and ultra-fast reader experiences.",
+  "overview": "Silvrback is a dedicated publishing SaaS platform designed for thoughtful writers and independent bloggers. Syftet contributed full-stack Ruby on Rails engineering to keep the writing, publishing, and subscription experience fast, dependable, and clutter-free.",
+  "image": "/work/silvrback.jpg",
+  "imageAlt": "Silvrback distraction-free publishing SaaS showcase",
+  "outcomeTag": "Subscription publishing SaaS",
+  "featured": false,
+  "seo": {
+    "title": "Silvrback Case Study — Publishing SaaS Platform | Syftet",
+    "description": "How Syftet Limited engineered Silvrback, a distraction-free Ruby on Rails blogging and digital publishing SaaS platform."
+  },
+  "metadata": [
+    { "label": "Client", "value": "Silvrback" },
+    { "label": "Sector", "value": "SaaS & Enterprise" },
+    { "label": "Category", "value": "Web" },
+    { "label": "Scope", "value": "Ruby on Rails SaaS Engineering, UX & Maintenance" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Writers tired of bloated CMS plugins wanted a calm, fast publishing platform with Markdown support, custom domains, clean typography, and reliable subscription billing — without technical maintenance.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "Leveraging Syftet's flagship Ruby on Rails expertise, we built and evolved clean multi-tenant publishing workflows, custom domain routing, SEO-optimised article rendering, and dependable subscription management.",
+  "keyFeatures": [
+    { "title": "Distraction-free Markdown editor", "body": "Live preview, autosave drafts, and clean media embeds tailored for long-form writing." },
+    { "title": "Custom domains & SSL routing", "body": "Multi-tenant domain mapping allowing every author to publish under their own brand." },
+    { "title": "Fast, SEO-friendly reader pages", "body": "Lightweight HTML, RSS feeds, and crisp typography built for effortless reading." },
+    { "title": "Subscription billing & analytics", "body": "Automated recurring plans and clean readership insights for independent publishers." }
+  ],
+  "outcomes": [
+    { "label": "Simplicity", "value": "Focused writing and reading experience free of CMS bloat" },
+    { "label": "Reliability", "value": "Stable multi-tenant Rails architecture serving independent blogs" },
+    { "label": "Speed", "value": "Lightweight page rendering optimised for search and readability" }
+  ],
+  "technologies": ["Ruby on Rails", "Ruby", "PostgreSQL", "JavaScript", "Stripe", "Multi-Tenant Routing"],
+  "cta": {
+    "title": "Building or scaling a Ruby on Rails SaaS product?",
+    "description": "Partner with our Rails engineers to accelerate features, modernise architecture, or maintain production.",
+    "primaryCta": { "label": "Book a free consultation", "href": "mailto:info@syftet.com?subject=SaaS%20Engineering%20Inquiry" },
+    "secondaryCta": { "label": "View all work", "href": "/work" }
+  }
+}

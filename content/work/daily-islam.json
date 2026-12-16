@@ -1,0 +1,66 @@
+{
+  "slug": "daily-islam",
+  "client": "Daily Islam",
+  "sector": "Entertainment & Media",
+  "category": "Apps & iOS",
+  "badge": "Consumer app",
+  "title": "High-engagement daily lifestyle & knowledge platform",
+  "headline": "A fast, dependable digital companion built for daily engagement across web and mobile.",
+  "summary": "A daily-use content and lifestyle platform delivering structured knowledge, audio, and timely utilities with reliable cross-device performance.",
+  "overview": "Daily Islam serves a large community of everyday users looking for accurate, accessible Islamic content, daily schedules, and curated audio/reading experiences. Syftet engineered the platform with a focus on calm typography, rapid load times, offline friendliness, and long-term reliability.",
+  "image": "/work/daily-islam.jpg",
+  "imageAlt": "Daily Islam mobile and web digital lifestyle platform",
+  "outcomeTag": "High-engagement consumer app",
+  "liveUrl": "https://bit.ly/40Pnf51",
+  "featured": false,
+  "seo": {
+    "title": "Daily Islam Case Study — Consumer Digital Platform | Syftet",
+    "description": "How Syftet Limited engineered Daily Islam, a high-engagement consumer web and mobile lifestyle platform designed for speed and daily reliability."
+  },
+  "metadata": [
+    { "label": "Client", "value": "Daily Islam" },
+    { "label": "Sector", "value": "Consumer & Lifestyle Platform" },
+    { "label": "Scope", "value": "Mobile & Web Engineering, Content Architecture & Performance" },
+    { "label": "Focus", "value": "Daily habit UX, fast loading & dependable content delivery" }
+  ],
+  "challengeTitle": "The challenge",
+  "challenge": "Daily-habit consumer apps face strict user expectations: content must open instantaneously even on variable mobile connections, schedules and notifications must stay accurate across locations, and structured content libraries must remain effortless to read and navigate.",
+  "solutionTitle": "Our engineering approach",
+  "solution": "We designed a lightweight API and mobile-first content architecture with intelligent local caching, clean content taxonomies, and smooth audio/reading views so users get a calm, reliable experience every day.",
+  "keyFeatures": [
+    {
+      "title": "Structured reading & audio library",
+      "body": "Fast search, clear categorisation, bookmarking, and smooth audio playback across mobile and web."
+    },
+    {
+      "title": "Offline-friendly caching",
+      "body": "Local data persistence ensuring core content and daily utilities stay responsive even on low-bandwidth networks."
+    },
+    {
+      "title": "Timely reminders & personalisation",
+      "body": "Configurable alerts and location-aware utilities tailored to each user's daily routine."
+    },
+    {
+      "title": "Editorial CMS & scalable backend",
+      "body": "Simple publishing workflows allowing content teams to review, schedule, and update entries safely."
+    }
+  ],
+  "outcomes": [
+    { "label": "Daily reliability", "value": "Fast, dependable performance across diverse mobile devices and networks" },
+    { "label": "Editorial agility", "value": "Clean content management supporting ongoing library expansion" },
+    { "label": "User retention", "value": "Calm, intuitive UX built around everyday reading and listening habits" }
+  ],
+  "technologies": ["Flutter", "Android", "Kotlin", "Ruby on Rails", "REST APIs", "Cloud CDN"],
+  "cta": {
+    "title": "Building a daily-use consumer mobile or web app?",
+    "description": "Share your audience and product goals — our mobile and web engineers will help you ship with polish.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Consumer%20App%20Case%20Study%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "View all work",
+      "href": "/work"
+    }
+  }
+}
