@@ -2,6 +2,7 @@ export type IconName =
   | 'Bot'
   | 'Building2'
   | 'Code2'
+  | 'Cpu'
   | 'Database'
   | 'FileSearch'
   | 'Globe'
@@ -261,4 +262,73 @@ export interface HomeContent {
   testimonials: TestimonialsContent
   process: ProcessContent
   finalCta: FinalCtaContent
+}
+
+export interface ServiceDetailContent {
+  slug: string
+  category: string
+  icon: IconName
+  title: string
+  shortTitle: string
+  outcome: string
+  eyebrow: string
+  headline: string
+  description: string
+  seo: {
+    title: string
+    description: string
+  }
+  highlights: {
+    label: string
+    value: string
+  }[]
+  capabilitiesTitle: string
+  capabilitiesDescription: string
+  capabilities: {
+    title: string
+    body: string
+  }[]
+  processTitle: string
+  process: {
+    title: string
+    body: string
+  }[]
+  technologies: string[]
+  useCasesTitle: string
+  useCases: {
+    title: string
+    body: string
+  }[]
+  faqs: {
+    question: string
+    answer: string
+  }[]
+  cta: {
+    title: string
+    description: string
+    primaryCta: LinkItem
+    secondaryCta: LinkItem
+  }
+}
+
+export interface ServicesOverviewContent {
+  seo: {
+    title: string
+    description: string
+  }
+  eyebrow: string
+  headline: string
+  description: string
+  categories: {
+    id: string
+    title: string
+    description: string
+    slugs: string[]
+  }[]
+  cta: {
+    title: string
+    description: string
+    primaryCta: LinkItem
+    secondaryCta: LinkItem
+  }
 }

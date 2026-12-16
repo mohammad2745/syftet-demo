@@ -8,26 +8,20 @@ import { Services } from '@/components/home/services'
 import { TechStack } from '@/components/home/tech-stack'
 import { Testimonials } from '@/components/home/testimonials'
 import { WhySyftet } from '@/components/home/why-syftet'
-import { Footer } from '@/components/site/footer'
-import { Header } from '@/components/site/header'
 
 export default function HomePage() {
   return (
-    <>
-      <Header />
-      <main>
-        <Hero />
-        <Services />
-        <Portfolio />
-        <Industries />
-        <AiLab />
-        <WhySyftet />
-        <TechStack />
-        <Testimonials />
-        <Process />
-        <FinalCta />
-      </main>
-      <Footer />
-    </>
+    <main>
+      <Hero />
+      <Services />
+      <Portfolio />
+      <Industries />
+      <AiLab />
+      <WhySyftet />
+      <TechStack />
+      <Testimonials />
+      <Process />
+      <FinalCta />
+    </main>
   )
 }

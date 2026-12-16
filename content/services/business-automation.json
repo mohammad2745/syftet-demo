@@ -1,0 +1,85 @@
+{
+  "slug": "business-automation",
+  "category": "Design & scale",
+  "icon": "Workflow",
+  "title": "Business Automation Solutions",
+  "shortTitle": "Business automation",
+  "outcome": "Eliminate repetitive manual work",
+  "eyebrow": "Design & scale",
+  "headline": "Intelligent workflow automation that connects teams, approvals, and enterprise data.",
+  "description": "Syftet designs business automation systems that replace manual data entry, disconnected spreadsheets, and slow email approvals with fast, auditable digital workflows.",
+  "seo": {
+    "title": "Business Automation Solutions | Syftet",
+    "description": "Workflow automation, approval routing, ERP/CRM integration, and operational software by Syftet Limited."
+  },
+  "highlights": [
+    { "label": "Goal", "value": "Cut manual bottlenecks & human data-entry errors" },
+    { "label": "Scope", "value": "Approvals, onboarding, billing, reporting & sync" },
+    { "label": "Visibility", "value": "Audit trails, SLA alerts & live operational dashboards" }
+  ],
+  "capabilitiesTitle": "Automation capabilities",
+  "capabilitiesDescription": "Streamline cross-departmental processes while keeping human oversight where business judgement matters.",
+  "capabilities": [
+    {
+      "title": "Approval & onboarding workflows",
+      "body": "Automate employee onboarding, procurement approvals, leave requests, and compliance sign-offs with clear SLAs."
+    },
+    {
+      "title": "System-to-system data sync",
+      "body": "Eliminate double entry by syncing records automatically between CRM, ERP, HR, billing, and customer portals."
+    },
+    {
+      "title": "Automated reporting & notifications",
+      "body": "Scheduled financial summaries, inventory alerts, and exception notifications delivered to the right stakeholders."
+    },
+    {
+      "title": "AI-assisted document & ticket routing",
+      "body": "Combine deterministic rules with practical AI to extract form fields, classify requests, and route tasks automatically."
+    }
+  ],
+  "processTitle": "How we automate operations",
+  "process": [
+    { "title": "Bottleneck discovery", "body": "Shadow key workflows to quantify manual hours, error rates, and handoff delays." },
+    { "title": "Workflow & rule design", "body": "Define triggers, approval hierarchies, exception paths, and security permissions." },
+    { "title": "Integration & build", "body": "Implement connectors, background job pipelines, and intuitive staff dashboards." },
+    { "title": "Rollout & measurement", "body": "Train teams, monitor throughput gains, and expand automation to adjacent processes." }
+  ],
+  "technologies": ["Ruby on Rails", "Node.js", ".NET", "REST & Webhook APIs", "Background Queues", "Python", "AI / LLM Pipelines"],
+  "useCasesTitle": "High-impact automation use cases",
+  "useCases": [
+    {
+      "title": "HR & workforce operations",
+      "body": "End-to-end recruitment, attendance, and employee lifecycle automation inspired by our Bequent HRM platform."
+    },
+    {
+      "title": "Contract & vendor management",
+      "body": "Automated milestone tracking, renewal alerts, and supplier document collection."
+    },
+    {
+      "title": "Finance, invoicing & reconciliation",
+      "body": "Automated invoice generation, payment matching, and scheduled executive reporting."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do we have to replace our existing CRM or ERP to automate workflows?",
+      "answer": "No. In most engagements we integrate directly with your existing tools via APIs or middleware so you keep your system of record while removing manual gaps."
+    },
+    {
+      "question": "How quickly can we see ROI from business automation?",
+      "answer": "We start with one high-friction workflow that can go live in weeks, measure time saved, and then expand systematically."
+    }
+  ],
+  "cta": {
+    "title": "Ready to remove manual bottlenecks from your operations?",
+    "description": "Share the workflow slowing your team down — we'll map out a practical automation plan.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Business%20Automation%20Consultation"
+    },
+    "secondaryCta": {
+      "label": "See all services",
+      "href": "/services"
+    }
+  }
+}

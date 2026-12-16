@@ -1,0 +1,85 @@
+{
+  "slug": "web-development",
+  "category": "Core development",
+  "icon": "Globe",
+  "title": "Web Application Development",
+  "shortTitle": "Web development",
+  "outcome": "Win and serve customers online",
+  "eyebrow": "Core development",
+  "headline": "Fast, scalable, SEO-friendly web applications built to grow with your business.",
+  "description": "With 10+ years of experience and 150+ completed projects, Syftet engineers responsive web platforms, customer portals, and SaaS applications tailored to your performance and conversion goals.",
+  "seo": {
+    "title": "Web Application Development | Syftet",
+    "description": "Responsive, SEO-friendly web applications and scalable platforms engineered with Ruby on Rails, React, Node.js, .NET, and Laravel."
+  },
+  "highlights": [
+    { "label": "Experience", "value": "10+ years & 150+ web platforms delivered" },
+    { "label": "Core strength", "value": "Ruby on Rails, React, Node.js, .NET & Laravel" },
+    { "label": "Standards", "value": "Responsive, accessible, SEO-ready & secure" }
+  ],
+  "capabilitiesTitle": "Web engineering capabilities",
+  "capabilitiesDescription": "We pair clean front-end craft with resilient back-end architecture so your web presence performs under real traffic.",
+  "capabilities": [
+    {
+      "title": "Full-stack web applications",
+      "body": "Interactive SaaS products, marketplaces, and customer portals engineered for speed, reliability, and intuitive usability."
+    },
+    {
+      "title": "API & microservices architecture",
+      "body": "Well-documented REST and GraphQL backends built to power web, mobile, and partner integrations simultaneously."
+    },
+    {
+      "title": "Content & learning platforms",
+      "body": "High-engagement EdTech marketplaces, media publishing hubs, and community portals with fast search and media delivery."
+    },
+    {
+      "title": "Performance & SEO engineering",
+      "body": "Server-side rendering, Core Web Vitals optimization, structured metadata, and clean semantic markup out of the box."
+    }
+  ],
+  "processTitle": "How we build web platforms",
+  "process": [
+    { "title": "Product & UX blueprint", "body": "Information architecture, responsive wireframes, and technical stack selection." },
+    { "title": "Iterative full-stack sprints", "body": "Parallel front-end and API development reviewed continuously in staging environments." },
+    { "title": "Cross-browser & load QA", "body": "Accessibility checks, responsive device testing, security audits, and performance profiling." },
+    { "title": "Zero-downtime deployment", "body": "Automated CI/CD pipelines, monitoring alerts, and ongoing feature evolution." }
+  ],
+  "technologies": ["Ruby on Rails", "React", "Angular", "Next.js", "Node.js", "PHP", "Laravel", "ASP.NET", "JavaScript", "Bootstrap"],
+  "useCasesTitle": "Proven web deliveries",
+  "useCases": [
+    {
+      "title": "EdTech & course platforms",
+      "body": "Scalable e-learning marketplaces (such as Instructory and Digital School) handling video, enrollments, and payments."
+    },
+    {
+      "title": "Creator & media platforms",
+      "body": "Consumer web products (like PianoMe) designed for fast onboarding, rich media, and global audiences."
+    },
+    {
+      "title": "Enterprise portals & intranets",
+      "body": "Role-based web applications connecting internal teams, partners, and customers securely."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which web frameworks does Syftet specialise in?",
+      "answer": "Our teams have deep production expertise in Ruby on Rails, React, Angular, Node.js, Laravel/PHP, and ASP.NET — we recommend the best fit for your team and long-term maintenance."
+    },
+    {
+      "question": "Will my web application be mobile-friendly and SEO-optimised?",
+      "answer": "Yes. Every web project is built responsive-first with semantic HTML, fast page load times, clean URLs, and technical SEO best practices."
+    }
+  ],
+  "cta": {
+    "title": "Ready to launch or upgrade your web platform?",
+    "description": "Share your goals and timeline — our web engineering leads will map out the right technical approach.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Web%20Development%20Consultation"
+    },
+    "secondaryCta": {
+      "label": "See all services",
+      "href": "/services"
+    }
+  }
+}

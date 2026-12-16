@@ -1,0 +1,85 @@
+{
+  "slug": "testing-and-qa",
+  "category": "Advanced tech & support",
+  "icon": "ShieldCheck",
+  "title": "Testing & Quality Assurance (QA)",
+  "shortTitle": "Testing & QA",
+  "outcome": "Release with confidence every sprint",
+  "eyebrow": "Advanced tech & support",
+  "headline": "Dedicated quality engineering that protects your product's reliability, speed, and reputation.",
+  "description": "Syftet's Software Quality Assurance (SQA) specialists validate functionality, usability, performance, and cross-platform stability — catching defects early so every release ships cleanly.",
+  "seo": {
+    "title": "Testing & Quality Assurance (QA) | Syftet",
+    "description": "Manual and automated software testing, performance QA, security checks, and continuous quality engineering by Syftet Limited."
+  },
+  "highlights": [
+    { "label": "Coverage", "value": "Functional, regression, API, mobile & performance QA" },
+    { "label": "Automation", "value": "CI-integrated end-to-end & API test suites" },
+    { "label": "Result", "value": "Fewer production bugs & faster, safer releases" }
+  ],
+  "capabilitiesTitle": "QA & testing capabilities",
+  "capabilitiesDescription": "Quality is built into every sprint — or provided as an independent QA partner for your internal engineering team.",
+  "capabilities": [
+    {
+      "title": "Manual & exploratory testing",
+      "body": "Structured test plans, edge-case exploration, and cross-browser / real-device verification for web and mobile apps."
+    },
+    {
+      "title": "Test automation & CI integration",
+      "body": "Maintainable automated regression and API test suites that run on every pull request and release."
+    },
+    {
+      "title": "Performance & load testing",
+      "body": "Simulate peak user traffic to uncover slow endpoints, database locks, and scaling limits before launch."
+    },
+    {
+      "title": "Security & acceptance validation",
+      "body": "Authentication, role-permission, input-validation, and UAT sign-off checks aligned with enterprise standards."
+    }
+  ],
+  "processTitle": "How our QA workflow operates",
+  "process": [
+    { "title": "Test strategy & risk mapping", "body": "Identify critical user journeys, compliance risks, and supported device/browser matrices." },
+    { "title": "Test case & automation setup", "body": "Author clear test suites and wire automated checks into your CI/CD pipeline." },
+    { "title": "Continuous sprint verification", "body": "Test features as they're built, log reproducible bug reports, and verify fixes immediately." },
+    { "title": "Release sign-off & metrics", "body": "Deliver transparent QA reports, defect trends, and go/no-go readiness summaries." }
+  ],
+  "technologies": ["Playwright", "Cypress", "Selenium", "Postman / API Testing", "JMeter / k6", "CI/CD Pipelines"],
+  "useCasesTitle": "When teams bring in Syftet QA",
+  "useCases": [
+    {
+      "title": "Pre-launch readiness audits",
+      "body": "Thoroughly verify a new web or mobile product across devices before public release."
+    },
+    {
+      "title": "Dedicated SQA for fast-moving teams",
+      "body": "Embed experienced QA engineers alongside your developers so releases accelerate without sacrificing stability."
+    },
+    {
+      "title": "Regression automation for growing apps",
+      "body": "Eliminate repetitive manual smoke-testing before every deployment."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we hire Syftet purely for QA on software built by our internal team?",
+      "answer": "Yes. Our SQA engineers regularly embed with client teams to build test plans, run release verification, and establish automated regression suites."
+    },
+    {
+      "question": "Do you test on real mobile devices as well as emulators?",
+      "answer": "Yes. We validate critical flows across real iOS and Android devices as well as major desktop browsers."
+    }
+  ],
+  "cta": {
+    "title": "Want fewer bugs and faster, more confident releases?",
+    "description": "Tell us about your release cadence and tech stack — our SQA leads will outline a tailored testing plan.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=QA%20%26%20Testing%20Consultation"
+    },
+    "secondaryCta": {
+      "label": "See all services",
+      "href": "/services"
+    }
+  }
+}

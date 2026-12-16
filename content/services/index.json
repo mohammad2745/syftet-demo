@@ -1,0 +1,56 @@
+{
+  "seo": {
+    "title": "Services | Syftet Limited",
+    "description": "Explore Syftet's full-cycle software engineering services: custom software, web, mobile, desktop, UI/UX design, e-commerce, automation, AI/ML, IoT, QA, and 24/7 support."
+  },
+  "eyebrow": "Services",
+  "headline": "End-to-end software engineering, built around your business outcomes.",
+  "description": "From custom enterprise platforms and consumer mobile apps to practical AI, IoT, and 24/7 maintenance — Syftet delivers the full software lifecycle with one accountable team.",
+  "categories": [
+    {
+      "id": "core-development",
+      "title": "Core development",
+      "description": "Purpose-built software engineered for reliability, security, and long-term maintainability across web, mobile, and desktop.",
+      "slugs": [
+        "custom-software-development",
+        "web-development",
+        "mobile-app-development",
+        "desktop-application-development"
+      ]
+    },
+    {
+      "id": "design-and-scale",
+      "title": "Design & scale",
+      "description": "Product design, digital commerce, data analysis, and workflow automation that turn complex operations into seamless experiences.",
+      "slugs": [
+        "ui-ux-design",
+        "ecommerce-solutions",
+        "business-automation",
+        "data-management-business-analysis"
+      ]
+    },
+    {
+      "id": "advanced-tech-support",
+      "title": "Advanced tech & support",
+      "description": "Applied AI, connected IoT architectures, rigorous QA engineering, and 24/7 post-launch support to keep systems evolving.",
+      "slugs": [
+        "ai-ml-solutions",
+        "iot-services",
+        "testing-and-qa",
+        "maintenance-and-support"
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Not sure which service fits your roadmap?",
+    "description": "Share your goals and technical constraints. Our engineers will help you scope the right architecture, team, and delivery plan.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Service%20Consultation%20Request"
+    },
+    "secondaryCta": {
+      "label": "Explore featured work",
+      "href": "/#work"
+    }
+  }
+}

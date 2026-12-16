@@ -1,0 +1,89 @@
+{
+  "slug": "custom-software-development",
+  "category": "Core development",
+  "icon": "Code2",
+  "title": "Custom Software Development",
+  "shortTitle": "Custom software",
+  "outcome": "Replace spreadsheets and workarounds",
+  "eyebrow": "Core development",
+  "headline": "Custom software engineered around how your organisation actually works.",
+  "description": "Syftet designs and builds tailor-made software from scratch or modernises existing systems to match your exact operational workflows, compliance requirements, and long-term growth plans.",
+  "seo": {
+    "title": "Custom Software Development | Syftet",
+    "description": "Tailor-made enterprise software, legacy system modernization, and scalable product engineering by Syftet Limited."
+  },
+  "highlights": [
+    { "label": "Engagement model", "value": "Dedicated teams or fixed-scope delivery" },
+    { "label": "Track record", "value": "10+ years delivering banking, SaaS & enterprise systems" },
+    { "label": "Ownership", "value": "Full IP ownership, clean architecture & documentation" }
+  ],
+  "capabilitiesTitle": "What we build",
+  "capabilitiesDescription": "From focused MVPs to mission-critical enterprise platforms, every system is engineered for maintainability and scale.",
+  "capabilities": [
+    {
+      "title": "Bespoke enterprise platforms",
+      "body": "Internal portals, contract management systems, and operational backbones tailored to complex multi-department workflows."
+    },
+    {
+      "title": "Legacy software modernization",
+      "body": "Re-architect aging monoliths, migrate databases, and upgrade interfaces without disrupting day-to-day business continuity."
+    },
+    {
+      "title": "Enterprise application integration (EAI)",
+      "body": "Connect ERP, CRM, payment gateways, and core banking or third-party APIs into a single reliable data flow."
+    },
+    {
+      "title": "MVP & SaaS product engineering",
+      "body": "Multi-tenant architectures, role-based access control, billing integrations, and analytics built ready for commercial scale."
+    }
+  ],
+  "processTitle": "How we deliver custom software",
+  "process": [
+    { "title": "Discovery & scoping", "body": "Map workflows, user roles, integrations, and success criteria under NDA before writing code." },
+    { "title": "Architecture & UX", "body": "Design domain models, API contracts, security boundaries, and clickable prototypes." },
+    { "title": "Agile sprint delivery", "body": "Ship tested, demonstrable software every sprint with shared boards and transparent progress." },
+    { "title": "QA, launch & handover", "body": "Automated testing, CI/CD deployment, staff onboarding, and optional 24/7 ongoing support." }
+  ],
+  "technologies": ["Ruby on Rails", "Node.js", ".NET", "C#", "Java", "PHP", "Laravel", "React", "Angular", "PostgreSQL"],
+  "useCasesTitle": "Where custom software delivers the highest ROI",
+  "useCases": [
+    {
+      "title": "Banking & financial workflows",
+      "body": "Secure internal portals, compliance tracking, and core system integrations built for regulated institutions."
+    },
+    {
+      "title": "Tender, contract & supplier operations",
+      "body": "End-to-end SaaS platforms (like TRACPro) that centralise milestones, financial tracking, and vendor reporting."
+    },
+    {
+      "title": "Multi-branch operations & HR",
+      "body": "Unified management systems replacing fragmented spreadsheets across inventory, HR, and finance teams."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you modernise or extend our existing software instead of rebuilding from scratch?",
+      "answer": "Yes. We frequently audit existing codebases, stabilise critical bottlenecks, and modernise modules incrementally so your team sees value without risky big-bang rewrites."
+    },
+    {
+      "question": "Who owns the source code and intellectual property?",
+      "answer": "You retain 100% ownership of all source code, architecture documentation, and assets produced during the engagement, protected by NDA from day one."
+    },
+    {
+      "question": "How do you estimate timeline and budget?",
+      "answer": "We begin with a focused discovery workshop to define scope, integrations, and milestones, then provide a transparent roadmap with either milestone-based or dedicated-team pricing."
+    }
+  ],
+  "cta": {
+    "title": "Planning a custom software project?",
+    "description": "Tell us what your current tools cannot handle. We'll respond with practical architecture advice and a realistic delivery plan.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Custom%20Software%20Consultation"
+    },
+    "secondaryCta": {
+      "label": "See all services",
+      "href": "/services"
+    }
+  }
+}

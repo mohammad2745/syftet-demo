@@ -1,0 +1,85 @@
+{
+  "slug": "data-management-business-analysis",
+  "category": "Design & scale",
+  "icon": "Database",
+  "title": "Data Management & Business Analysis",
+  "shortTitle": "Data & business analysis",
+  "outcome": "Turn raw operational data into clear decisions",
+  "eyebrow": "Design & scale",
+  "headline": "Structured data pipelines, governance, and business analysis that de-risk every decision.",
+  "description": "Syftet helps organisations collect, organise, secure, and analyse operational data — while pairing business analysts with stakeholders to translate complex requirements into clear product roadmaps.",
+  "seo": {
+    "title": "Data Management & Business Analysis | Syftet",
+    "description": "Data architecture, secure storage, reporting dashboards, and software business analysis services by Syftet Limited."
+  },
+  "highlights": [
+    { "label": "Data lifecycle", "value": "Collection, modelling, governance & security" },
+    { "label": "Business analysis", "value": "Requirements specs, gap analysis & roadmapping" },
+    { "label": "Visibility", "value": "Executive KPI dashboards & reliable reporting" }
+  ],
+  "capabilitiesTitle": "Data & analysis capabilities",
+  "capabilitiesDescription": "Clean data and unambiguous requirements are the foundation of every successful software investment.",
+  "capabilities": [
+    {
+      "title": "Business requirements & discovery analysis",
+      "body": "Stakeholder workshops, functional specifications, user stories, and feasibility assessments before development begins."
+    },
+    {
+      "title": "Database design & data migration",
+      "body": "Normalised schemas, legacy data cleansing, and zero-loss migrations across relational and cloud data stores."
+    },
+    {
+      "title": "Reporting & BI dashboards",
+      "body": "Role-based operational dashboards giving leadership real-time visibility into revenue, operations, and SLAs."
+    },
+    {
+      "title": "Data security & governance",
+      "body": "Access controls, encryption, backup policies, and audit logging aligned with enterprise compliance standards."
+    }
+  ],
+  "processTitle": "How we structure data & analysis",
+  "process": [
+    { "title": "Stakeholder & data audit", "body": "Inventory existing data sources, spreadsheets, pain points, and decision needs." },
+    { "title": "Modelling & specification", "body": "Define canonical data models, KPI definitions, and clear functional requirements." },
+    { "title": "Pipeline & dashboard build", "body": "Implement automated ETL/sync pipelines, validation rules, and clean reporting views." },
+    { "title": "Validation & adoption", "body": "Reconcile outputs against source systems and train business teams on self-service insights." }
+  ],
+  "technologies": ["PostgreSQL", "SQL Server", "MySQL", "Python", "ETL Pipelines", "REST APIs", "BI Dashboards"],
+  "useCasesTitle": "Where this service creates clarity",
+  "useCases": [
+    {
+      "title": "Pre-development project scoping",
+      "body": "Eliminate ambiguity and budget surprises by producing a complete technical and functional blueprint first."
+    },
+    {
+      "title": "Consolidating siloed reports",
+      "body": "Replace weekly manual spreadsheet merges with a single, accurate source of operational truth."
+    },
+    {
+      "title": "Legacy database migrations",
+      "body": "Cleanse, validate, and migrate years of historical records into modern cloud platforms safely."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we engage Syftet's business analysts before hiring a full development team?",
+      "answer": "Yes. A focused business analysis and specification engagement gives you a clear scope, architecture outline, and cost estimate you can act on confidently."
+    },
+    {
+      "question": "How do you ensure data accuracy during a migration?",
+      "answer": "We build repeatable migration scripts with automated row-count, schema, and checksum validations, running full dry-runs in staging before cutover."
+    }
+  ],
+  "cta": {
+    "title": "Need sharper requirements or cleaner operational data?",
+    "description": "Talk with our analysts and data engineers to bring structure to your next initiative.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Data%20%26%20Business%20Analysis%20Consultation"
+    },
+    "secondaryCta": {
+      "label": "See all services",
+      "href": "/services"
+    }
+  }
+}

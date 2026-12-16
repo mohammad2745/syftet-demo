@@ -1,0 +1,85 @@
+{
+  "slug": "desktop-application-development",
+  "category": "Core development",
+  "icon": "Monitor",
+  "title": "Desktop Application Development",
+  "shortTitle": "Desktop applications",
+  "outcome": "Keep critical work running offline",
+  "eyebrow": "Core development",
+  "headline": "Robust, secure, offline-capable desktop software for mission-critical environments.",
+  "description": "For operations that require local hardware access, strict network isolation, or uninterrupted offline performance, Syftet engineers dependable Windows and cross-platform desktop applications.",
+  "seo": {
+    "title": "Desktop Application Development | Syftet",
+    "description": "Secure, offline-capable Windows and enterprise desktop software built with .NET, C#, WPF, WinForms, Java, and C++ by Syftet Limited."
+  },
+  "highlights": [
+    { "label": "Microsoft stack", "value": ".NET, C#, WPF, WinForms, WCF & Web API" },
+    { "label": "Reliability", "value": "Offline-first workflows with secure cloud sync" },
+    { "label": "Integration", "value": "Printers, barcode scanners, POS & legacy middleware" }
+  ],
+  "capabilitiesTitle": "Desktop engineering capabilities",
+  "capabilitiesDescription": "Built for high-throughput workplaces where browser limitations and unstable internet cannot slow teams down.",
+  "capabilities": [
+    {
+      "title": "Windows & .NET enterprise apps",
+      "body": "Rich desktop interfaces built with C#, .NET, WPF, and WinForms tailored for finance, retail, and administrative operations."
+    },
+    {
+      "title": "Offline-first & sync architectures",
+      "body": "Local encrypted databases that keep staff productive offline and reconcile cleanly once connectivity resumes."
+    },
+    {
+      "title": "Hardware & peripheral integration",
+      "body": "Direct integration with receipt printers, barcode scanners, biometric devices, and industrial equipment."
+    },
+    {
+      "title": "Legacy desktop modernization",
+      "body": "Upgrade aging desktop tools with modern UI, stronger security, automated installers, and cloud API bridges."
+    }
+  ],
+  "processTitle": "How we deliver desktop software",
+  "process": [
+    { "title": "Environment & hardware audit", "body": "Verify OS targets, peripheral drivers, network security rules, and deployment policies." },
+    { "title": "Architecture & local data design", "body": "Plan offline storage, conflict resolution, role permissions, and middleware bridges." },
+    { "title": "Engineering & installer packaging", "body": "Build clean modules with signed installers and seamless auto-update mechanisms." },
+    { "title": "Field testing & support", "body": "Validate on real workstation hardware and provide long-term OS compatibility maintenance." }
+  ],
+  "technologies": [".NET", "C#", "WPF", "WinForms", "ASP.NET Web API", "Java", "C++", "SQL Server", "SQLite"],
+  "useCasesTitle": "Where desktop software excels",
+  "useCases": [
+    {
+      "title": "Point of Sale (POS) & retail counters",
+      "body": "Fast checkout, receipt printing, and local inventory sync that never stops when store Wi-Fi drops."
+    },
+    {
+      "title": "Banking & back-office terminals",
+      "body": "High-security internal workstations with strict access controls and legacy mainframe/core integrations."
+    },
+    {
+      "title": "Healthcare & lab operations",
+      "body": "Local workstation tools connecting diagnostic hardware with hospital management databases."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can our desktop app sync data with a cloud web portal or mobile app?",
+      "answer": "Yes. We commonly build hybrid architectures where the desktop app runs locally for speed and offline continuity while syncing securely to a central cloud API."
+    },
+    {
+      "question": "Can you maintain or upgrade an existing WinForms or WPF codebase?",
+      "answer": "Absolutely. Our Microsoft/.NET engineers regularly take over, stabilise, and modernise existing desktop applications."
+    }
+  ],
+  "cta": {
+    "title": "Need reliable desktop software for your team?",
+    "description": "Tell us about your workstation environment and hardware requirements — we'll design a dependable solution.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Desktop%20Application%20Consultation"
+    },
+    "secondaryCta": {
+      "label": "See all services",
+      "href": "/services"
+    }
+  }
+}

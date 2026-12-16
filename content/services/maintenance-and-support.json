@@ -1,0 +1,85 @@
+{
+  "slug": "maintenance-and-support",
+  "category": "Advanced tech & support",
+  "icon": "LifeBuoy",
+  "title": "Software Maintenance & Support",
+  "shortTitle": "Maintenance & support",
+  "outcome": "Stay secure, current and available",
+  "eyebrow": "Advanced tech & support",
+  "headline": "24/7 technical support and maintenance that keeps your software performing after launch.",
+  "description": "Launching software is only the beginning. Syftet provides proactive monitoring, security patching, dependency upgrades, and rapid issue resolution so your systems stay fast and dependable.",
+  "seo": {
+    "title": "Software Maintenance & Support | Syftet",
+    "description": "24/7 software maintenance, security patching, performance tuning, and SLA-backed technical support by Syftet Limited."
+  },
+  "highlights": [
+    { "label": "Availability", "value": "24/7 monitoring & incident response" },
+    { "label": "Scope", "value": "Apps we built or existing third-party codebases" },
+    { "label": "Focus", "value": "Uptime, security updates & continuous improvement" }
+  ],
+  "capabilitiesTitle": "Support & maintenance capabilities",
+  "capabilitiesDescription": "Prevent downtime before it happens and keep your platform evolving alongside OS, browser, and security changes.",
+  "capabilities": [
+    {
+      "title": "Proactive monitoring & incident response",
+      "body": "Uptime alerts, error tracking, log diagnostics, and fast root-cause resolution when production issues occur."
+    },
+    {
+      "title": "Security patches & dependency upgrades",
+      "body": "Keep frameworks, runtimes, packages, and SSL/cloud configurations current against emerging vulnerabilities."
+    },
+    {
+      "title": "Performance & database tuning",
+      "body": "Identify slow queries, memory leaks, and scaling bottlenecks as your user base and data volume grow."
+    },
+    {
+      "title": "Iterative enhancements & feature backlog",
+      "body": "Dedicated monthly engineering hours for small features, UX refinements, and third-party API updates."
+    }
+  ],
+  "processTitle": "How onboarding & support work",
+  "process": [
+    { "title": "Codebase & infra audit", "body": "Review repositories, hosting, backups, alerts, and known issues." },
+    { "title": "SLA & runbook setup", "body": "Define response targets, escalation paths, and automated health checks." },
+    { "title": "Continuous care", "body": "Scheduled maintenance windows, security updates, and monthly health reports." },
+    { "title": "Roadmap evolution", "body": "Turn recurring support insights into clean architectural improvements." }
+  ],
+  "technologies": ["Ruby on Rails", "Node.js", "React", ".NET", "PHP / Laravel", "Flutter", "AWS", "Azure", "Docker", "CI/CD"],
+  "useCasesTitle": "Who benefits most",
+  "useCases": [
+    {
+      "title": "Growing teams without full-time DevOps",
+      "body": "Get dependable production stewardship without the overhead of hiring a full round-the-clock ops team."
+    },
+    {
+      "title": "Legacy or inherited software",
+      "body": "Stabilise mission-critical systems whose original vendor or developers are no longer available."
+    },
+    {
+      "title": "High-traffic commercial platforms",
+      "body": "Protect revenue during peak campaigns, seasonal spikes, and major OS or browser releases."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you maintain software that was built by another agency or internal team?",
+      "answer": "Yes. We start with a structured technical audit and handover checklist to document the system, establish backups and monitoring, and assume ongoing care smoothly."
+    },
+    {
+      "question": "Do you offer flexible monthly retainer plans?",
+      "answer": "Yes. Retainers can be sized for pure monitoring and bug fixes or include dedicated monthly hours for ongoing feature enhancements."
+    }
+  ],
+  "cta": {
+    "title": "Need a dependable team watching over your production systems?",
+    "description": "Tell us about your stack and support needs — we'll propose a clear maintenance plan with transparent SLAs.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Maintenance%20%26%20Support%20Inquiry"
+    },
+    "secondaryCta": {
+      "label": "See all services",
+      "href": "/services"
+    }
+  }
+}

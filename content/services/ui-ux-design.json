@@ -1,0 +1,85 @@
+{
+  "slug": "ui-ux-design",
+  "category": "Design & scale",
+  "icon": "PenTool",
+  "title": "UI/UX & Product Design",
+  "shortTitle": "UI/UX design",
+  "outcome": "Make complex products feel simple",
+  "eyebrow": "Design & scale",
+  "headline": "User-centered interfaces and design systems that turn complexity into clarity.",
+  "description": "Syftet's product designers combine design thinking, user research, wireframing, and interactive prototyping to validate ideas early and create digital experiences people enjoy using.",
+  "seo": {
+    "title": "UI/UX & Product Design | Syftet",
+    "description": "Design thinking, wireframing, interactive UX prototyping, and scalable UI design systems by Syftet Limited."
+  },
+  "highlights": [
+    { "label": "Approach", "value": "Research-led UX + developer-ready UI systems" },
+    { "label": "Deliverables", "value": "User flows, interactive prototypes & Figma kits" },
+    { "label": "Impact", "value": "Faster onboarding & fewer costly dev rework cycles" }
+  ],
+  "capabilitiesTitle": "Design capabilities",
+  "capabilitiesDescription": "Every design decision is grounded in real user tasks and built for smooth handoff to engineering.",
+  "capabilities": [
+    {
+      "title": "UX research & information architecture",
+      "body": "User interviews, journey mapping, and task flows that eliminate friction before a single screen is styled."
+    },
+    {
+      "title": "Wireframing & interactive prototyping",
+      "body": "Clickable prototypes you can test with stakeholders and real customers to validate direction before development."
+    },
+    {
+      "title": "UI design & brand systems",
+      "body": "Polished visual interfaces, responsive layouts, accessible contrast, and reusable component libraries."
+    },
+    {
+      "title": "UX audits & product redesigns",
+      "body": "Diagnose drop-off points in existing web or mobile apps and modernize workflows without alienating power users."
+    }
+  ],
+  "processTitle": "How our design process works",
+  "process": [
+    { "title": "Empathise & define", "body": "Clarify user personas, business goals, and key friction points." },
+    { "title": "Wireframe & structure", "body": "Map low-fidelity flows and screen hierarchy for rapid feedback." },
+    { "title": "Prototype & validate", "body": "Build interactive prototypes to test usability with stakeholders and users." },
+    { "title": "Design system & handoff", "body": "Deliver clean tokens, component states, and responsive specs straight to engineers." }
+  ],
+  "technologies": ["Figma", "Design Systems", "Interactive Prototyping", "WCAG Accessibility", "Responsive Web & Mobile UI"],
+  "useCasesTitle": "When to bring in product design",
+  "useCases": [
+    {
+      "title": "New product & MVP launches",
+      "body": "Validate your concept visually with investors and early adopters before committing engineering budget."
+    },
+    {
+      "title": "Enterprise tool modernization",
+      "body": "Transform dense legacy tables and forms into clean, fast workflows that cut employee training time."
+    },
+    {
+      "title": "Multi-platform brand consistency",
+      "body": "Unify web, iOS, Android, and marketing surfaces under one cohesive design system."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we hire Syftet for UI/UX design alone before committing to development?",
+      "answer": "Yes. Many clients start with a standalone discovery and UI/UX prototype engagement, then transition smoothly into engineering once the design is approved."
+    },
+    {
+      "question": "Do your designers work directly with developers?",
+      "answer": "Yes. Because our designers and engineers sit on the same delivery teams, designs are always feasible, accessible, and built with reusable component tokens."
+    }
+  ],
+  "cta": {
+    "title": "Want to make your product easier to use and love?",
+    "description": "Share your product or concept — we'll show you how research-led UX and clean UI can accelerate adoption.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=UI%2FUX%20Design%20Consultation"
+    },
+    "secondaryCta": {
+      "label": "See all services",
+      "href": "/services"
+    }
+  }
+}

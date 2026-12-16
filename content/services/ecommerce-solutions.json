@@ -1,0 +1,85 @@
+{
+  "slug": "ecommerce-solutions",
+  "category": "Design & scale",
+  "icon": "ShoppingBag",
+  "title": "E-Commerce Solutions",
+  "shortTitle": "E-commerce solutions",
+  "outcome": "Convert shoppers and streamline fulfilment",
+  "eyebrow": "Design & scale",
+  "headline": "Scalable online storefronts, rental marketplaces, and multi-outlet commerce systems.",
+  "description": "Syftet engineers custom e-commerce platforms tailored to your catalogue, pricing rules, and fulfilment operations — complete with mobile-optimised checkout, multi-currency payments, and inventory sync.",
+  "seo": {
+    "title": "E-Commerce Solutions | Syftet",
+    "description": "Custom e-commerce storefronts, rental marketplaces, POS integration, and inventory automation by Syftet Limited."
+  },
+  "highlights": [
+    { "label": "Commerce models", "value": "B2C storefronts, B2B portals & rental marketplaces" },
+    { "label": "Payments & ops", "value": "Multi-currency gateways, shipping & inventory sync" },
+    { "label": "In-house expertise", "value": "Backed by our own Lienex POS & commerce platforms" }
+  ],
+  "capabilitiesTitle": "E-commerce capabilities",
+  "capabilitiesDescription": "Everything needed to attract buyers, simplify checkout, and keep warehouse and accounting teams in sync.",
+  "capabilities": [
+    {
+      "title": "Custom storefronts & marketplaces",
+      "body": "Fast, mobile-first shopping and rental experiences built around complex product catalogues, variants, and pricing tiers."
+    },
+    {
+      "title": "Payment gateway & checkout engineering",
+      "body": "Secure local and international payment gateways, multi-currency support, subscriptions, and frictionless mobile checkout."
+    },
+    {
+      "title": "Inventory, order & POS integration",
+      "body": "Real-time stock tracking across warehouses and retail outlets, connected with POS, shipping carriers, and ERP/CRM tools."
+    },
+    {
+      "title": "Conversion & analytics optimization",
+      "body": "Fast search, filtering, promotions, abandoned-cart recovery, and clean reporting dashboards."
+    }
+  ],
+  "processTitle": "How we launch commerce platforms",
+  "process": [
+    { "title": "Catalogue & ops mapping", "body": "Model SKUs, tax/shipping rules, payment providers, and fulfilment workflows." },
+    { "title": "Storefront UX & checkout", "body": "Design high-converting product pages and fast mobile checkout flows." },
+    { "title": "Platform & integration build", "body": "Connect payment gateways, inventory databases, ERP/CRM, and POS terminals." },
+    { "title": "Peak-load testing & launch", "body": "Stress-test checkout flows, verify payment security, and support post-launch growth." }
+  ],
+  "technologies": ["Ruby on Rails", "React", "Next.js", "Node.js", "Laravel", "Stripe / SSLCommerz", "Lienex POS", "PostgreSQL"],
+  "useCasesTitle": "Commerce platforms we've delivered",
+  "useCases": [
+    {
+      "title": "Specialty retail & food commerce",
+      "body": "Direct-to-consumer stores (such as Lobster Tail Seafood and Armoiar) with tailored ordering and delivery workflows."
+    },
+    {
+      "title": "Rental & peer-to-peer marketplaces",
+      "body": "Booking, availability calendars, and multi-party payouts (such as Beeprentals and Boxgiver)."
+    },
+    {
+      "title": "Omnichannel retail + POS",
+      "body": "Unified online and in-store stock management powered by Syftet's Lienex POS experience."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you integrate local and international payment gateways together?",
+      "answer": "Yes. We routinely integrate international processors (Stripe, PayPal) alongside regional gateways and bank payment APIs with full reconciliation."
+    },
+    {
+      "question": "Can our e-commerce platform connect to existing inventory or accounting software?",
+      "answer": "Yes. We build reliable API and webhook connectors to sync orders, stock levels, and invoices with your ERP, CRM, or POS."
+    }
+  ],
+  "cta": {
+    "title": "Building or scaling an e-commerce platform?",
+    "description": "Tell us about your catalogue and fulfilment setup — we'll help you architect a fast, conversion-ready store.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=E-Commerce%20Solutions%20Consultation"
+    },
+    "secondaryCta": {
+      "label": "See all services",
+      "href": "/services"
+    }
+  }
+}

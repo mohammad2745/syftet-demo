@@ -2,6 +2,7 @@
 
 import { ArrowRight, ChevronDown, Menu, X } from 'lucide-react'
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 import { siteContent } from '@/lib/content'
 import { cn } from '@/lib/utils'
@@ -11,9 +12,18 @@ import { ThemeSwitch } from './theme-switch'
 const { navItems, serviceGroups, cta } = siteContent.navigation
 
 export function Header() {
+  const pathname = usePathname()
   const [megaOpen, setMegaOpen] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false)
   const megaRef = useRef<HTMLLIElement>(null)
+  const isServicesActive = pathname.startsWith('/services')
+
+  useEffect(() => {
+    setMegaOpen(false)
+    setDrawerOpen(false)
+    setMobileServicesOpen(false)
+  }, [pathname])
 
   useEffect(() => {
     if (!megaOpen && !drawerOpen) return
@@ -59,7 +69,10 @@ export function Header() {
                     aria-expanded={megaOpen}
                     aria-controls="services-menu"
                     onClick={() => setMegaOpen((v) => !v)}
-                    className="inline-flex h-10 items-center gap-1 rounded-full px-3.5 text-sm font-medium text-foreground/80 transition-colors hover:bg-surface hover:text-foreground"
+                    className={cn(
+                      'inline-flex h-10 items-center gap-1 rounded-full px-3.5 text-sm font-medium transition-colors hover:bg-surface hover:text-foreground',
+                      isServicesActive ? 'bg-accent text-accent-foreground' : 'text-foreground/80',
+                    )}
                   >
                     Services
                     <ChevronDown
@@ -72,27 +85,48 @@ export function Header() {
                     hidden={!megaOpen}
                     className="absolute top-full left-1/2 w-[640px] -translate-x-1/2 pt-3"
                   >
-                    <div className="grid grid-cols-3 gap-6 rounded-2xl border border-border bg-popover p-6 shadow-xl shadow-foreground/5">
-                      {serviceGroups.map((group) => (
-                        <div key={group.title} className="flex flex-col gap-3">
-                          <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
-                            {group.title}
-                          </p>
-                          <ul className="flex flex-col gap-1">
-                            {group.links.map((link) => (
-                              <li key={link.label}>
-                                <Link
-                                  href={link.href}
-                                  onClick={() => setMegaOpen(false)}
-                                  className="block rounded-lg px-2 py-1.5 -mx-2 text-sm text-foreground/90 transition-colors hover:bg-surface hover:text-primary"
-                                >
-                                  {link.label}
-                                </Link>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      ))}
+                    <div className="rounded-2xl border border-border bg-popover p-6 shadow-xl shadow-foreground/5">
+                      <div className="grid grid-cols-3 gap-6">
+                        {serviceGroups.map((group) => (
+                          <div key={group.title} className="flex flex-col gap-3">
+                            <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+                              {group.title}
+                            </p>
+                            <ul className="flex flex-col gap-1">
+                              {group.links.map((link) => (
+                                <li key={link.label}>
+                                  <Link
+                                    href={link.href}
+                                    scroll={true}
+                                    aria-current={pathname === link.href ? 'page' : undefined}
+                                    className={cn(
+                                      'block rounded-lg px-2 py-1.5 -mx-2 text-sm transition-colors hover:bg-surface hover:text-primary',
+                                      pathname === link.href
+                                        ? 'bg-accent font-medium text-accent-foreground'
+                                        : 'text-foreground/90',
+                                    )}
+                                  >
+                                    {link.label}
+                                  </Link>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+                      </div>
+                      <div className="mt-5 flex items-center justify-between border-t border-border pt-4">
+                        <span className="text-xs text-muted-foreground">
+                          Explore all 12 full-cycle engineering services
+                        </span>
+                        <Link
+                          href="/services"
+                          scroll={true}
+                          className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline underline-offset-4"
+                        >
+                          View all services
+                          <ArrowRight className="size-3.5" aria-hidden="true" />
+                        </Link>
+                      </div>
                     </div>
                   </div>
                 </li>
@@ -141,18 +175,75 @@ export function Header() {
         <Container className="flex flex-col gap-8 py-8">
           <nav aria-label="Mobile">
             <ul className="flex flex-col">
-              {navItems.map((item) => (
-                <li key={item.label}>
-                  <Link
-                    href={item.href}
-                    onClick={() => setDrawerOpen(false)}
-                    className="flex items-center justify-between border-b border-border py-4 font-heading text-xl font-semibold text-foreground"
-                  >
-                    {item.label}
-                    <ArrowRight className="size-5 text-muted-foreground" aria-hidden="true" />
-                  </Link>
-                </li>
-              ))}
+              {navItems.map((item) =>
+                item.label === 'Services' ? (
+                  <li key={item.label} className="border-b border-border">
+                    <button
+                      type="button"
+                      aria-expanded={mobileServicesOpen}
+                      onClick={() => setMobileServicesOpen((v) => !v)}
+                      className="flex w-full items-center justify-between py-4 font-heading text-xl font-semibold text-foreground"
+                    >
+                      {item.label}
+                      <ChevronDown
+                        className={cn(
+                          'size-5 text-muted-foreground transition-transform',
+                          mobileServicesOpen && 'rotate-180',
+                        )}
+                        aria-hidden="true"
+                      />
+                    </button>
+                    {mobileServicesOpen && (
+                      <div className="flex flex-col gap-5 pb-5 pl-2">
+                        {serviceGroups.map((group) => (
+                          <div key={group.title} className="flex flex-col gap-2">
+                            <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+                              {group.title}
+                            </p>
+                            <ul className="flex flex-col gap-1">
+                              {group.links.map((link) => (
+                                <li key={link.label}>
+                                  <Link
+                                    href={link.href}
+                                    scroll={true}
+                                    onClick={() => setDrawerOpen(false)}
+                                    className={cn(
+                                      'block py-1.5 text-base transition-colors hover:text-primary',
+                                      pathname === link.href ? 'font-semibold text-primary' : 'text-foreground/85',
+                                    )}
+                                  >
+                                    {link.label}
+                                  </Link>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+                        <Link
+                          href="/services"
+                          scroll={true}
+                          onClick={() => setDrawerOpen(false)}
+                          className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary"
+                        >
+                          View all services
+                          <ArrowRight className="size-4" aria-hidden="true" />
+                        </Link>
+                      </div>
+                    )}
+                  </li>
+                ) : (
+                  <li key={item.label}>
+                    <Link
+                      href={item.href}
+                      onClick={() => setDrawerOpen(false)}
+                      className="flex items-center justify-between border-b border-border py-4 font-heading text-xl font-semibold text-foreground"
+                    >
+                      {item.label}
+                      <ArrowRight className="size-5 text-muted-foreground" aria-hidden="true" />
+                    </Link>
+                  </li>
+                ),
+              )}
             </ul>
           </nav>
           <div className="flex items-center justify-between">

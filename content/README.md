@@ -18,6 +18,8 @@ All website copy, navigation, portfolio items, services, industries, tech stack,
 | `content/home/testimonials.json` | Client logos heading and testimonial entries (`published` or `pending`) |
 | `content/home/process.json` | How We Work heading and 6 delivery stages |
 | `content/home/final-cta.json` | Bottom call-to-action banner and email/consultation links |
+| `content/services/index.json` | `/services` overview page heading, categories, and CTA |
+| `content/services/<slug>.json` | Individual `/services/<slug>` detail pages (12 services) |
 
 ## Publishing a Client Testimonial
 
@@ -37,4 +39,4 @@ In `content/home/testimonials.json`, replace a `"status": "pending"` item with:
 
 When editing `"icon"` fields in `services.json`, `industries.json`, or `ai-lab.json`, use any of these Lucide icon keys (registered in `lib/content/icons.ts`):
 
-`Bot`, `Building2`, `Code2`, `Database`, `FileSearch`, `Globe`, `GraduationCap`, `Headphones`, `HeartPulse`, `Landmark`, `Layers`, `LifeBuoy`, `LineChart`, `Monitor`, `PenTool`, `Shield`, `ShieldCheck`, `ShoppingBag`, `Smartphone`, `Truck`, `UserCheck`, `Workflow`
+`Bot`, `Building2`, `Code2`, `Cpu`, `Database`, `FileSearch`, `Globe`, `GraduationCap`, `Headphones`, `HeartPulse`, `Landmark`, `Layers`, `LifeBuoy`, `LineChart`, `Monitor`, `PenTool`, `Shield`, `ShieldCheck`, `ShoppingBag`, `Smartphone`, `Truck`, `UserCheck`, `Workflow`

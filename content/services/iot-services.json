@@ -1,0 +1,85 @@
+{
+  "slug": "iot-services",
+  "category": "Advanced tech & support",
+  "icon": "Cpu",
+  "title": "IoT Services",
+  "shortTitle": "IoT services",
+  "outcome": "Connect devices to real-time cloud insight",
+  "eyebrow": "Advanced tech & support",
+  "headline": "Hardware-integrated, cloud-connected IoT architectures and real-time dashboards.",
+  "description": "Syftet builds end-to-end Internet of Things solutions — connecting sensors and edge devices to secure cloud pipelines, mobile controls, and real-time operational dashboards.",
+  "seo": {
+    "title": "IoT Services | Syftet",
+    "description": "Industrial IoT, smart devices, healthcare monitoring, agritech, and real-time cloud dashboards engineered by Syftet Limited."
+  },
+  "highlights": [
+    { "label": "Domains", "value": "Industrial IoT, smart spaces, healthcare, retail & agritech" },
+    { "label": "Architecture", "value": "Device telemetry, cloud ingestion & real-time alerts" },
+    { "label": "Control", "value": "Web & mobile companion apps for live monitoring" }
+  ],
+  "capabilitiesTitle": "IoT engineering capabilities",
+  "capabilitiesDescription": "Reliable connectivity, secure telemetry ingestion, and actionable interfaces that turn sensor streams into decisions.",
+  "capabilities": [
+    {
+      "title": "Device-to-cloud telemetry pipelines",
+      "body": "Secure MQTT/HTTP ingestion architectures designed to handle continuous sensor streams and intermittent connectivity."
+    },
+    {
+      "title": "Real-time dashboards & alerting",
+      "body": "Live status maps, threshold alerts, historical trends, and automated maintenance triggers."
+    },
+    {
+      "title": "Mobile & web control apps",
+      "body": "Companion iOS, Android, and web interfaces for device provisioning, configuration, and remote control."
+    },
+    {
+      "title": "Predictive maintenance & analytics",
+      "body": "Combine IoT telemetry with analytics and ML models to spot equipment issues before unplanned downtime."
+    }
+  ],
+  "processTitle": "How we deliver IoT platforms",
+  "process": [
+    { "title": "Hardware & protocol discovery", "body": "Align on sensors, gateways, power/network constraints, and security requirements." },
+    { "title": "Cloud & data architecture", "body": "Design scalable message brokers, time-series storage, and device authentication." },
+    { "title": "Dashboard & app engineering", "body": "Build responsive monitoring portals, mobile controls, and alert workflows." },
+    { "title": "Field validation & scaling", "body": "Test under real-world latency and packet loss, then roll out across sites." }
+  ],
+  "technologies": ["MQTT", "WebSockets", "AWS IoT / Azure IoT", "Node.js", "Python", "Flutter", "React", "Time-Series DBs"],
+  "useCasesTitle": "Connected IoT applications",
+  "useCases": [
+    {
+      "title": "Industrial IoT (IIoT) & predictive maintenance",
+      "body": "Monitor equipment health, temperature, and vibration across facilities to prevent costly breakdowns."
+    },
+    {
+      "title": "Smart spaces, retail & asset tracking",
+      "body": "Real-time inventory visibility, environmental controls, and energy monitoring."
+    },
+    {
+      "title": "Healthcare & agritech monitoring",
+      "body": "Continuous remote telemetry dashboards with instant threshold notifications."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can Syftet integrate with our existing hardware sensors and gateways?",
+      "answer": "Yes. We work with standard protocols (MQTT, HTTP/REST, WebSockets, BLE) to connect your existing devices to custom cloud backends and dashboards."
+    },
+    {
+      "question": "How do you handle security for connected devices?",
+      "answer": "We implement per-device credentials/certificates, encrypted transport (TLS), role-based dashboard access, and audit logging."
+    }
+  ],
+  "cta": {
+    "title": "Building a connected product or IoT monitoring platform?",
+    "description": "Tell us about your devices and telemetry goals — our engineers will help architect a resilient cloud solution.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=IoT%20Services%20Consultation"
+    },
+    "secondaryCta": {
+      "label": "See all services",
+      "href": "/services"
+    }
+  }
+}

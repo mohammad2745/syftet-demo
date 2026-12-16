@@ -1,0 +1,85 @@
+{
+  "slug": "mobile-app-development",
+  "category": "Core development",
+  "icon": "Smartphone",
+  "title": "Mobile App Development",
+  "shortTitle": "Mobile apps",
+  "outcome": "Reach users where they are",
+  "eyebrow": "Core development",
+  "headline": "High-performance iOS and Android apps built for everyday reliability.",
+  "description": "Syftet delivers native and cross-platform mobile applications engineered for smooth UX, offline resilience, secure backend connectivity, and seamless App Store and Google Play releases.",
+  "seo": {
+    "title": "Mobile App Development | Syftet",
+    "description": "Native Android/iOS and cross-platform Flutter & React Native mobile app development by Syftet Limited."
+  },
+  "highlights": [
+    { "label": "Platforms", "value": "iOS, Android, Flutter & React Native" },
+    { "label": "Lifecycle", "value": "UX design, API backend, store launch & updates" },
+    { "label": "Focus", "value": "Fast startup, smooth gestures & offline sync" }
+  ],
+  "capabilitiesTitle": "Mobile engineering capabilities",
+  "capabilitiesDescription": "Whether you need a single cross-platform codebase or platform-specific native performance, we build apps users return to daily.",
+  "capabilities": [
+    {
+      "title": "Cross-platform apps (Flutter & React Native)",
+      "body": "Ship to iOS and Android faster from a shared codebase while keeping native-grade animations and UI fidelity."
+    },
+    {
+      "title": "Native Android & iOS engineering",
+      "body": "Kotlin and Swift applications for hardware-intensive workflows, biometric security, and deep OS integrations."
+    },
+    {
+      "title": "Mobile backends & real-time sync",
+      "body": "Resilient APIs, push notifications, offline-first caching, and secure authentication built for mobile networks."
+    },
+    {
+      "title": "App Store & Play Store release management",
+      "body": "Store compliance, automated build pipelines, crash analytics, and ongoing OS compatibility updates."
+    }
+  ],
+  "processTitle": "How we ship mobile apps",
+  "process": [
+    { "title": "Mobile UX & prototyping", "body": "Platform-native navigation patterns, tap-target ergonomics, and interactive mobile prototypes." },
+    { "title": "Iterative device builds", "body": "TestFlight and Firebase App Distribution builds delivered every sprint for hands-on review." },
+    { "title": "Device & network QA", "body": "Testing across screen sizes, OS versions, low-connectivity states, and battery/memory usage." },
+    { "title": "Store launch & monitoring", "body": "App Store / Google Play submission, crash telemetry, and rapid post-launch iterations." }
+  ],
+  "technologies": ["Flutter", "Dart", "React Native", "Android", "Kotlin", "Swift", "Firebase", "REST & GraphQL APIs"],
+  "useCasesTitle": "Mobile products we build",
+  "useCases": [
+    {
+      "title": "High-engagement consumer apps",
+      "body": "Daily-use lifestyle, community, and utility apps (such as Daily Islam, inWe, and My Welcome App)."
+    },
+    {
+      "title": "FinTech & mobile banking",
+      "body": "Secure authentication, transaction workflows, and real-time account alerts for financial services."
+    },
+    {
+      "title": "Field & enterprise companion apps",
+      "body": "Offline-capable mobile tools for sales, inspections, inventory, and service teams."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should we choose Flutter/React Native or native Android/iOS?",
+      "answer": "For most consumer and B2B apps, Flutter or React Native delivers faster time-to-market and lower maintenance cost. We recommend native Kotlin/Swift when deep hardware APIs or specialized OS features are central to the product."
+    },
+    {
+      "question": "Do you handle App Store and Google Play submission?",
+      "answer": "Yes. We manage build signing, store listing assets, review guidelines compliance, and staged rollouts."
+    }
+  ],
+  "cta": {
+    "title": "Have a mobile app idea or existing app to scale?",
+    "description": "Let's discuss your target users, platforms, and backend needs to chart the fastest path to launch.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=Mobile%20App%20Consultation"
+    },
+    "secondaryCta": {
+      "label": "See all services",
+      "href": "/services"
+    }
+  }
+}

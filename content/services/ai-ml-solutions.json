@@ -1,0 +1,85 @@
+{
+  "slug": "ai-ml-solutions",
+  "category": "Advanced tech & support",
+  "icon": "Bot",
+  "title": "AI, ML & Automation Solutions",
+  "shortTitle": "AI / ML solutions",
+  "outcome": "Ship practical AI with clear boundaries",
+  "eyebrow": "Advanced tech & support",
+  "headline": "Practical AI, Machine Learning, and Generative AI engineered for production.",
+  "description": "Syftet builds and deploys grounded AI systems — from document intelligence and knowledge assistants to predictive models — tested against real operational data and deployed across cloud, web, mobile, and edge.",
+  "seo": {
+    "title": "AI, ML & Generative AI Solutions | Syftet",
+    "description": "Practical AI, Machine Learning, Deep Learning, and Generative AI engineering deployed across cloud, web, and mobile by Syftet Limited."
+  },
+  "highlights": [
+    { "label": "Capabilities", "value": "Generative AI, NLP, predictive ML & computer vision" },
+    { "label": "Deployment", "value": "AWS, Azure, GCP, web apps, mobile & edge" },
+    { "label": "Governance", "value": "Clear data boundaries & human-in-the-loop review" }
+  ],
+  "capabilitiesTitle": "Applied AI capabilities",
+  "capabilitiesDescription": "We start with one narrow, measurable use case — proving accuracy and ROI before scaling across your organisation.",
+  "capabilities": [
+    {
+      "title": "Document intelligence & extraction",
+      "body": "Automatically parse, classify, and validate fields from invoices, contracts, KYC forms, and PDFs."
+    },
+    {
+      "title": "Grounded conversational assistants",
+      "body": "RAG-powered customer and internal assistants that answer strictly from your verified documentation with citations."
+    },
+    {
+      "title": "Predictive analytics & anomaly detection",
+      "body": "Forecast demand, detect operational anomalies, and score risk using models trained on your historical data."
+    },
+    {
+      "title": "AI workflow & triage integration",
+      "body": "Embed summarisation, ticket routing, and drafting directly inside your existing software with human approval steps."
+    }
+  ],
+  "processTitle": "How we take AI from prototype to production",
+  "process": [
+    { "title": "Use-case & data readiness", "body": "Select a measurable workflow, verify data quality, and define privacy boundaries." },
+    { "title": "Rapid prototype & evals", "body": "Build a working prototype benchmarked against real test cases — not cherry-picked demos." },
+    { "title": "Guardrails & integration", "body": "Add human-review workflows, access controls, latency optimization, and fallbacks." },
+    { "title": "Production deploy & monitor", "body": "Deploy to AWS, Azure, or GCP with continuous accuracy, cost, and drift monitoring." }
+  ],
+  "technologies": ["Python", "Generative AI / LLMs", "RAG Pipelines", "Machine Learning", "Deep Learning", "AWS / Azure / GCP", "FastAPI"],
+  "useCasesTitle": "Practical AI use cases",
+  "useCases": [
+    {
+      "title": "Support & operations triage",
+      "body": "Summarise incoming tickets, suggest priority and routing, and draft agent-reviewed responses."
+    },
+    {
+      "title": "Contract & compliance review",
+      "body": "Extract clauses, dates, and obligations from lengthy vendor or regulatory documents in seconds."
+    },
+    {
+      "title": "Internal knowledge copilot",
+      "body": "Help staff query SOPs, product manuals, and institutional knowledge securely."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do you keep our company data private when using AI?",
+      "answer": "We enforce strict data boundaries: using enterprise APIs with zero-training guarantees or self-hosted models in your own cloud VPC, paired with role-based access control."
+    },
+    {
+      "question": "Can we start with a small proof-of-concept before a full build?",
+      "answer": "Yes — that's our recommended path. We validate accuracy and business value on a bounded prototype first, then harden it for production."
+    }
+  ],
+  "cta": {
+    "title": "Exploring a practical AI use case?",
+    "description": "Share the problem you want to solve — we'll help you separate real ROI from hype and scope a safe pilot.",
+    "primaryCta": {
+      "label": "Book a free consultation",
+      "href": "mailto:info@syftet.com?subject=AI%20%26%20ML%20Consultation"
+    },
+    "secondaryCta": {
+      "label": "See all services",
+      "href": "/services"
+    }
+  }
+}

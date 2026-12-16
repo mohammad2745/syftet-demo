@@ -3,6 +3,9 @@ import type { Metadata, Viewport } from 'next'
 import { Inter, Manrope } from 'next/font/google'
 import { AiAssistant } from '@/components/site/ai-assistant'
 import { AssistantProvider } from '@/components/site/assistant-context'
+import { Footer } from '@/components/site/footer'
+import { Header } from '@/components/site/header'
+import { RouteScrollReset } from '@/components/site/route-scroll-reset'
 import { ThemeProvider } from '@/components/theme-provider'
 import { siteContent } from '@/lib/content'
 import './globals.css'
@@ -39,13 +42,17 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${inter.variable} ${manrope.variable} bg-background`}
       suppressHydrationWarning
     >
       <body className="font-sans antialiased">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <AssistantProvider>
+            <RouteScrollReset />
+            <Header />
             {children}
+            <Footer />
             <AiAssistant />
           </AssistantProvider>
         </ThemeProvider>

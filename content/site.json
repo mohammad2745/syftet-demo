@@ -25,45 +25,45 @@
   },
   "navigation": {
     "navItems": [
-      { "label": "Services", "href": "#services" },
-      { "label": "Industries", "href": "#industries" },
-      { "label": "Work", "href": "#work" },
-      { "label": "AI Lab", "href": "#ai-lab" },
-      { "label": "Company", "href": "#why-syftet" },
-      { "label": "Process", "href": "#process" }
+      { "label": "Services", "href": "/services" },
+      { "label": "Industries", "href": "/#industries" },
+      { "label": "Work", "href": "/#work" },
+      { "label": "AI Lab", "href": "/#ai-lab" },
+      { "label": "Company", "href": "/#why-syftet" },
+      { "label": "Process", "href": "/#process" }
     ],
     "serviceGroups": [
       {
         "title": "Core development",
         "links": [
-          { "label": "Custom software development", "href": "#services" },
-          { "label": "Web application development", "href": "#services" },
-          { "label": "Mobile app development", "href": "#services" },
-          { "label": "Desktop applications", "href": "#services" }
+          { "label": "Custom software development", "href": "/services/custom-software-development" },
+          { "label": "Web application development", "href": "/services/web-development" },
+          { "label": "Mobile app development", "href": "/services/mobile-app-development" },
+          { "label": "Desktop applications", "href": "/services/desktop-application-development" }
         ]
       },
       {
         "title": "Design & scale",
         "links": [
-          { "label": "UI/UX & product design", "href": "#services" },
-          { "label": "E-commerce solutions", "href": "#services" },
-          { "label": "Business automation", "href": "#services" },
-          { "label": "Data & business analysis", "href": "#services" }
+          { "label": "UI/UX & product design", "href": "/services/ui-ux-design" },
+          { "label": "E-commerce solutions", "href": "/services/ecommerce-solutions" },
+          { "label": "Business automation", "href": "/services/business-automation" },
+          { "label": "Data & business analysis", "href": "/services/data-management-business-analysis" }
         ]
       },
       {
         "title": "Advanced tech & support",
         "links": [
-          { "label": "AI, ML & automation", "href": "#ai-lab" },
-          { "label": "IoT services", "href": "#services" },
-          { "label": "Testing & QA", "href": "#process" },
-          { "label": "Maintenance & support", "href": "#services" }
+          { "label": "AI, ML & automation", "href": "/services/ai-ml-solutions" },
+          { "label": "IoT services", "href": "/services/iot-services" },
+          { "label": "Testing & QA", "href": "/services/testing-and-qa" },
+          { "label": "Maintenance & support", "href": "/services/maintenance-and-support" }
         ]
       }
     ],
     "cta": {
       "label": "Let's talk",
-      "href": "#contact"
+      "href": "/#contact"
     }
   },
   "footer": {
@@ -71,29 +71,30 @@
       {
         "title": "Services",
         "links": [
-          { "label": "Custom software", "href": "#services" },
-          { "label": "Web development", "href": "#services" },
-          { "label": "Mobile apps", "href": "#services" },
-          { "label": "UI/UX design", "href": "#services" },
-          { "label": "AI / ML solutions", "href": "#ai-lab" }
+          { "label": "All services", "href": "/services" },
+          { "label": "Custom software", "href": "/services/custom-software-development" },
+          { "label": "Web development", "href": "/services/web-development" },
+          { "label": "Mobile apps", "href": "/services/mobile-app-development" },
+          { "label": "UI/UX design", "href": "/services/ui-ux-design" },
+          { "label": "AI / ML solutions", "href": "/services/ai-ml-solutions" }
         ]
       },
       {
         "title": "Company",
         "links": [
-          { "label": "Why Syftet", "href": "#why-syftet" },
-          { "label": "How we work", "href": "#process" },
-          { "label": "Technologies", "href": "#tech-stack" },
-          { "label": "Client voices", "href": "#testimonials" },
-          { "label": "Contact us", "href": "#contact" }
+          { "label": "Why Syftet", "href": "/#why-syftet" },
+          { "label": "How we work", "href": "/#process" },
+          { "label": "Technologies", "href": "/#tech-stack" },
+          { "label": "Client voices", "href": "/#testimonials" },
+          { "label": "Contact us", "href": "/#contact" }
         ]
       },
       {
         "title": "Explore",
         "links": [
-          { "label": "Featured work", "href": "#work" },
-          { "label": "Industries", "href": "#industries" },
-          { "label": "AI Lab", "href": "#ai-lab" },
+          { "label": "Featured work", "href": "/#work" },
+          { "label": "Industries", "href": "/#industries" },
+          { "label": "AI Lab", "href": "/#ai-lab" },
           { "label": "Book a consultation", "href": "mailto:info@syftet.com?subject=Project%20Consultation" }
         ]
       }
