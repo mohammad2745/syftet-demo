@@ -1,0 +1,12 @@
+{
+  "title": "Have an idea worth building? Let's turn it into impact.",
+  "description": "Tell us about your web, mobile, enterprise, or AI initiative. Our engineers will reply with honest advice on scope, architecture, and next steps.",
+  "primaryCta": {
+    "label": "Book a free consultation",
+    "href": "mailto:info@syftet.com?subject=Free%20Consultation%20Request"
+  },
+  "secondaryCta": {
+    "label": "Discuss a project",
+    "href": "mailto:biz@syftet.com?subject=New%20Project%20Inquiry"
+  }
+}

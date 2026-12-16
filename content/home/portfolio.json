@@ -1,0 +1,44 @@
+{
+  "eyebrow": "Featured work",
+  "title": "Real products built for real-world scale.",
+  "description": "Selected platforms delivered across banking, media, and enterprise operations — engineered for reliability and long-term growth.",
+  "cta": {
+    "label": "Discuss a similar project",
+    "href": "#contact"
+  },
+  "items": [
+    {
+      "client": "Islami Bank & Modhumoti Bank",
+      "sector": "Banking & FinTech",
+      "title": "Secure digital banking & enterprise financial software",
+      "summary": "Mission-critical web and enterprise solutions built for regulated banking workflows, core integrations, and high-availability operations.",
+      "badge": "FinTech delivery",
+      "outcomeTag": "Enterprise banking platforms",
+      "image": "/work/banking.png",
+      "href": "#contact",
+      "featured": true
+    },
+    {
+      "client": "PianoMe",
+      "sector": "Entertainment & Media",
+      "title": "Music & artist EPK platform for global creators",
+      "summary": "A consumer-grade digital platform helping musicians showcase releases, manage press kits, and connect with audiences worldwide.",
+      "badge": "Consumer product",
+      "outcomeTag": "Web & media platform",
+      "image": "/work/music.png",
+      "href": "#contact",
+      "featured": false
+    },
+    {
+      "client": "TRACPro",
+      "sector": "SaaS & Enterprise",
+      "title": "Tender & contract management system for enterprise teams",
+      "summary": "End-to-end SaaS platform for recording contract details, tracking milestones, and managing supplier and financial workflows.",
+      "badge": "Enterprise SaaS",
+      "outcomeTag": "Contract & supplier operations",
+      "image": "/work/platform.png",
+      "href": "#contact",
+      "featured": false
+    }
+  ]
+}

@@ -3,6 +3,7 @@
 import { ArrowUp, Minus, Sparkles, X } from 'lucide-react'
 import { useEffect, useId, useRef } from 'react'
 import { quickPrompts } from '@/lib/assistant-replies'
+import { assistantContent } from '@/lib/content'
 import { cn } from '@/lib/utils'
 import { useAssistant } from './assistant-context'
 
@@ -54,12 +55,10 @@ export function ChatPanel({ variant, onClose, closeMode = 'minimize', inputRef, 
             id={titleId}
             className={cn('font-semibold tracking-tight text-foreground', isHero ? 'text-base md:text-lg' : 'text-sm')}
           >
-            {isHero ? 'Welcome to Syftet AI' : 'Syftet AI'}
+            {isHero ? assistantContent.heroTitle : assistantContent.dockedTitle}
           </h2>
           <p className="truncate text-xs leading-relaxed text-muted-foreground md:text-sm md:whitespace-normal">
-            {isHero
-              ? 'Ask about custom software, AI integration, our products, or project scoping.'
-              : 'Software, AI and project scoping'}
+            {isHero ? assistantContent.heroSubtitle : assistantContent.dockedSubtitle}
           </p>
         </div>
         {onClose && (
@@ -156,7 +155,7 @@ export function ChatPanel({ variant, onClose, closeMode = 'minimize', inputRef, 
           }}
           autoComplete="off"
           maxLength={500}
-          placeholder="Ask Syftet AI…"
+          placeholder={assistantContent.placeholder}
           className="h-11 min-w-0 flex-1 rounded-full border border-input bg-background px-4 text-base text-foreground placeholder:text-muted-foreground focus-visible:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/30 md:text-sm"
         />
         <button

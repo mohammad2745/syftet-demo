@@ -1,0 +1,53 @@
+{
+  "eyebrow": "Services",
+  "title": "End-to-end engineering, organised around outcomes.",
+  "description": "Syftet delivers full-cycle software development — from managed dedicated teams to sophisticated enterprise platforms.",
+  "cta": {
+    "label": "Discuss a project",
+    "href": "#contact"
+  },
+  "items": [
+    {
+      "icon": "Code2",
+      "title": "Custom software",
+      "outcome": "Replace spreadsheets and workarounds",
+      "body": "Tailor-made software engineered around your unique workflows — adapting existing products or building scalable platforms from scratch.",
+      "href": "#contact"
+    },
+    {
+      "icon": "Globe",
+      "title": "Web development",
+      "outcome": "Win and serve customers online",
+      "body": "With 10+ years of experience and 150+ completed projects, we build fast, accessible, SEO-friendly web applications built to scale.",
+      "href": "#contact"
+    },
+    {
+      "icon": "Smartphone",
+      "title": "Mobile apps",
+      "outcome": "Reach users where they are",
+      "body": "High-performance native and cross-platform iOS and Android applications engineered with the reliability daily users expect.",
+      "href": "#contact"
+    },
+    {
+      "icon": "Monitor",
+      "title": "Desktop applications",
+      "outcome": "Keep critical work running offline",
+      "body": "Robust, secure, offline-capable desktop software that integrates seamlessly with your existing enterprise systems and workflows.",
+      "href": "#contact"
+    },
+    {
+      "icon": "PenTool",
+      "title": "UI/UX & product design",
+      "outcome": "Make complex products feel simple",
+      "body": "Intuitive, user-centered interfaces, design systems, and interactive prototypes that elevate engagement before code is written.",
+      "href": "#contact"
+    },
+    {
+      "icon": "LifeBuoy",
+      "title": "Maintenance & support",
+      "outcome": "Stay secure, current and available",
+      "body": "24/7 technical support, monitoring, security updates, and issue resolution so your software performs reliably long after launch.",
+      "href": "#contact"
+    }
+  ]
+}

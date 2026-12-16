@@ -1,0 +1,31 @@
+{
+  "eyebrow": "How we work",
+  "title": "A delivery process you can see into.",
+  "description": "Six transparent stages combining Agile methodology, DevOps practices, and continuous QA so you always know what comes next.",
+  "steps": [
+    {
+      "title": "Discovery",
+      "body": "Business goals, users, technical constraints, and success metrics aligned up front."
+    },
+    {
+      "title": "Design",
+      "body": "User flows, interactive prototypes, and a cohesive design system validated early."
+    },
+    {
+      "title": "Engineering",
+      "body": "Iterative Agile sprints with working software demonstrated and reviewed every cycle."
+    },
+    {
+      "title": "Validation",
+      "body": "Automated and manual QA testing, security checks, and client acceptance sign-off."
+    },
+    {
+      "title": "Deployment",
+      "body": "CI/CD DevOps pipelines, controlled production releases, monitoring, and full handover."
+    },
+    {
+      "title": "Support",
+      "body": "24/7 maintenance, performance improvements, and a dedicated team that knows your codebase."
+    }
+  ]
+}

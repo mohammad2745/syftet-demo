@@ -1,0 +1,55 @@
+import {
+  Bot,
+  Building2,
+  Code2,
+  Database,
+  FileSearch,
+  Globe,
+  GraduationCap,
+  Headphones,
+  HeartPulse,
+  Landmark,
+  Layers,
+  LifeBuoy,
+  LineChart,
+  type LucideIcon,
+  Monitor,
+  PenTool,
+  Shield,
+  ShieldCheck,
+  ShoppingBag,
+  Smartphone,
+  Truck,
+  UserCheck,
+  Workflow,
+} from 'lucide-react'
+import type { IconName } from './types'
+
+const ICON_MAP: Record<IconName, LucideIcon> = {
+  Bot,
+  Building2,
+  Code2,
+  Database,
+  FileSearch,
+  Globe,
+  GraduationCap,
+  Headphones,
+  HeartPulse,
+  Landmark,
+  Layers,
+  LifeBuoy,
+  LineChart,
+  Monitor,
+  PenTool,
+  Shield,
+  ShieldCheck,
+  ShoppingBag,
+  Smartphone,
+  Truck,
+  UserCheck,
+  Workflow,
+}
+
+export function getIcon(name: IconName): LucideIcon {
+  return ICON_MAP[name] ?? Code2
+}

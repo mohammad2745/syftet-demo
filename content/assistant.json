@@ -1,0 +1,33 @@
+{
+  "heroTitle": "Welcome to Syftet AI",
+  "heroSubtitle": "Ask about custom software, AI integration, our portfolio, or project scoping.",
+  "dockedTitle": "Syftet AI",
+  "dockedSubtitle": "Software, AI and project scoping",
+  "placeholder": "Ask Syftet AI…",
+  "greeting": "Hi, I'm Syftet AI. I can help you scope a project, explain how we approach AI integration, or share examples from our banking, SaaS, and consumer product portfolio. What are you working on?",
+  "quickPrompts": [
+    "Scope a custom software project",
+    "Explore AI & automation",
+    "View FinTech & enterprise work",
+    "Book a consultation"
+  ],
+  "replies": [
+    {
+      "keywords": ["book", "consult", "call", "meet", "contact", "talk", "price", "pricing", "cost", "quote", "budget"],
+      "text": "Happy to set that up. A free consultation is a 30-minute call with an engineer and a delivery lead — no sales deck. Reach us at info@syftet.com or use \"Book a free consultation\" below to share a line about your idea."
+    },
+    {
+      "keywords": ["fintech", "bank", "enterprise", "work", "portfolio", "case", "client", "example", "pianome", "tracpro", "instructory"],
+      "text": "We build for banking & FinTech institutions (including Islami Bank Bangladesh and Modhumoti Bank), SaaS & enterprise platforms (such as TRACPro), EdTech (Instructory), and consumer products (PianoMe, Daily Islam). Scroll to Featured Work to explore selected deliveries."
+    },
+    {
+      "keywords": ["\\bai\\b", "automat", "machine", "ml", "llm", "chatbot", "intelligen", "predict", "iot"],
+      "text": "Our AI work is practical: document intelligence (extracting data from forms and contracts), conversational assistants grounded in your own knowledge, workflow automation, and predictive insight on operational data. We start with one narrow, measurable use case before scaling."
+    },
+    {
+      "keywords": ["scope", "custom", "software", "project", "build", "app", "platform", "mvp", "web", "mobile", "desktop"],
+      "text": "Great — to scope it well we look at three things: what the software must do, who will use it, and which systems it needs to connect to. From there we run a short discovery to agree on scope, a delivery plan, and a realistic estimate. What's the main problem you're solving?"
+    }
+  ],
+  "fallbackReply": "Thanks for the detail. A Syftet engineer can give you a precise answer on that — email info@syftet.com or ask me to help scope a project, explain our AI approach, or point you to relevant work."
+}

@@ -4,15 +4,15 @@ import { Inter, Manrope } from 'next/font/google'
 import { AiAssistant } from '@/components/site/ai-assistant'
 import { AssistantProvider } from '@/components/site/assistant-context'
 import { ThemeProvider } from '@/components/theme-provider'
+import { siteContent } from '@/lib/content'
 import './globals.css'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 const manrope = Manrope({ subsets: ['latin'], variable: '--font-manrope' })
 
 export const metadata: Metadata = {
-  title: 'Syftet | Software Engineering Partner for Digital Products',
-  description:
-    'Syftet designs and engineers custom software, web and mobile products, enterprise platforms and practical AI-enabled solutions.',
+  title: siteContent.metadata.title,
+  description: siteContent.metadata.description,
   icons: {
     icon: [
       { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },

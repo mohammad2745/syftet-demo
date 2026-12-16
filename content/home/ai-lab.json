@@ -1,0 +1,54 @@
+{
+  "eyebrow": "AI & innovation",
+  "title": "Practical AI, with the boundaries made visible.",
+  "description": "From AI, ML, and deep learning to IoT and business automation — we ship measurable, human-reviewed solutions with clear scope from prototype to production.",
+  "cta": {
+    "label": "Explore an AI use case",
+    "href": "#contact"
+  },
+  "capabilities": [
+    {
+      "icon": "FileSearch",
+      "title": "Document intelligence",
+      "body": "Extract, classify, and validate structured data from forms, contracts, and enterprise records."
+    },
+    {
+      "icon": "Bot",
+      "title": "Conversational assistants",
+      "body": "Grounded assistants for customers and internal teams trained on your verified knowledge base."
+    },
+    {
+      "icon": "Workflow",
+      "title": "Workflow automation",
+      "body": "Route, summarise, and triage repetitive operational work across CRM, ERP, and support tools."
+    },
+    {
+      "icon": "LineChart",
+      "title": "Predictive insight",
+      "body": "Forecasting, anomaly detection, and decision support built on your own operational data."
+    }
+  ],
+  "demoCard": {
+    "cardLabel": "AI Lab · Demo card",
+    "statusBadge": "Prototype",
+    "title": "Support ticket triage",
+    "boundaries": [
+      {
+        "icon": "Bot",
+        "label": "What it does",
+        "value": "Summarises incoming support tickets and suggests a priority and category"
+      },
+      {
+        "icon": "Database",
+        "label": "Data it uses",
+        "value": "Sample, non-personal tickets only"
+      },
+      {
+        "icon": "UserCheck",
+        "label": "Human review",
+        "value": "Every suggestion is confirmed by an agent before action"
+      }
+    ],
+    "caption": "Every live AI solution we deliver states its purpose, data boundary, and where human review applies."
+  }
+}

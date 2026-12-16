@@ -1,18 +1,15 @@
-import { techStack } from '@/lib/site-data'
 import { Container, SectionHeading } from '@/components/site/primitives'
+import { homeContent } from '@/lib/content'
 
 export function TechStack() {
+  const { eyebrow, title, description, groups } = homeContent.techStack
+
   return (
-    <section aria-labelledby="stack-title" className="py-20 sm:py-28">
+    <section id="tech-stack" aria-labelledby="stack-title" className="py-20 sm:py-28">
       <Container className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-        <SectionHeading
-          id="stack-title"
-          eyebrow="Technology"
-          title="A proven stack, chosen for the problem."
-          description="We work across web, mobile, desktop and enterprise technologies — and only list what our teams actively support."
-        />
+        <SectionHeading id="stack-title" eyebrow={eyebrow} title={title} description={description} />
         <div className="flex flex-col divide-y divide-border border-y border-border">
-          {techStack.map(({ group, items }) => (
+          {groups.map(({ group, items }) => (
             <div key={group} className="flex flex-col gap-4 py-6 sm:flex-row sm:items-center sm:gap-8">
               <h3 className="w-32 shrink-0 text-sm font-semibold uppercase tracking-widest text-muted-foreground">
                 {group}

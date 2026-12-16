@@ -1,0 +1,163 @@
+{
+  "metadata": {
+    "title": "Syftet | Software Engineering Partner for Digital Products",
+    "description": "Syftet Limited designs and engineers custom software, web and mobile applications, enterprise platforms, and practical AI-enabled solutions."
+  },
+  "brand": {
+    "name": "Syftet",
+    "wordmark": "SYFTET",
+    "tagline": "A software engineering partner building custom software, web and mobile products, enterprise platforms, and practical AI-enabled solutions.",
+    "copyright": "© 2026 Syftet Limited. All rights reserved."
+  },
+  "contact": {
+    "primaryEmail": "info@syftet.com",
+    "businessEmail": "biz@syftet.com",
+    "phones": [
+      {
+        "region": "Bangladesh",
+        "number": "+880 1908-057617"
+      },
+      {
+        "region": "Australia",
+        "number": "+61 430 535 089"
+      }
+    ]
+  },
+  "navigation": {
+    "navItems": [
+      { "label": "Services", "href": "#services" },
+      { "label": "Industries", "href": "#industries" },
+      { "label": "Work", "href": "#work" },
+      { "label": "AI Lab", "href": "#ai-lab" },
+      { "label": "Company", "href": "#why-syftet" },
+      { "label": "Process", "href": "#process" }
+    ],
+    "serviceGroups": [
+      {
+        "title": "Core development",
+        "links": [
+          { "label": "Custom software development", "href": "#services" },
+          { "label": "Web application development", "href": "#services" },
+          { "label": "Mobile app development", "href": "#services" },
+          { "label": "Desktop applications", "href": "#services" }
+        ]
+      },
+      {
+        "title": "Design & scale",
+        "links": [
+          { "label": "UI/UX & product design", "href": "#services" },
+          { "label": "E-commerce solutions", "href": "#services" },
+          { "label": "Business automation", "href": "#services" },
+          { "label": "Data & business analysis", "href": "#services" }
+        ]
+      },
+      {
+        "title": "Advanced tech & support",
+        "links": [
+          { "label": "AI, ML & automation", "href": "#ai-lab" },
+          { "label": "IoT services", "href": "#services" },
+          { "label": "Testing & QA", "href": "#process" },
+          { "label": "Maintenance & support", "href": "#services" }
+        ]
+      }
+    ],
+    "cta": {
+      "label": "Let's talk",
+      "href": "#contact"
+    }
+  },
+  "footer": {
+    "columns": [
+      {
+        "title": "Services",
+        "links": [
+          { "label": "Custom software", "href": "#services" },
+          { "label": "Web development", "href": "#services" },
+          { "label": "Mobile apps", "href": "#services" },
+          { "label": "UI/UX design", "href": "#services" },
+          { "label": "AI / ML solutions", "href": "#ai-lab" }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          { "label": "Why Syftet", "href": "#why-syftet" },
+          { "label": "How we work", "href": "#process" },
+          { "label": "Technologies", "href": "#tech-stack" },
+          { "label": "Client voices", "href": "#testimonials" },
+          { "label": "Contact us", "href": "#contact" }
+        ]
+      },
+      {
+        "title": "Explore",
+        "links": [
+          { "label": "Featured work", "href": "#work" },
+          { "label": "Industries", "href": "#industries" },
+          { "label": "AI Lab", "href": "#ai-lab" },
+          { "label": "Book a consultation", "href": "mailto:info@syftet.com?subject=Project%20Consultation" }
+        ]
+      }
+    ],
+    "socials": [
+      { "label": "LinkedIn", "href": "https://www.linkedin.com/company/syftet/" },
+      { "label": "Facebook", "href": "https://www.facebook.com/syftetit" },
+      { "label": "GitHub", "href": "https://github.com/syftet" },
+      { "label": "YouTube", "href": "https://www.youtube.com/@syftet2120/videos" }
+    ],
+    "legal": [
+      { "label": "Privacy", "href": "#contact" },
+      { "label": "Terms", "href": "#contact" }
+    ]
+  },
+  "offices": [
+    {
+      "country": "Bangladesh",
+      "address": "4th Floor, House 512, Road 07, Avenue 03, Mirpur DOHS, Pallabi, Dhaka 1216, Bangladesh"
+    },
+    {
+      "country": "Australia",
+      "address": "Suite 523, 368 Sussex Street, Sydney, New South Wales 2000"
+    },
+    {
+      "country": "United Kingdom",
+      "address": "Level 39, One Canada Square, Canary Wharf, London E14 5AB, United Kingdom"
+    }
+  ],
+  "clients": [
+    {
+      "name": "Daily Islam",
+      "src": "/brand/clients/daily-islam.png",
+      "href": "https://bit.ly/40Pnf51",
+      "w": 251,
+      "h": 190
+    },
+    {
+      "name": "Islami Bank Bangladesh",
+      "src": "/brand/clients/islami-bank.webp",
+      "href": "https://www.islamibankbd.com",
+      "w": 400,
+      "h": 120
+    },
+    {
+      "name": "PianoMe",
+      "src": "/brand/clients/pianome.png",
+      "href": "https://piano.me/",
+      "w": 407,
+      "h": 186
+    },
+    {
+      "name": "inWe",
+      "src": "/brand/clients/inwe.png",
+      "href": "https://inweapp.com/",
+      "w": 700,
+      "h": 200
+    },
+    {
+      "name": "Modhumoti Bank",
+      "src": "/brand/clients/modhumoti.webp",
+      "href": "https://www.modhumotibankplc.com/",
+      "w": 400,
+      "h": 120
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "eyebrow": "Technology",
+  "title": "A proven stack, chosen for the problem.",
+  "description": "Syftet delivers world-class software using modern web, mobile, desktop, and enterprise technologies our engineers actively maintain.",
+  "groups": [
+    {
+      "group": "Frontend",
+      "items": ["React", "Angular", "JavaScript", "Bootstrap"]
+    },
+    {
+      "group": "Backend",
+      "items": ["Ruby on Rails", "Ruby", "Node.js", "PHP", "Laravel", "Java"]
+    },
+    {
+      "group": "Microsoft",
+      "items": [".NET", "ASP.NET", "C#"]
+    },
+    {
+      "group": "Mobile",
+      "items": ["Android", "Kotlin", "Flutter", "Dart", "React Native"]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "eyebrow": "Clients & voices",
+  "title": "Trusted by organisations building for scale.",
+  "description": "We partner with banks, startups, and global enterprises. Update this file to publish verified client testimonials anytime.",
+  "clientsLabel": "Selected organisations we have worked with",
+  "items": [
+    {
+      "status": "pending",
+      "slot": "Banking & FinTech client",
+      "badgeText": "Client quote pending approval"
+    },
+    {
+      "status": "pending",
+      "slot": "Entertainment & Media client",
+      "badgeText": "Client quote pending approval"
+    },
+    {
+      "status": "pending",
+      "slot": "SaaS & Enterprise client",
+      "badgeText": "Client quote pending approval"
+    }
+  ]
+}

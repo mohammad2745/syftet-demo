@@ -1,0 +1,28 @@
+{
+  "badge": "Software engineering + AI",
+  "headline": "Build what is next. With a technology partner who takes ",
+  "headlineHighlight": "ownership.",
+  "description": "We design, engineer, and evolve custom software, web and mobile applications, enterprise platforms, and practical AI-enabled solutions.",
+  "primaryCta": {
+    "label": "Start a project",
+    "href": "#contact"
+  },
+  "secondaryCta": {
+    "label": "Explore our work",
+    "href": "#work"
+  },
+  "facts": [
+    {
+      "label": "Founded",
+      "value": "2016 — 10+ years of engineering delivery"
+    },
+    {
+      "label": "Track record",
+      "value": "150+ web, mobile, and enterprise projects delivered"
+    },
+    {
+      "label": "Global presence",
+      "value": "Teams across Dhaka, Sydney, and London"
+    }
+  ]
+}

@@ -3,10 +3,12 @@
 import { ArrowRight, ChevronDown, Menu, X } from 'lucide-react'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
-import { navItems, serviceGroups } from '@/lib/site-data'
+import { siteContent } from '@/lib/content'
 import { cn } from '@/lib/utils'
 import { Container, Logo } from './primitives'
 import { ThemeSwitch } from './theme-switch'
+
+const { navItems, serviceGroups, cta } = siteContent.navigation
 
 export function Header() {
   const [megaOpen, setMegaOpen] = useState(false)
@@ -78,13 +80,13 @@ export function Header() {
                           </p>
                           <ul className="flex flex-col gap-1">
                             {group.links.map((link) => (
-                              <li key={link}>
+                              <li key={link.label}>
                                 <Link
-                                  href="#services"
+                                  href={link.href}
                                   onClick={() => setMegaOpen(false)}
                                   className="block rounded-lg px-2 py-1.5 -mx-2 text-sm text-foreground/90 transition-colors hover:bg-surface hover:text-primary"
                                 >
-                                  {link}
+                                  {link.label}
                                 </Link>
                               </li>
                             ))}
@@ -110,10 +112,10 @@ export function Header() {
 
         <div className="flex items-center gap-3">
           <Link
-            href="#contact"
+            href={cta.href}
             className="hidden h-11 items-center gap-2 rounded-full border border-primary px-5 text-sm font-medium text-primary transition-colors hover:bg-primary hover:text-primary-foreground sm:inline-flex"
           >
-            {"Let's talk"}
+            {cta.label}
             <ArrowRight className="size-4" aria-hidden="true" />
           </Link>
           <span aria-hidden="true" className="hidden h-8 w-px bg-border sm:block" />
@@ -158,11 +160,11 @@ export function Header() {
             <ThemeSwitch />
           </div>
           <Link
-            href="#contact"
+            href={cta.href}
             onClick={() => setDrawerOpen(false)}
             className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-foreground text-base font-semibold text-background"
           >
-            {"Let's talk"}
+            {cta.label}
             <ArrowRight className="size-4" aria-hidden="true" />
           </Link>
         </Container>

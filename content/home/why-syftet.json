@@ -1,0 +1,31 @@
+{
+  "eyebrow": "Why Syftet",
+  "title": "A partner that stays accountable from idea to impact.",
+  "description": "Our promise to every client: technical excellence, transparent delivery, and software built to power the future of your business.",
+  "items": [
+    {
+      "title": "Agile, adaptable delivery",
+      "body": "Agile and scalable development processes that flex as your priorities, market, and scope evolve."
+    },
+    {
+      "title": "Proven cross-industry track record",
+      "body": "Successful project delivery across banking, EdTech, SaaS, e-commerce, media, and government sectors."
+    },
+    {
+      "title": "End-to-end ownership",
+      "body": "Comprehensive solutions covering discovery, UI/UX design, development, deployment, and support from one accountable team."
+    },
+    {
+      "title": "Transparent management",
+      "body": "Continuous communication, shared boards, flexible workflows, and predictable sprint reporting."
+    },
+    {
+      "title": "Quality and security first",
+      "body": "Code reviews, automated QA, security best practices, and user-centered design built into every release."
+    },
+    {
+      "title": "Long-term partnership",
+      "body": "Ongoing 24/7 maintenance, performance monitoring, and strategic engineering support well beyond launch."
+    }
+  ]
+}
