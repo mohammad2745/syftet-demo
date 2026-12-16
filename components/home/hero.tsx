@@ -1,7 +1,7 @@
 import { ArrowRight, Play } from 'lucide-react'
 import Link from 'next/link'
 import { Container } from '@/components/site/primitives'
-import { OrbitVisual } from './orbit-visual'
+import { HeroChatStage } from './orbit-visual'
 
 const reveal = 'animate-in fade-in slide-in-from-bottom-4 duration-700 fill-mode-both motion-reduce:animate-none'
 
@@ -52,7 +52,7 @@ export function Hero() {
           </div>
 
           <div className={`${reveal} delay-200`}>
-            <OrbitVisual />
+            <HeroChatStage />
           </div>
         </Container>
       </section>

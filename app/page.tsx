@@ -8,7 +8,6 @@ import { Services } from '@/components/home/services'
 import { TechStack } from '@/components/home/tech-stack'
 import { Testimonials } from '@/components/home/testimonials'
 import { WhySyftet } from '@/components/home/why-syftet'
-import { AiAssistant } from '@/components/site/ai-assistant'
 import { Footer } from '@/components/site/footer'
 import { Header } from '@/components/site/header'
 
@@ -29,7 +28,6 @@ export default function HomePage() {
         <FinalCta />
       </main>
       <Footer />
-      <AiAssistant />
     </>
   )
 }
